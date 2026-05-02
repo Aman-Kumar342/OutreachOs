@@ -1,0 +1,41 @@
+{
+  "name": "outreachos",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed:supabase": "node --env-file=.env.local scripts/seed-supabase.mjs",
+    "sync:supabase": "node --env-file=.env.local scripts/supabase_sync.mjs",
+    "verify:supabase": "node --env-file=.env.local scripts/verify_supabase.mjs",
+    "sync:atlas": "node --env-file=.env.local scripts/atlas_sync.mjs",
+    "x:seed": "node scripts/x_seed_sample.mjs",
+    "x:scrape": "node scripts/x_scrape.mjs",
+    "x:analyze": "node scripts/x_analyze.mjs",
+    "x:generate": "node scripts/x_generate.mjs",
+    "linkedin:refresh": "node --env-file=.env.local scripts/linkedin_refresh.mjs",
+    "twitter:refresh": "node --env-file=.env.local scripts/twitter_refresh.mjs",
+    "validate:state": "python scripts/validate_state.py",
+    "report:war-room": "python scripts/build_war_room_pdf.py",
+    "verify": "npm run validate:state && npm run build"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.108.2",
+    "lucide-react": "^0.468.0",
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/ws": "^8.18.1",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.5",
+    "typescript": "^5.5.3"
+  }
+}

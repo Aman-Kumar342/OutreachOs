@@ -1,0 +1,27 @@
+node_modules
+.next
+out
+dist
+Outreach-OS-master/
+next-dev-*.log
+output/reports/preview/
+.env*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# local secrets (Apify token etc.)
+.secrets/
+
+# supabase CLI local temp
+supabase/.temp/
+
+# Lead-gen runtime artifact (scout candidates dumped for the qualifier)
+state/lead-candidates.json
+
+# debug/cache artifacts
+_l3_review.json
+__pycache__/
+*.pyc
