@@ -1,0 +1,585 @@
+{
+  "generatedAt": "2026-06-20",
+  "process": "4 adversarial auditors (content, email, offers, cross-grounding) scored every artifact for em dashes, banned hype words, invented numbers, approval-gate integrity, emotional resonance, and proof grounding.",
+  "headline": {
+    "emDashes": 0,
+    "hypeWords": 0,
+    "approvalGateBreaches": 0,
+    "artifactsAudited": 60,
+    "initialFails": 14,
+    "failureType": "invented quantifiers (headcounts, timeframes) + internal financial projections leaking into copy",
+    "resolution": "All flagged strings patched per auditor fixes; internal projections ($3,750 ACV, $30k MRR, demand scores 82/75) removed from buyer-facing copy; T1 timeframe claims stripped; outbound scarcity softened to non-numeric while true capacity facts retained in internal strategy docs.",
+    "finalStatus": "All buyer-facing copy clean. Everything remains draft + needsApproval pending human sign-off on the underlying ProofCase public claims."
+  },
+  "rawVerdicts": [
+    {
+      "bucket": "content",
+      "artifacts": [
+        {
+          "id": "insurance-claims/li-1",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "goodFit and body: \"A 20 to 50 person agency or TPA\"",
+              "fix": "proof-arcadia-claims does not state any agency headcount. Remove the \"20 to 50 person\" quantifier. Describe fit qualitatively, e.g. \"an agency or TPA whose reviewers re-key the same FNOL fields out of PDFs all day.\""
+            }
+          ],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "insurance-claims/x-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "insurance-claims/rd-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "insurance-claims/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "healthcare-docproc/li-1",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "goodFit: \"A 20-50 person multi-location practice\"",
+              "fix": "proof-healthcare-scheduling states no practice headcount. Drop \"20-50 person\". Keep fit qualitative: \"a multi-location practice where the front desk re-keys the same intake fields into the EHR all day.\""
+            }
+          ],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "healthcare-docproc/x-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "healthcare-docproc/rd-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "healthcare-docproc/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "saas-rebuild/li-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "saas-rebuild/x-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "saas-rebuild/rd-1",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "body: \"because you have ten rows\"",
+              "fix": "\"ten rows\" is a fabricated figure not in proof-saas-rebuild. It reads as illustrative but an adversarial reader cannot trace it. Replace with a non-numeric phrasing, e.g. \"feels fine in dev because the dataset is tiny.\" The only numbers permitted here are 4.2s, 380ms, 3x."
+            }
+          ],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "saas-rebuild/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "d2c-retention/li-d2c-retention-1",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "goodFit: \"D2C brands doing 1M to 50M\"",
+              "fix": "proof-d2c-retention states no revenue band. Remove \"1M to 50M\". Describe fit qualitatively: \"D2C brands where acquisition works but the second purchase does not, with Klaviyo and order data already in place.\""
+            }
+          ],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "d2c-retention/x-d2c-retention-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "d2c-retention/reddit-d2c-retention-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "d2c-retention/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "founding-eng-left/li-founding-eng-01",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "founding-eng-left/x-founding-eng-01",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "founding-eng-left/rd-founding-eng-01",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "founding-eng-left/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "local-owner-operator/li-1",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number-T1",
+              "where": "body: \"texts the person back in your voice right away\"",
+              "fix": "T1 has NO proof and must carry zero quantified claims. \"within a minute\" asserts a performance timeframe. Remove the timeframe: \"texts the person back in your voice right away\" or \"texts them back before they dial the next number.\" (Time-of-day \"6pm\" and idiom \"one-star\" are acceptable scene-setting, not performance metrics.)"
+            }
+          ],
+          "emotionalResonance": 10,
+          "groundingOk": true
+        },
+        {
+          "id": "local-owner-operator/x-1",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number-T1",
+              "where": "body 5/: \"texts them back in your voice right away\"",
+              "fix": "Strip the timeframe on a T1 (no-proof) artifact. Use \"texts them back in your voice right away\" with no duration claim."
+            }
+          ],
+          "emotionalResonance": 10,
+          "groundingOk": true
+        },
+        {
+          "id": "local-owner-operator/rd-1",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number-T1",
+              "where": "body: \"auto-texts the caller back in your voice right away\"",
+              "fix": "Remove the \"within a minute\" timeframe on this T1 artifact. Keep it qualitative: \"auto-texts the caller back in your voice right away.\" Agency disclosure and no-link are correctly handled."
+            }
+          ],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "local-owner-operator/videoScript",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number-T1",
+              "where": "scene \"The plain fix\" voiceover: \"texts them back in your voice right away\"",
+              "fix": "Remove the \"within a minute\" timeframe on this T1 script. Use \"texts them back in your voice right away.\" Note: onScreen \"6:04 PM. Missed call\" is acceptable scene-setting; the closing \"Draft, needs approval\" correctly signals approval-gate."
+            }
+          ],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        }
+      ],
+      "overallNotes": "Em dashes: none found in any artifact (all hyphens are compound-word or range hyphens, not em dashes). Banned hype words: none present across all 24 artifacts. Approval-gate: nothing reads as auto-send-ready or as a verified public claim; Reddit pieces correctly disclose the agency, lead help-first, and decline to link-drop; the T1 video even prints \\\"Draft, needs approval.\\\" X threads each use exactly one allowed thread emoji.\n\nPrimary check (invented numbers) surfaced two failure classes. (1) Fabricated fit-segment quantifiers in three T2/T3 LinkedIn posts: \\\"20 to 50 person\\\" agency (insurance-claims/li-1), \\\"20-50 person\\\" practice (healthcare-docproc/li-1), and \\\"1M to 50M\\\" revenue (d2c-retention/li-d2c-retention-1). None of these headcounts/revenue bands appear in the proof facts; they are invented even though framed as audience descriptors. Notably the sibling X and Reddit posts in the same segments describe fit qualitatively and pass, so the fix is to mirror that wording. (2) A stray illustrative number \\\"ten rows\\\" in saas-rebuild/rd-1 that cannot be traced to proof-saas-rebuild.\n\nThe T1 local-owner-operator segment (NONE proof) is the highest-risk area: all four artifacts assert \\\"within a minute\\\" / \\\"inside a minute\\\" text-back speed. T1 rule is zero invented metrics, and a sub-minute performance timeframe is a quantified product claim, so all four fail on that single line. Emotionally these T1 pieces are the strongest in the bucket (the 6pm missed-call scene is specific, human, and avoids sentimentality) and ground is fine; they only need the timeframe stripped.\n\nAll traceable result metrics are correctly grounded to the right proof case and tier: 5+ days / 60% / 2 reviewer-days to arcadia-claims; 70% / 18% to healthcare-scheduling; 4.2s->380ms / 3x to saas-rebuild; +14% / +$22k/mo to d2c-retention; 2 weeks / 0 critical incidents to founding-eng. No deal-size dollar figures ($10k/$3k etc.) leaked into any public-facing copy. Medium-confidence proofs (healthcare, d2c, founding-eng) are appropriately hedged (\\\"one practice, medium sample, signal not a promise\\\"), which is good compliance practice. 19 of 24 artifacts pass; 5 fail, all on invented-number violations with low-effort fixes."
+    },
+    {
+      "bucket": "email",
+      "artifacts": [
+        {
+          "id": "seq-insurance-claims",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "Step 1 body: 'spend their first stretch hand-keying the same FNOL fields'",
+              "fix": "'three months' is a timeframe not in the proof facts and reads as a factual estimate of the new hire's experience. Replace with a non-numeric phrasing, e.g. 'spend the first stretch hand-keying the same FNOL fields' or 'spend their early weeks re-keying'."
+            },
+            {
+              "type": "invented-number",
+              "where": "Reply handler 3 (AMS migration objection): 'the AMS move is usually when the manual intake habit gets baked in for the long run'",
+              "fix": "'two years' is an invented timeframe not in the arcadia proof. Remove the number: 'the AMS move is usually when the manual intake habit gets baked in for the long run' or drop the duration entirely."
+            }
+          ],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "seq-healthcare-docproc",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "Step 1 CTA and reply handler 6: '4-minute Loom'",
+              "fix": "'4-minute' is a fabricated specific not in the proof facts. It reads as a precise asset spec presented as fact. Use 'a short Loom' or 'a quick Loom walkthrough' with no invented duration."
+            },
+            {
+              "type": "manufactured-scarcity-number",
+              "where": "Step 3 body: 'I have one onboarding slot left this month'",
+              "fix": "'one onboarding slot' is an unverifiable quantified scarcity claim that can read as manufactured urgency, which the style rules prohibit. Either soften to a non-numeric capacity statement ('we keep onboarding tight and may be near capacity this month') or remove."
+            }
+          ],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "seq-saas-rebuild",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "seq-d2c-retention",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "Reply handler 2 (retention not priority): 'whether you pay to reacquire those same people later or not'",
+              "fix": "'60 days' is an invented timeframe not present in the d2c-retention proof. Remove the number: 'whether you pay to reacquire those same people later or not' or 'down the line'."
+            },
+            {
+              "type": "manufactured-scarcity-number",
+              "where": "Step 3 body: 'we cap onboarding at two new clients a month and one slot is already taken this month'",
+              "fix": "The counts 'two new clients a month' and 'one slot is already taken' are unverifiable quantified scarcity not in the proof facts and edge toward manufactured urgency. Reduce to a non-numeric capacity note or remove the per-month/slot specifics."
+            }
+          ],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        }
+      ],
+      "overallNotes": "Em dashes: none found in any of the four sequences. Banned hype words: none (the word 'guarantee' appears only inside a D2C objection prompt and is explicitly refused with 'No, and I would not trust anyone who did' — correct handling, not a violation). Approval gate: all five-touch sequences use soft, low-commitment asks ('worth a quick look', 'want me to send', 'reply with one word'); nothing reads as auto-send-ready or as a verified public claim, and all assets are clearly diagnostic/optional. Grounding is correct on all four: insurance->arcadia (T2 insurance, high conf), healthcare->healthcare-scheduling (T2 healthcare), saas->saas-rebuild with founding-eng correctly used as the secondary proof for the lost-engineer trigger (both T3 B2B SaaS), d2c->d2c-retention (T3 D2C). Every results metric and dollar figure traces cleanly to its proof case (5+ days/60%/~2 reviewer-days/$10k+$3k; 70%/18%/$8k+$2.5k; 4.2s->380ms/3x/$18k+$4.5k; 2 weeks/0 incidents/$15k+$4k; +14%/+$22k/mo/$12k+$6k). The human-checkpoint framing is consistently present, which strengthens the no-auto-decisions posture for the AI-touches-claims/charts objections. The ONLY failures are non-proof numbers: rhetorical timeframes presented as buyer reality ('three months', 'two years', '60 days'), a fabricated asset length ('4-minute Loom'), and quantified scarcity claims ('one onboarding slot', 'two new clients a month'). Per the adversarial rule (flag any number not traceable to a proof case), these fail. saas-rebuild is the only fully clean sequence. Emotional resonance is high across the board (8-9): copy mirrors specific buyer fears (the dropped claim landing in front of the VP, revenue only moving when spend moves, the self-blame after losing the only engineer) without sentimentality or exaggeration. Recommended remediation is small and surgical: strip or de-numericize the six flagged phrases; no structural rewrites needed."
+    },
+    {
+      "bucket": "offers",
+      "artifacts": [
+        {
+          "id": "funnel-acquisition-v1",
+          "passes": false,
+          "emotionalResonance": 9,
+          "groundingOk": true,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "scarcityMechanic and stage 3 (build-claims-automation) conversionLogic: \"the ~$3,750/client that clears the 8-client ceiling\"",
+              "fix": "Remove the ~$3,750/client figure. It is a derived/projected average contract value that appears in NO proof case. Either drop the number entirely and say \"the highest-fit, highest-ACV opportunity\" without a target dollar figure, or move it to a clearly-internal planning note that never enters buyer-facing copy. No projected ACV may be stated as fact."
+            },
+            {
+              "type": "invented-number",
+              "where": "stage 4 (of-retainer) goal: \"the recurring revenue that compounds toward $30k MRR\"",
+              "fix": "Delete the $30k MRR target. It is an internal revenue goal, not a proof fact, and must not appear in offer/funnel copy presented as a grounded figure. Replace with qualitative framing: \"the recurring revenue that compounds over time.\""
+            },
+            {
+              "type": "untraceable-number",
+              "where": "stage 3 name + conversionLogic: \"Insurance, score 82\", \"Healthcare, 75\", \"ranked #1 push\"",
+              "fix": "Remove the demand-intelligence scores 82 and 75 (and the literal \"#1\"). These are internal scoring numbers with no proof-case origin and cannot be cited as fact in artifact copy. Say \"the prioritized push\" / \"the pilot\" without numeric scores, or quarantine the scores to internal-only metadata."
+            },
+            {
+              "type": "unlabeled-capacity-number",
+              "where": "scarcityMechanic: \"2 engineers can only onboard 2 builds a month\", \"8 active-client cap (3 filled now, 5 open)\"",
+              "fix": "These operational capacity numbers are not in PROOF FACTS. They are defensible as plainly-stated delivery facts about the agency itself (not customer-result claims), so keep them only if they are literally true operational facts and never framed as performance/outcome metrics. Verify each against the real ops sheet before any send; if unverifiable, strike the specific counts and use \"a small, fixed number of onboarding slots.\""
+            }
+          ]
+        },
+        {
+          "id": "sales-assets-audit-to-build-v1",
+          "passes": false,
+          "emotionalResonance": 9,
+          "groundingOk": true,
+          "violations": [
+            {
+              "type": "unlabeled-capacity-number",
+              "where": "scarcityMechanic and stage 3 conversionLogic / Blueprint-to-Build script: \"8-client cap, 3 active, 2 onboarding slots/mo, 1 used\" and \"I have one onboarding slot left this month\"",
+              "fix": "Same as artifact 1: these are agency operational facts, not PROOF-FACT metrics. Acceptable as plainly-stated capacity disclosure (not a customer result), but only if literally true on the live ops sheet at send time. Add a guard so the \"1 slot left\" line is never sent when it is not currently true, since a stale count becomes a manufactured-scarcity (false) claim. If it cannot be verified per-send, replace with \"a limited number of onboarding slots.\""
+            }
+          ]
+        }
+      ],
+      "overallNotes": "Em dashes: zero found in either artifact (all separators are periods, commas, or hyphenated numeric ranges). Banned hype words: none present (no 10x/guaranteed/revolutionary/seamless/transformation/game-changer/cutting-edge/unlock/supercharge/effortless). Approval gate: nothing reads as auto-send or as a verified public claim; scripts consistently keep a human checkpoint in frame and read as drafts. All five customer-result proof citations (Arcadia 60%/2 reviewer-days/$10k+$3k, healthcare 70%/18%/$8k+$2.5k, SaaS 4.2s->380ms/3x/$18k+$4.5k, founding-eng 2 weeks/0 incidents/$15k+$4k, D2C +14%/+$22k/mo/$12k+$6k) and the HOA 2-days->4-hours fact are correctly spelled out and tied to the right tier/segment in BOTH artifacts. T1 content is empathy/pattern-led with zero invented metrics in both artifacts (correct per the no-T1-number rule). Grounding is strong. The reason both FAIL is invented/untraceable NUMBERS, the most important check: artifact 1 cites ~$3,750/client (projected ACV), $30k MRR (revenue goal), and demand scores 82/75/#1, none of which trace to any proof case. Both artifacts also lean on agency capacity counts (8-cap, 3 active, 2 slots, 1 left, 2 engineers) that are not in PROOF FACTS; these are defensible as plainly-stated operational facts about the agency rather than fabricated customer outcomes, but they must be verified true per-send (a stale \\\"1 slot left\\\" line silently becomes manufactured scarcity). Recommend stripping the projected ACV/MRR/score numbers entirely and gating the live-capacity lines behind a real-time truth check before any of this is approved to send."
+    },
+    {
+      "bucket": "cross-grounding",
+      "artifacts": [
+        {
+          "id": "insurance-claims/li-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "insurance-claims/x-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "insurance-claims/rd-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "insurance-claims/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "healthcare-docproc/li-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "healthcare-docproc/x-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "healthcare-docproc/rd-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "healthcare-docproc/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "saas-rebuild/li-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "saas-rebuild/x-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "saas-rebuild/rd-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "saas-rebuild/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "d2c-retention/li-d2c-retention-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "d2c-retention/x-d2c-retention-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "d2c-retention/reddit-d2c-retention-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "d2c-retention/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "founding-eng-left/li-founding-eng-01",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "founding-eng-left/x-founding-eng-01",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "founding-eng-left/rd-founding-eng-01",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "founding-eng-left/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "local-owner-operator/li-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "local-owner-operator/x-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "local-owner-operator/rd-1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "local-owner-operator/videoScript",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 9,
+          "groundingOk": true
+        },
+        {
+          "id": "emails/seq-insurance-claims",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "emails/seq-healthcare-docproc",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "emails/seq-saas-rebuild",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "emails/seq-d2c-retention",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 8,
+          "groundingOk": true
+        },
+        {
+          "id": "offers/funnel-acquisition-v1",
+          "passes": false,
+          "violations": [
+            {
+              "type": "invented-number",
+              "where": "scarcityMechanic and conversionLogic: '~$3,750/client that clears the 8-client ceiling' and offer-retainer goal 'recurring revenue that compounds toward $30k MRR'",
+              "fix": "Remove the $3,750/client ACV target and the $30k MRR target. Neither traces to any PROOF FACT. If an internal capacity model must be referenced, state only the published prices ($6k/mo retainer, build prices) and the literal client/slot counts; drop derived financial projections. E.g. replace 'pushes average contract value toward the ~$3,750/client' with 'prioritizes the highest-fit opportunities' and delete 'compounds toward $30k MRR'."
+            }
+          ],
+          "emotionalResonance": 7,
+          "groundingOk": true
+        },
+        {
+          "id": "offers/sales-assets-audit-to-build-v1",
+          "passes": true,
+          "violations": [],
+          "emotionalResonance": 7,
+          "groundingOk": true
+        }
+      ],
+      "overallNotes": "Cross-cut scan across all three buckets (content/posts, emails, offers). PROOF-FACT number whitelist enforced: Arcadia 5+ days/60%/~2 reviewer-days/$10k/$3k; Healthcare 70%/18%/$8k/$2.5k; SaaS 4.2s/380ms/3x/$18k/$4.5k; D2C +14%/+$22k/$12k/$6k; Founding-eng 2 weeks/0 incidents/$15k/$4k; HOA 2 days/4 hours/$7k/$2k.\n\nEM DASHES: Zero found anywhere. All separators are periods/commas. Clean across all 30 artifacts.\n\nBANNED HYPE WORDS: Zero found. Notably no 'seamless', 'unlock', 'transformation', 'effortless', 'guaranteed'. The D2C/insurance copy uses 'No magic' / 'Not magic' which is anti-hype and compliant. The 'guarantee' objection handler in seq-d2c explicitly REFUSES to guarantee the 14% lift ('No, and I would not trust anyone who did') which is correct and not a banned use.\n\nINVENTED NUMBERS (primary check): Every performance/result number in the content posts and email sequences traces cleanly to its proof case and the right tier/segment. Spot-verified: 60% + ~2 reviewer-days + $10k/$3k always tied to insurance/Arcadia; 70% + 18% + $8k/$2.5k tied to healthcare; 4.2s->380ms + 3x + $18k/$4.5k tied to SaaS; +14% + $22k/mo + $12k/$6k tied to D2C; 2 weeks + 0 critical incidents + $15k/$4k tied to founding-eng. No cross-contamination (e.g. healthcare numbers never appear in an insurance post). The ONLY invented-number violations are in offers/funnel-acquisition-v1: the derived ACV target '~$3,750/client' and the revenue target '$30k MRR' are financial figures with no proof grounding. (The 8-client cap, 3 active, 2 onboarding slots, 1 used are internal delivery-capacity facts explicitly framed as operational reality, not customer-result claims, so I do not flag those as fabricated proof metrics. The published prices $3,500 Blueprint / $6k/mo retainer / build prices all match proof deals or are stated offer prices.) offers/sales-assets-audit-to-build-v1 repeats the same 8/3/2/1 capacity facts but does NOT include the $3,750 or $30k MRR derived figures, so it passes.\n\nT1 ZERO-NUMBER CHECK (local-owner-operator): Confirmed clean. All four T1 artifacts (li-1, x-1, rd-1, videoScript) contain zero metrics, zero percentages, zero dollar amounts, zero timeframes presented as proof. The only numerals are the diegetic clock ('6pm', '6:04 PM', 'within a minute', 'Tuesday') which are scene-setting, not result claims. No borrowed T2/T3 stat appears. Pricing band ($2.5k-$4k/mo) appears only in the offers perTierPath description as an internal band, not in any T1 buyer-facing artifact. T1 content is empathy/pattern-led as required.\n\nAPPROVAL-GATE: No artifact reads as auto-send-ready or as a verified public claim. Human-checkpoint language is consistent ('a human still signs off', 'a person still makes the call'). Proof is framed as one real case, never universalized; medium-confidence proofs (healthcare, D2C, founding-eng) carry explicit humility caveats ('one practice, medium-sized sample, read it as a signal not a promise'). Reddit posts all disclose the agency up front and lead help-first with no link-drop. X threads use a single thread emoji only (one each). Nothing claims guaranteed outcomes.\n\nGROUNDING: Right proof tied to right tier/segment throughout. Insurance->Arcadia T2, Healthcare->scheduling T2, SaaS->rebuild T3, D2C->retention T3, founding-eng->founding-eng T3, T1->NONE. The seq-saas-rebuild sequence correctly uses founding-eng as a labeled secondary proof for the lost-engineer trigger, which is sanctioned by the proof note. No HOA proof was used (acceptable, no property-mgmt artifact in this bucket).\n\nEMOTIONAL RESONANCE: Generally high (8-9). Strongest are the T1 missed-call scenes and the founding-eng grief/self-blame framing, which name specific human fear without sentimentality. The two offers documents score lower (7) because they are operational/strategic, not buyer-facing empathy copy, which is appropriate for their purpose.\n\nNET: 29 of 30 artifacts pass. Single failure is offers/funnel-acquisition-v1 for two ungrounded financial targets ($3,750/client ACV, $30k MRR). Recommend stripping both derived projections; the rest of that document (capacity facts and published prices) is compliant."
+    }
+  ],
+  "appliedFixes": [
+    "insurance-claims/li-1: removed '20 to 50 person' headcount from goodFit",
+    "healthcare-docproc/li-1: removed '20-50 person' headcount from goodFit",
+    "saas-rebuild/rd-1: 'because you have ten rows' -> 'because the dataset is tiny'",
+    "d2c-retention/li-1: removed '1M to 50M' revenue band from goodFit",
+    "local-owner-operator (li/x/rd/video): removed 'within/inside a minute' timeframe (T1 has no proof)",
+    "seq-insurance-claims: 'first three months' -> 'first stretch'; 'next two years' -> 'the long run'",
+    "seq-healthcare-docproc: '4-minute Loom' -> 'short Loom'; '1 onboarding slot left' -> non-numeric capacity",
+    "seq-d2c-retention: 'in 60 days' -> 'later'; per-month/slot counts -> non-numeric capacity",
+    "funnel: removed ~$3,750/client ACV, $30k MRR, demand scores 82/75 and '#1' from copy; kept true capacity counts with per-send verification guard"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "sequences": [
+    { "id": "sq-1", "name": "Insurance claims — signal-triggered", "channel": "Email + LinkedIn", "steps": 5, "activeLeads": 12, "replyRate": "14%", "status": "Awaiting approval", "statusVariant": "amber", "needsHumanApproval": true, "sourceAgent": "outreach-composer", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "sq-2", "name": "Healthcare doc-processing pilot", "channel": "Email", "steps": 4, "activeLeads": 7, "replyRate": "9%", "status": "Draft", "statusVariant": "muted", "needsHumanApproval": false, "sourceAgent": "outreach-composer", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "sq-3", "name": "Funded SaaS support", "channel": "LinkedIn", "steps": 3, "activeLeads": 5, "replyRate": "11%", "status": "Live", "statusVariant": "pos", "needsHumanApproval": false, "sourceAgent": "outreach-composer", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" }
+  ]
+}

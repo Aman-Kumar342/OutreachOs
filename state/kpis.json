@@ -1,0 +1,8 @@
+{
+  "kpis": [
+    { "id": "mrr", "label": "Current MRR", "value": "$5,000", "meta": "17% to target", "delta": { "value": "+0%", "direction": "flat" }, "spark": [3.4, 3.6, 4.0, 4.1, 4.5, 4.7, 5.0], "accent": true },
+    { "id": "target", "label": "Target MRR", "value": "$30,000", "meta": "6-month goal", "spark": [5, 9, 14, 19, 24, 30] },
+    { "id": "clients", "label": "Active Clients", "value": "3 / 8", "meta": "5 slots remaining" },
+    { "id": "onboarding", "label": "Onboarding Slots", "value": "1 / 2", "meta": "Resets in 16 days" }
+  ]
+}

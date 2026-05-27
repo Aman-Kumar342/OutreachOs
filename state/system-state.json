@@ -1,0 +1,101 @@
+{
+  "id": "system_outreachos",
+  "name": "Outreach OS",
+  "version": "0.1.0",
+  "specVersion": "Revenue Intelligence Engine v4.0",
+  "createdAt": "2026-06-12T00:00:00.000Z",
+  "updatedAt": "2026-06-15T00:00:00.000Z",
+  "sourceAgent": "codex",
+  "confidence": "medium",
+  "goals": {
+    "currentMrr": 5000,
+    "targetMrr": 30000,
+    "timelineMonths": 6,
+    "targetAverageMrrPerClient": 3750
+  },
+  "capacity": {
+    "engineers": 2,
+    "maxActiveClients": 8,
+    "activeClients": 3,
+    "onboardingSlotsPerMonth": 2,
+    "usedOnboardingSlotsThisMonth": 1,
+    "qualificationMode": "normal"
+  },
+  "throttle": {
+    "minLeadScore": 62,
+    "minBudgetTier": 2000,
+    "priceFloorMultiplier": 1.0
+  },
+  "currentStage": "S1",
+  "stages": [
+    { "id": "S1", "mrrFloor": 5000, "mrrTarget": 30000, "horizon": "months 0-6", "team": "2 engineers", "mix": "1xT1, 3xT2, 2xT3", "lever": "Raise ACV", "current": true },
+    { "id": "S2", "mrrFloor": 30000, "mrrTarget": 60000, "horizon": "months 6-12", "team": "3-4 engineers + part-time PM", "mix": "4xT2, 3xT3, 1xT4", "lever": "Hire on signal, land 1 enterprise anchor", "current": false },
+    { "id": "S3", "mrrFloor": 60000, "mrrTarget": 100000, "horizon": "months 12-18", "team": "5-7 engineers + sales + ops", "mix": "3xT2, 4xT3, 2xT4 + productized retainer", "lever": "Productize, separate sales from delivery", "current": false },
+    { "id": "S4", "mrrFloor": 100000, "mrrTarget": 150000, "horizon": "months 18-24", "team": "7-10 + GTM team", "mix": "T3/T4 anchors + productized arm", "lever": "Compound (product MRR off hours)", "current": false }
+  ],
+  "capacityModel": {
+    "engineers": 2,
+    "deliveryMultiplier": 3.5,
+    "productizationOffload": 0,
+    "capacityCeiling": 7,
+    "activeClients": 3
+  },
+  "hiringTriggers": [
+    { "role": "Engineer #3", "when": ["Trailing 3-month avg MRR >= $25k", "Signed pipeline >= 2 months of #3 loaded cost", "You booked >50 hrs/week for 4+ weeks"], "status": "not-yet" },
+    { "role": "Engineer #4", "when": ["MRR >= $45k", "Onboarding queue 2+ clients waiting > 3 weeks", "An existing engineer can run delivery for a new hire"], "status": "not-yet" },
+    { "role": "PM / ops (before eng #5)", "when": ["4 engineers and you are the scoping/scheduling bottleneck"], "status": "not-yet" },
+    { "role": "Sales (SDR/AE)", "when": ["Stage S3", "MRR >= $60k"], "status": "not-yet" },
+    { "role": "CS / account manager", "when": ["Stage S4", "Retention risk on T3/T4 accounts"], "status": "not-yet" }
+  ],
+  "agency": {
+    "services": [
+      "AI Voice Agent",
+      "Support Agent",
+      "Claims Automation",
+      "Copilot",
+      "Document Processing",
+      "CRM Automation"
+    ],
+    "capabilities": [
+      "OpenAI",
+      "Claude",
+      "LangGraph",
+      "Next.js",
+      "Python",
+      "Twilio",
+      "Azure"
+    ],
+    "priceFloors": [
+      {
+        "offer": "AI Voice Agent",
+        "setup": 5000,
+        "monthly": 2000
+      },
+      {
+        "offer": "Claims Automation",
+        "setup": 10000,
+        "monthly": 3000
+      }
+    ]
+  },
+  "approvalPolicy": {
+    "pricing": "human_required",
+    "guarantees": "human_required",
+    "outreachSend": "human_required",
+    "proposalSend": "human_required",
+    "publicClaims": "human_required"
+  },
+  "activePriorities": [
+    "Keep root Outreach OS as the canonical product",
+    "Run backend intelligence through Codex and Claude agent skills",
+    "Render current state in the Next.js command center",
+    "Add approval queues for pricing, outreach, proposals, and low-confidence recommendations",
+    "Use legacy ATLAS only as reference material"
+  ],
+  "architectureDecision": {
+    "canonicalProject": "root-outreachos",
+    "legacyAtlasPolicy": "reference_only",
+    "agentBackend": "codex_claude_skills_plus_state",
+    "conventionalBackendStatus": "defer_until_needed"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-06-17",
+  "isSampleData": true,
+  "note": "Trends derived from the analyzed peer set (topic mix + tags) plus niche staples, so suggestions stay in-context. Post ideas pair a real proof/offer with a live trend.",
+  "window": "Last 21 days",
+  "trendingHashtags": [
+    {
+      "tag": "AIagents",
+      "posts": 6,
+      "momentum": "hot",
+      "note": "Peak attention as teams replace tool stacks with single agents."
+    },
+    {
+      "tag": "coldemail",
+      "posts": 6,
+      "momentum": "steady",
+      "note": "Evergreen for the outbound crowd; deliverability angles overperform."
+    },
+    {
+      "tag": "GTM",
+      "posts": 6,
+      "momentum": "rising",
+      "note": "Signal-based GTM is the live conversation this week."
+    },
+    {
+      "tag": "buildinpublic",
+      "posts": 6,
+      "momentum": "steady",
+      "note": "Architecture teardowns reliably get saves and reposts."
+    },
+    {
+      "tag": "outbound",
+      "posts": 6,
+      "momentum": "rising",
+      "note": "Timing-over-volume takes are landing right now."
+    },
+    {
+      "tag": "productized",
+      "posts": 6,
+      "momentum": "rising",
+      "note": "Agencies moving from custom to packaged offers."
+    }
+  ],
+  "trendingTopics": [
+    {
+      "topic": "Cold Outreach",
+      "why": "24% of the peer set's posts and 1,057 avg engagement — an active lane in our niche.",
+      "volume": "10 posts in window",
+      "angle": "Counter the volume myth with one signal-based proof from delivery.",
+      "relevance": "high"
+    },
+    {
+      "topic": "AI Agents & Automation",
+      "why": "24% of the peer set's posts and 1,362 avg engagement — an active lane in our niche.",
+      "volume": "10 posts in window",
+      "angle": "Show the checkpoint-level architecture; be honest about the human-in-the-loop.",
+      "relevance": "high"
+    },
+    {
+      "topic": "Agency Growth & Ops",
+      "why": "17% of the peer set's posts and 708 avg engagement — an active lane in our niche.",
+      "volume": "7 posts in window",
+      "angle": "Tie a growth lever to a real capacity/retention number we hit.",
+      "relevance": "medium"
+    },
+    {
+      "topic": "Sales & Closing",
+      "why": "17% of the peer set's posts and 801 avg engagement — an active lane in our niche.",
+      "volume": "7 posts in window",
+      "angle": "Reframe objection-handling as upstream qualification.",
+      "relevance": "medium"
+    },
+    {
+      "topic": "Offers & Positioning",
+      "why": "12% of the peer set's posts and 515 avg engagement — an active lane in our niche.",
+      "volume": "5 posts in window",
+      "angle": "Use the productization test; name the outcome, not the deliverable.",
+      "relevance": "medium"
+    }
+  ],
+  "postIdeas": [
+    {
+      "id": "xi-1",
+      "idea": "Rank the 4 buying signals that convert for us, newest-exec first.",
+      "angle": "Ranked List",
+      "format": "single",
+      "basedOn": "Signal-based outreach we run in delivery",
+      "trendTie": "GTM"
+    },
+    {
+      "id": "xi-2",
+      "idea": "Teardown: the agent that routes every cold reply (interested/not now/not me).",
+      "angle": "Build-in-Public Teardown",
+      "format": "thread",
+      "basedOn": "proof-arcadia-claims (triage agent pattern)",
+      "trendTie": "AIagents"
+    },
+    {
+      "id": "xi-3",
+      "idea": "Contrarian: 'Your agency doesn't have a lead problem, it has a follow-up problem.'",
+      "angle": "Contrarian",
+      "format": "single",
+      "basedOn": "Outbound follow-up gap we fix",
+      "trendTie": "outbound"
+    },
+    {
+      "id": "xi-4",
+      "idea": "Before/after: 4.2s -> 380ms page load at 3x data volume.",
+      "angle": "Proof Drop",
+      "format": "single",
+      "basedOn": "proof-saas-rebuild",
+      "trendTie": "SaaS"
+    },
+    {
+      "id": "xi-5",
+      "idea": "The 4-question productization test, with our healthcare intake as the example.",
+      "angle": "Ranked List",
+      "format": "single",
+      "basedOn": "proof-healthcare-scheduling",
+      "trendTie": "productized"
+    },
+    {
+      "id": "xi-6",
+      "idea": "Why we price on outcome ('2 reviewer-days/week back'), not on the tech.",
+      "angle": "Contrarian",
+      "format": "single",
+      "basedOn": "proof-arcadia-claims",
+      "trendTie": null
+    }
+  ]
+}

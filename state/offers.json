@@ -1,0 +1,170 @@
+{
+  "offers": [
+    {
+      "id": "of-audit",
+      "name": "Opportunity Audit",
+      "tier": 0,
+      "tierName": "Free assessment",
+      "setup": 0,
+      "monthly": 0,
+      "scores": {
+        "demand": 90,
+        "saturation": 40,
+        "margin": 0,
+        "closeRate": 35,
+        "capacity": 95,
+        "compound": 64
+      },
+      "lifecycle": "scale",
+      "status": "Top of funnel",
+      "statusVariant": "muted",
+      "sourceAgent": "offer-intelligence",
+      "confidence": "high",
+      "createdAt": "2026-06-14T00:00:00.000Z",
+      "updatedAt": "2026-06-15T00:00:00.000Z",
+      "targetBuyerTiers": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "productizationLevel": "none"
+    },
+    {
+      "id": "of-blueprint",
+      "name": "AI Readiness Blueprint",
+      "tier": 1,
+      "tierName": "1-week sprint",
+      "setup": 3500,
+      "monthly": 0,
+      "scores": {
+        "demand": 72,
+        "saturation": 55,
+        "margin": 78,
+        "closeRate": 48,
+        "capacity": 80,
+        "compound": 67
+      },
+      "lifecycle": "scale",
+      "status": "Validated",
+      "statusVariant": "pos",
+      "sourceAgent": "offer-intelligence",
+      "confidence": "high",
+      "createdAt": "2026-06-14T00:00:00.000Z",
+      "updatedAt": "2026-06-15T00:00:00.000Z",
+      "targetBuyerTiers": [
+        "T2",
+        "T3"
+      ],
+      "productizationLevel": "L1"
+    },
+    {
+      "id": "of-claims",
+      "name": "Claims Automation Build",
+      "tier": 2,
+      "tierName": "4\u20138 week build",
+      "setup": 10000,
+      "monthly": 3000,
+      "scores": {
+        "demand": 88,
+        "saturation": 60,
+        "margin": 82,
+        "closeRate": 41,
+        "capacity": 70,
+        "compound": 74
+      },
+      "lifecycle": "scale",
+      "status": "Push",
+      "statusVariant": "accent",
+      "sourceAgent": "offer-intelligence",
+      "confidence": "high",
+      "createdAt": "2026-06-14T00:00:00.000Z",
+      "updatedAt": "2026-06-15T00:00:00.000Z",
+      "targetBuyerTiers": [
+        "T2"
+      ],
+      "productizationLevel": "L2"
+    },
+    {
+      "id": "of-docproc",
+      "name": "Document Processing Copilot",
+      "tier": 2,
+      "tierName": "3\u20136 week build",
+      "setup": 8000,
+      "monthly": 2500,
+      "scores": {
+        "demand": 70,
+        "saturation": 30,
+        "margin": 80,
+        "closeRate": 38,
+        "capacity": 75,
+        "compound": 66
+      },
+      "lifecycle": "validate",
+      "status": "Pilot",
+      "statusVariant": "blue",
+      "sourceAgent": "offer-intelligence",
+      "confidence": "medium",
+      "createdAt": "2026-06-14T00:00:00.000Z",
+      "updatedAt": "2026-06-15T00:00:00.000Z",
+      "targetBuyerTiers": [
+        "T2"
+      ],
+      "productizationLevel": "L1"
+    },
+    {
+      "id": "of-voice",
+      "name": "AI Voice Agent",
+      "tier": 2,
+      "tierName": "2\u20134 week build",
+      "setup": 5000,
+      "monthly": 2000,
+      "scores": {
+        "demand": 64,
+        "saturation": 88,
+        "margin": 44,
+        "closeRate": 30,
+        "capacity": 60,
+        "compound": 48
+      },
+      "lifecycle": "retire",
+      "status": "Demoted",
+      "statusVariant": "amber",
+      "sourceAgent": "offer-intelligence",
+      "confidence": "high",
+      "createdAt": "2026-06-14T00:00:00.000Z",
+      "updatedAt": "2026-06-15T00:00:00.000Z",
+      "targetBuyerTiers": [
+        "T1"
+      ],
+      "productizationLevel": "none"
+    },
+    {
+      "id": "of-retainer",
+      "name": "Embedded AI Partner",
+      "tier": 4,
+      "tierName": "Monthly retainer",
+      "setup": 0,
+      "monthly": 6000,
+      "scores": {
+        "demand": 66,
+        "saturation": 35,
+        "margin": 86,
+        "closeRate": 55,
+        "capacity": 50,
+        "compound": 72
+      },
+      "lifecycle": "test",
+      "status": "Testing",
+      "statusVariant": "muted",
+      "sourceAgent": "offer-intelligence",
+      "confidence": "low",
+      "createdAt": "2026-06-14T00:00:00.000Z",
+      "updatedAt": "2026-06-15T00:00:00.000Z",
+      "targetBuyerTiers": [
+        "T3",
+        "T4"
+      ],
+      "productizationLevel": "L1"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "current": {
+    "weekOf": "Week of June 9, 2026",
+    "summaries": [
+      { "key": "market", "label": "Market", "variant": "pos", "text": "MVP-to-production rescue is surging: 8k+ AI-built startups need rebuilds, budgets $50k-$500k, and the category is not fully repriced yet." },
+      { "key": "competitor", "label": "Competitor", "variant": "blue", "text": "The Notus anchors rescue low at $7.5k fixed (client owns code). Generic AI automation compressed ~35% since 2024; managed voice is $99-500/mo." },
+      { "key": "opportunity", "label": "Opportunity", "variant": "accent", "text": "Push an outcome-priced MVP-to-production rescue (T3) above the $7.5k anchor with a production retainer; hold the T2 vertical workflow as the L2 productization target." },
+      { "key": "threat", "label": "Threat", "variant": "amber", "text": "Standalone voice agents and generic 'automate with AI' are commoditizing; info-product 'AI agency blueprint' noise saturates the content space. Avoid both positionings." }
+    ],
+    "predictions": [
+      { "claim": "MVP-to-production rescue stays under-priced through Q3 (pricing power holds)", "confidence": "medium", "status": "open" },
+      { "claim": "Outcome-priced rescue + retainer beats fixed-bid (The Notus) on ACV", "confidence": "medium", "status": "open" },
+      { "claim": "Contrarian + real-data content outperforms how-to for our reach", "confidence": "low", "status": "open" }
+    ],
+    "sourceAgent": "external-intelligence",
+    "report": "docs/competitor-intelligence-2026.md"
+  },
+  "history": []
+}

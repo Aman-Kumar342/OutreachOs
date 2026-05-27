@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "purpose": "Step 0 Discovery, LinkedIn lane. Curated list of creators/operators to scrape for content analysis (topics, wording, outlier posts). Scrape is GATED: nothing runs until status flips to approved per row by the human.",
+  "status": "scraped",
+  "createdAt": "2026-06-15",
+  "scrapeResult": {
+    "scrapedAt": "2026-06-15",
+    "profilesScraped": 14,
+    "postsCollected": 420,
+    "creatorsAnalyzed": 13,
+    "costUsd": 0.84,
+    "writesTo": ["state/linkedin-raw/all-posts.json", "state/linkedin-analysis.json", "state/linkedin-posts.json"],
+    "shownAt": "/linkedin",
+    "excludedAfterScrape": [{ "slug": "lasse-flagstad", "reason": "reshare-only feed, no original posts captured in window" }]
+  },
+  "scrapeTool": {
+    "provider": "apify",
+    "actor": "harvestapi~linkedin-profile-posts",
+    "actorTitle": "LinkedIn Profile Posts Scraper (No Cookies)",
+    "pricing": "pay-per-event, ~$0.002 per post (validation: $0.06 for 30 posts)",
+    "tokenRef": ".secrets/apify.token (local only, not committed)",
+    "accountCapUsd": 5,
+    "decision": "Claude agents cannot full-scrape LinkedIn (login wall, only indexed snippets, paraphrase not verbatim, no engagement). Apify pulls raw posts + engagement; Claude does the analysis layer. Validated 2026-06-15.",
+    "note": "needs-resolution handles were searched to a real public profile URL and headline-matched before scraping. No fabricated URLs. 4 could not be confirmed and are excluded."
+  },
+  "resolved": {
+    "joonhyeok-ahn": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "diego-sainz-balboa": "https://www.linkedin.com/in/diego-sainz-balboa/",
+    "milantahliani": "https://www.linkedin.com/in/milantahliani/",
+    "dheemanth-hd": "https://in.linkedin.com/in/dheemanth-hd/",
+    "antonioromero1": "https://www.linkedin.com/in/antonioromero1/",
+    "lasse-flagstad": "https://www.linkedin.com/in/lasse-flagstad/",
+    "khushpreet-kaur-3b4146229": "https://www.linkedin.com/in/khushpreet-kaur-3b4146229/",
+    "ericlay-virio": "https://www.linkedin.com/in/ericlay-virio/",
+    "freddiep": "https://www.linkedin.com/in/freddiep/",
+    "nateherkelman": "https://www.linkedin.com/in/nateherkelman/",
+    "gisenberg": "https://www.linkedin.com/in/gisenberg/",
+    "nicklipetzky": "https://www.linkedin.com/in/nicklipetzky/",
+    "aryanmahajaninstig8": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "aryaman-upmanyu-29617b22a": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/"
+  },
+  "excludedUnresolved": [
+    { "name": "George Kane", "reason": "Many same-name profiles, none confirmable to the AI-Allbound one." },
+    { "name": "Yashraj S.", "reason": "Abbreviated surname, too ambiguous to pin a real profile." },
+    { "name": "Aishwarya Srinivasan", "reason": "Search engine privacy-blocked the handle; low relevance (educator)." },
+    { "name": "Rahul Jindal", "reason": "No matching profile surfaced; low relevance (coach)." }
+  ],
+  "ranking": "Tier A = direct wedge (outcome-led AI systems for B2B/startups), Tier B = content-led growth engines, Tier C = your seeds + India operators, Tier D = adjacent, lower relevance.",
+  "candidates": [
+    { "rank": 1, "tier": "A", "name": "Joonhyeok Ahn", "brand": "AI Topia", "headline": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound", "relevanceToWedge": "high", "whyScrape": "Positioning is almost identical to ours (buying signals to revenue). Best apples-to-apples comparison for our message and offer language.", "growthSignal": "growing operator, lean-team angle", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 2, "tier": "A", "name": "George Kane", "brand": null, "headline": "Building AI Allbound Systems That Generate B2B Sales", "relevanceToWedge": "high", "whyScrape": "Allbound (inbound+outbound) systems for B2B sales, our exact buyer and outcome framing.", "growthSignal": "mid-size, gradual growth", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 3, "tier": "A", "name": "Yashraj S.", "brand": null, "headline": "AI Infrastructure Architect for B2B & Operations-Heavy Businesses | Automation Systems & Capital Efficiency", "relevanceToWedge": "high", "whyScrape": "Infrastructure/operations-heavy framing and capital-efficiency angle, close to our production-systems pitch.", "growthSignal": "growing gradually, outlier candidate", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 4, "tier": "A", "name": "Diego Sainz", "brand": null, "headline": "Every business owner deserves to compete like a Fortune 500, without the headcount. We build tailored AI systems that level the playing field", "relevanceToWedge": "high", "whyScrape": "Tailored-systems, no-headcount narrative, strong hook structure to learn from.", "growthSignal": "growing gradually", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 5, "tier": "A", "name": "Milan Tahliani", "brand": "TrueHorizon AI", "headline": "Co-founder & CEO @ TrueHorizon AI | enterprise AI hypotheses to profitable execution | 40+ Engagements | 100+ AI Agents Deployed | 1M+ Hours Automated", "relevanceToWedge": "high", "whyScrape": "Enterprise execution + proof-number style. Note: TrueHorizon links to Nate Herk in our roster; worth mapping the relationship.", "growthSignal": "established, proof-heavy", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 6, "tier": "A", "name": "Dheemanth H D", "brand": null, "headline": "Scaling B2B & DTC with AI and Automation without adding Headcount", "relevanceToWedge": "high", "whyScrape": "B2B + DTC automation, no-headcount, India operator likely. Good for our segment language.", "growthSignal": "growing gradually, outlier candidate", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 7, "tier": "A", "name": "Antonio Romero", "brand": null, "headline": "Building AI infrastructure that cuts creative production costs by 40% for Enterprise Brands.", "relevanceToWedge": "medium", "whyScrape": "Quantified outcome (40% cost cut) and enterprise vertical. Good for outcome-led claim structure.", "growthSignal": "niche enterprise", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 8, "tier": "A", "name": "Lasse Flagstad", "brand": null, "headline": "The B2B AI Growth Guy", "relevanceToWedge": "medium", "whyScrape": "Pure B2B AI growth personal brand, study the content cadence.", "growthSignal": "growing personal brand", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 9, "tier": "A", "name": "Khushpreet Kaur", "brand": "Dr. AI", "headline": "Entrepreneur, AI Consultant & Systems Builder | Scaled agency to 6 figures/month | client acquisition and backend systems | Founder @ Dr. AI", "relevanceToWedge": "high", "whyScrape": "Agency + backend systems + client acquisition, India operator, our exact playbook.", "growthSignal": "scaling, self-reported 6-figure/mo (unverified)", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 10, "tier": "B", "name": "Eric Lay", "brand": "Virio", "headline": "CEO @ Virio | Content that Drives Pipeline | AI GTM", "relevanceToWedge": "high", "whyScrape": "AI GTM + content-to-pipeline, learn the content engine that converts.", "growthSignal": "founder-led content engine", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 11, "tier": "B", "name": "Frederick Potticary", "brand": "Bambo", "headline": "Founder @ Bambo | Running mass-distribution LinkedIn funnels for B2B companies to generate qualified deal flow", "relevanceToWedge": "medium", "whyScrape": "LinkedIn-native distribution mechanics, study format/hook/cadence for the LinkedIn channel itself.", "growthSignal": "distribution specialist", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 12, "tier": "B", "name": "Nate Herk (Nate Herkelman)", "brand": "Uppit AI / AI Automation Society (ex-TrueHorizon AI)", "headline": "Scale Without Increasing Headcount | Founder & CEO @ Uppit AI", "relevanceToWedge": "high", "whyScrape": "Already in our roster (3 entries to merge). Largest n8n/agent content engine on the list; outlier reach benchmark.", "growthSignal": "established, high reach", "handleStatus": "in-roster", "approved": null },
+    { "rank": 13, "tier": "B", "name": "Greg Isenberg", "brand": "Late Checkout", "headline": "CEO of Late Checkout, a portfolio of AI native companies", "relevanceToWedge": "low", "whyScrape": "Already in roster. Top-of-market idea/trend content, the outlier-reach ceiling. Study hooks, not offer.", "growthSignal": "established, very high reach", "handleStatus": "in-roster", "approved": null },
+    { "rank": 14, "tier": "B", "name": "Aishwarya Srinivasan", "brand": "TheGenAcademy", "headline": "Co-founder @TheGenAcademy | Most Followed Indian Woman in AI | Global Keynote Speaker (150+ talks) | 1M+ followers across platforms", "relevanceToWedge": "low", "whyScrape": "Audience-building benchmark (1M+). Study format/cadence, not offer (education, not agency).", "growthSignal": "established, very high reach", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 15, "tier": "C", "name": "Aryan Mahajan", "brand": "NexForge AI / INSTIG8 AI", "headline": "(your seed)", "relevanceToWedge": "high", "whyScrape": "Your original seed, already rostered. INSTIG8 brand overlaps Nick Lipetzky (rank 17), map the link.", "growthSignal": "seed, India operator", "handleStatus": "in-roster", "approved": null },
+    { "rank": 16, "tier": "C", "name": "Aryaman Upmanyu (aka Aryan Upmanyu)", "brand": "LanceMart AI", "headline": "(your seed)", "relevanceToWedge": "high", "whyScrape": "Your original seed, already rostered, India operator.", "growthSignal": "seed, India operator", "handleStatus": "in-roster", "approved": null },
+    { "rank": 17, "tier": "C", "name": "Nick Lipetzky", "brand": "INSTIG8 AI / Konstellation AI", "headline": "I partner with domain experts to capture opportunities the agentic shift just opened. INSTIG8 AI. Konstellation AI.", "relevanceToWedge": "medium", "whyScrape": "Shares INSTIG8 AI brand with your seed Aryan Mahajan, partner/co-brand to map.", "growthSignal": "agentic-shift positioning", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 18, "tier": "C", "name": "Rahul Jindal", "brand": null, "headline": "Helping Young Professionals Earn $10k/Month With an AI Agency & Travel the World | Scaled Mine to 6 Figures", "relevanceToWedge": "low", "whyScrape": "Sell-the-dream agency coach, not a direct competitor, but big audience and worth knowing the narrative.", "growthSignal": "coach/info-product", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 19, "tier": "D", "name": "Roberto H Luna", "brand": null, "headline": "Building Optimal Systems", "relevanceToWedge": "unknown", "whyScrape": "Vague positioning, relevance unclear. Recommend skip unless you know them.", "growthSignal": "unclear", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 20, "tier": "D", "name": "Kevin Stefanczyk", "brand": "Blastoff", "headline": "Co-Owner & CMO @ Blastoff | Customer Acquisition Systems for Enterprise Businesses | Marketing, Automation, AI", "relevanceToWedge": "medium", "whyScrape": "Marketing-led customer acquisition, adjacent to our systems angle.", "growthSignal": "marketing-led", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 21, "tier": "D", "name": "Ojas Shukla", "brand": "Gerra", "headline": "Exited software co to SAP at 19, data for your favorite hedge fund, humanoid robots at Gerra", "relevanceToWedge": "low", "whyScrape": "Humanoid robots / hedge-fund data, not our wedge. Recommend skip.", "growthSignal": "adjacent", "handleStatus": "needs-resolution", "approved": null },
+    { "rank": 22, "tier": "D", "name": "Alec Solari", "brand": null, "headline": "Book humanoid robots that capture attention, drive 50K+ impressions, and generate qualified leads at half the usual cost.", "relevanceToWedge": "low", "whyScrape": "Humanoid-robot event marketing, not our wedge. Recommend skip.", "growthSignal": "adjacent", "handleStatus": "needs-resolution", "approved": null }
+  ]
+}

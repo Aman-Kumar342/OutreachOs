@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-06-17",
+  "note": "Daily ready-to-post drafts. Every number is pulled from a real proof-library case; nothing is invented. Drafts stay behind the approval gate.",
+  "approvalGate": "Approving means you have verified the claim is true and OK to state publicly. Drafts grounded in a 'needs-approval' proof case are flagged until you confirm the number.",
+  "styleRules": "Outcome-led, no hype, no emojis except a single 🧵 for threads. Lead with the result or the pattern interrupt. One idea per post.",
+  "drafts": [
+    {
+      "id": "xd-claims-proof",
+      "format": "single",
+      "formatLabel": "Single tweet",
+      "angle": "Proof Drop",
+      "proofRef": "proof-arcadia-claims",
+      "proofTitle": "Claims review time cut 60% for a regional underwriter",
+      "proofConfidence": "high",
+      "proofStatus": "needs-approval",
+      "hook": "We cut claims review time 60% for a regional underwriter.",
+      "body": "We cut claims review time 60% for a regional underwriter.\n\nNot with a bigger team — with a multi-step intake + triage agent and a human checkpoint.\n\nResult: 60% reduction in review time, 2 reviewer-days/week recovered.\n\nThe tech was boring. The 2 days/week back was not.",
+      "chars": 270,
+      "goodFit": "Insurance / ops-heavy buyers drowning in manual review.",
+      "notAFit": "Teams without a repeatable, high-volume review process.",
+      "suggestedHashtags": [
+        "AIagents",
+        "InsurTech",
+        "automation"
+      ],
+      "status": "draft",
+      "needsApproval": true,
+      "styleOk": true
+    },
+    {
+      "id": "xd-signal-contrarian",
+      "format": "single",
+      "formatLabel": "Single tweet",
+      "angle": "Contrarian",
+      "proofRef": "proof-arcadia-claims",
+      "proofTitle": "Claims review time cut 60% for a regional underwriter",
+      "proofConfidence": "high",
+      "proofStatus": "needs-approval",
+      "hook": "Cold outreach isn't a volume game anymore.",
+      "body": "Cold outreach isn't a volume game anymore.\n\nBlasting 1,000 generic emails gets you a spam folder and a burned domain.\n\nOne message to an account with a live trigger — new exec, fresh raise, a job req for the exact pain you fix — books the meeting.\n\nTiming > volume.",
+      "chars": 265,
+      "goodFit": "Agencies whose lists are big but reply rates are sinking.",
+      "notAFit": "Anyone with no way to detect buying signals yet.",
+      "suggestedHashtags": [
+        "coldemail",
+        "outbound",
+        "GTM"
+      ],
+      "status": "draft",
+      "needsApproval": true,
+      "styleOk": true
+    },
+    {
+      "id": "xd-saas-rebuild-proof",
+      "format": "thread",
+      "formatLabel": "Thread",
+      "angle": "Build-in-Public Teardown",
+      "proofRef": "proof-saas-rebuild",
+      "proofTitle": "Funded SaaS MVP rebuilt to hold production load",
+      "proofConfidence": "high",
+      "proofStatus": "needs-approval",
+      "hook": "A funded SaaS came to us with a 4.2s page load at 3x their old data volume. 🧵",
+      "body": "A funded SaaS came to us with a 4.2s page load at 3x their old data volume. 🧵\n\n1/ The MVP shipped fast and held nothing. Every query was a full table scan.\n\n2/ We rebuilt the hot paths, added the right indexes, and moved the heavy reads off the request path.\n\n3/ Result: P95 page load 4.2s -> 380ms at 3x data volume.\n\n4/ Lesson: \"make it work\" and \"make it hold production\" are two different builds. Plan for the second one.",
+      "chars": 426,
+      "goodFit": "Funded teams whose MVP is buckling under real load.",
+      "notAFit": "Pre-revenue products with no scale problem yet.",
+      "suggestedHashtags": [
+        "buildinpublic",
+        "SaaS",
+        "engineering"
+      ],
+      "status": "draft",
+      "needsApproval": true,
+      "styleOk": true
+    },
+    {
+      "id": "xd-productize-list",
+      "format": "single",
+      "formatLabel": "Single tweet",
+      "angle": "Ranked List",
+      "proofRef": "proof-healthcare-scheduling",
+      "proofTitle": "Healthcare scheduling + intake copilot",
+      "proofConfidence": "medium",
+      "proofStatus": "draft",
+      "hook": "How to know your service is ready to productize:",
+      "body": "How to know your service is ready to productize:\n\n1. You've shipped it 3+ times\n2. The first 3 steps are identical every time\n3. A client could buy it without a call\n4. You can name the outcome, not the deliverable\n\nIf 3 of 4 are true, stop quoting custom. Package it.",
+      "chars": 268,
+      "goodFit": "Agencies repeating the same build and re-quoting it custom.",
+      "notAFit": "One-off bespoke work with no repeatable core.",
+      "suggestedHashtags": [
+        "agency",
+        "productized",
+        "automation"
+      ],
+      "status": "draft",
+      "needsApproval": false,
+      "styleOk": true
+    },
+    {
+      "id": "xd-retention-proof",
+      "format": "single",
+      "formatLabel": "Single tweet",
+      "angle": "Proof Drop",
+      "proofRef": "proof-d2c-retention",
+      "proofTitle": "Post-purchase retention flows for a D2C brand",
+      "proofConfidence": "medium",
+      "proofStatus": "draft",
+      "hook": "A D2C brand was leaving repeat revenue on the table after every purchase.",
+      "body": "A D2C brand was leaving repeat revenue on the table after every purchase.\n\nWe built post-purchase flows that actually get opened — triggered by what they bought, not a generic blast.\n\nResult: Repeat-purchase rate +14%, retention revenue +$22k/mo.\n\nRetention is the cheapest growth channel you're ignoring.",
+      "chars": 305,
+      "goodFit": "D2C / ecom brands with traffic but weak repeat-purchase.",
+      "notAFit": "Pure B2B with long, single-sale cycles.",
+      "suggestedHashtags": [
+        "DTC",
+        "retention",
+        "automation"
+      ],
+      "status": "draft",
+      "needsApproval": false,
+      "styleOk": true
+    }
+  ]
+}

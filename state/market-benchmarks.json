@@ -1,0 +1,60 @@
+{
+  "benchmarks": {
+    "weekOf": "Week of June 9, 2026",
+    "report": "docs/competitor-intelligence-2026.md",
+    "sourceAgent": "external-intelligence",
+    "confidence": "medium",
+    "headline": [
+      { "id": "rescue-market", "label": "MVP-rescue market", "value": "$400M-$4B", "sub": "industry cleanup of AI-built MVPs", "tone": "accent", "confidence": "medium" },
+      { "id": "rebuild-demand", "label": "Startups needing rebuilds", "value": "8,000+", "sub": "built on AI tools, now stuck", "tone": "pos", "confidence": "medium" },
+      { "id": "deal-budget", "label": "Budget per rescue", "value": "$50k-$500k", "sub": "cited per-startup range", "tone": "pos", "confidence": "low" },
+      { "id": "compression", "label": "Commodity AI pricing", "value": "-35%", "sub": "2024 to 2026, racing to floor", "tone": "amber", "confidence": "high" },
+      { "id": "notus-anchor", "label": "The Notus anchor", "value": "$7.5k", "sub": "fixed-bid floor we beat on outcome", "tone": "muted", "confidence": "high" },
+      { "id": "midmarket-retainer", "label": "Mid-market retainer", "value": "~$5k/mo", "sub": "category benchmark", "tone": "muted", "confidence": "medium" }
+    ],
+    "categoryDemand": [
+      { "category": "MVP-to-production rescue (T3)", "score": 92, "demand": "High, rising", "budget": "$50-500k", "note": "Supply thin, not repriced yet. Pricing power. PUSH." },
+      { "category": "Vertical workflow + retainer (T2)", "score": 80, "demand": "Steady", "budget": "$5-25k/mo", "note": "Most defensible, best L2 productization candidate." },
+      { "category": "AI marketing team (T3 D2C)", "score": 60, "demand": "High", "budget": "~$5k/mo", "note": "High scope variance per brand; keep custom at S2." },
+      { "category": "Generic AI automation (T1/T2)", "score": 40, "demand": "High but commoditizing", "budget": "$0.5-8k/mo", "note": "Prices fell ~35%. Compete on outcome, not build." },
+      { "category": "Standalone voice agents (T1)", "score": 18, "demand": "Declining value", "budget": "$99-500/mo", "note": "Commodity. Never standalone; bundle the workflow." }
+    ],
+    "priceBands": [
+      { "name": "The Notus", "lowK": 7.5, "highK": 25, "unit": "build", "note": "Apps-to-production fixed bid; low anchor" },
+      { "name": "Kompella", "lowK": 8, "highK": 25, "unit": "/mo", "note": "Advisory / fractional / embedded, regulated verticals" },
+      { "name": "WTT Solutions", "lowK": 5, "highK": 25, "unit": "/mo", "note": "CTO + dev, vertical" },
+      { "name": "Generic AAA retainer", "lowK": 0.5, "highK": 8, "unit": "/mo", "note": "Compressing; ~$5k mid-market" },
+      { "name": "Enterprise agentic", "lowK": 2.5, "highK": 15, "unit": "/mo", "note": "Build $5-250k+; holds value" }
+    ],
+    "offerTraction": [
+      { "offer": "MVP-to-production rescue", "score": 92, "proof": "Holds at real load; passes technical due diligence" },
+      { "offer": "Vertical workflow (claims/renewals/intake)", "score": 82, "proof": "5-8 hrs/producer/week recovered; 60% review-time cut" },
+      { "offer": "Support deflection agent", "score": 70, "proof": "65-80% of tickets handled autonomously" },
+      { "offer": "AI email/marketing personalization", "score": 62, "proof": "+127% email engagement" },
+      { "offer": "AI search visibility (AEO/GEO)", "score": 50, "proof": "80+ placements in 6 months" }
+    ],
+    "contentAngles": [
+      { "angle": "Contrarian + data", "low": 8, "high": 12, "note": "Highest engagement; needs a hard number" },
+      { "angle": "How-to", "low": 6, "high": 10, "note": "Saturated; everyone posts best practices" },
+      { "angle": "Personal story / narrative", "low": 5, "high": 8, "note": "Works with a specific lived detail" },
+      { "angle": "Generic AI content", "low": 0, "high": 2, "note": "Throttled by the algorithm since 2024" }
+    ],
+    "whiteSpace": [
+      { "opportunity": "Outcome-priced rescue + production retainer", "score": 90, "rationale": "Demand huge, supply thin, category under-repriced. The push." },
+      { "opportunity": "Founding-engineer-replacement system", "score": 80, "rationale": "Named, urgent, under-served (SaaS that lost its first hire)." },
+      { "opportunity": "T2 vertical workflow productized (L2)", "score": 78, "rationale": "We already have the proof; lowest scope variance." },
+      { "opportunity": "AEO-to-pipeline + off-platform citations", "score": 70, "rationale": "37% of AI-cited domains are not the brand's own site; Reddit is our moat." },
+      { "opportunity": "Agentic-readiness (machine-readable offers)", "score": 60, "rationale": "Least-crowded white space; a credible future add-on." }
+    ],
+    "threats": [
+      { "label": "High", "count": 2 },
+      { "label": "Moderate", "count": 4 },
+      { "label": "Low", "count": 2 }
+    ],
+    "sources": [
+      { "label": "AI agency pricing (DAN)", "url": "https://digitalagencynetwork.com/ai-agency-pricing/" },
+      { "label": "Fractional CTO / rescue (The Notus)", "url": "https://thenotus.com/blog/best-fractional-cto-services-startups-2026/" },
+      { "label": "AEO/GEO benchmarks (Conductor)", "url": "https://www.conductor.com/academy/aeo-geo-benchmarks-report/" }
+    ]
+  }
+}

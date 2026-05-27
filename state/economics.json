@@ -1,0 +1,7 @@
+{
+  "paths": [
+    { "path": "A", "label": "Current pricing, full cap", "clients": 8, "avg": "$3,000", "total": "$24,000", "fit": "Short", "recommended": false },
+    { "path": "B", "label": "Raise ACV (price / scope up)", "clients": 8, "avg": "$3,750", "total": "$30,000", "fit": "Within cap", "recommended": true },
+    { "path": "C", "label": "Hire a 3rd engineer", "clients": 10, "avg": "$3,000", "total": "$30,000", "fit": "Needs hire", "recommended": false }
+  ]
+}

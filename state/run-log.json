@@ -1,0 +1,804 @@
+{
+  "runs": [
+    {
+      "id": "run_2026-06-12_initial_parse",
+      "type": "document_parse",
+      "objective": "Add and parse Revenue Intelligence Engine Spec v4.0",
+      "sourceAgent": "codex",
+      "startedAt": "2026-06-12T00:00:00.000Z",
+      "completedAt": "2026-06-12T00:00:00.000Z",
+      "status": "completed",
+      "filesRead": [
+        "docs/Revenue-Intelligence-Engine-Spec-v4.docx"
+      ],
+      "filesChanged": [
+        "docs/parsed/revenue-intelligence-engine-spec-v4.md",
+        "docs/parsed/revenue-intelligence-engine-spec-v4.json"
+      ],
+      "summary": "Parsed the uploaded DOCX into Markdown and JSON for product and agent use."
+    },
+    {
+      "id": "run_2026-06-12_skill_bootstrap",
+      "type": "agent_system_bootstrap",
+      "objective": "Create project-local skills and state contracts for Codex and Claude multi-agent operation",
+      "sourceAgent": "codex",
+      "startedAt": "2026-06-12T00:00:00.000Z",
+      "completedAt": "2026-06-12T00:00:00.000Z",
+      "status": "completed",
+      "filesRead": [
+        "docs/parsed/revenue-intelligence-engine-spec-v4.md"
+      ],
+      "filesChanged": [
+        "skills/outreachos-orchestrator/SKILL.md",
+        "skills/outreachos-state/SKILL.md",
+        "skills/outreachos-external-intelligence/SKILL.md",
+        "skills/outreachos-opportunity-intelligence/SKILL.md",
+        "skills/outreachos-lead-intelligence/SKILL.md",
+        "skills/outreachos-outreach-sales/SKILL.md",
+        "skills/outreachos-delivery-learning/SKILL.md",
+        "skills/outreachos-frontend-product/SKILL.md",
+        "state/system-state.json",
+        "state/run-log.json"
+      ],
+      "summary": "Bootstrapped stateful multi-agent runbooks and state files."
+    },
+    {
+      "id": "run_2026-06-13_war_room_pdf_v1",
+      "type": "report_generation",
+      "objective": "Generate the AI GTM War Room 40+ page production-draft PDF from the pasted mega prompt",
+      "sourceAgent": "codex",
+      "startedAt": "2026-06-13T00:00:00.000Z",
+      "completedAt": "2026-06-13T00:00:00.000Z",
+      "status": "completed",
+      "filesRead": [
+        "docs/prompts/ultimate-ai-gtm-war-room-pdf-mega-prompt.md"
+      ],
+      "filesChanged": [
+        "skills/outreachos-war-room-report/SKILL.md",
+        ".claude/agents/outreachos-war-room-report.md",
+        "state/war-room-report.json",
+        "scripts/build_war_room_pdf.py",
+        "output/reports/ai-gtm-war-room.pdf"
+      ],
+      "summary": "Generated a 51-page dark intelligence-report PDF with moats, architecture, Meta Ads intelligence, offer systems, signal pipeline, learning architecture, roadmap, mind maps, and cheat sheets."
+    },
+    {
+      "id": "run_2026-06-14_ours_only_hardening",
+      "type": "architecture_decision",
+      "objective": "Make the root Outreach OS project canonical and exclude legacy ATLAS from normal tooling",
+      "sourceAgent": "codex",
+      "startedAt": "2026-06-14T00:00:00.000Z",
+      "completedAt": "2026-06-14T00:00:00.000Z",
+      "status": "completed",
+      "filesRead": [
+        "AGENTS.md",
+        "package.json",
+        "tsconfig.json"
+      ],
+      "filesChanged": [
+        "README.md",
+        "docs/ours-only-architecture.md",
+        "docs/legacy-atlas-reference.md",
+        "docs/agent-backend-plan.md",
+        "AGENTS.md",
+        ".gitignore",
+        "tsconfig.json",
+        "package.json",
+        "scripts/validate_state.py",
+        "state/system-state.json",
+        "state/run-log.json"
+      ],
+      "summary": "Established the root Next.js + skills + state project as the only canonical Outreach OS implementation. Legacy ATLAS remains reference-only and excluded from tooling."
+    },
+    {
+      "id": "run_2026-06-14_master_build_plan",
+      "type": "planning",
+      "objective": "Produce the canonical master build plan for the Revenue Intelligence Engine v4.0, grounded in the spec, the AI GTM War Room framing, and current repo reality",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-14T00:00:00.000Z",
+      "completedAt": "2026-06-14T00:00:00.000Z",
+      "status": "completed",
+      "filesRead": [
+        "docs/parsed/revenue-intelligence-engine-spec-v4.md",
+        "docs/prompts/ultimate-ai-gtm-war-room-pdf-mega-prompt.md",
+        "AGENTS.md",
+        "README.md",
+        "lib/revenue-intelligence.ts",
+        "state/system-state.json",
+        "state/opportunities.json",
+        "state/war-room-report.json"
+      ],
+      "filesChanged": [
+        "docs/MASTER-BUILD-PLAN.md",
+        "state/build-plan.json",
+        "state/run-log.json"
+      ],
+      "summary": "Wrote the master build plan: gap analysis of repo vs spec v4, state schema contract, five phased gates (A External Intelligence MVP through E Delivery + Learning) with exact files, acceptance gates, approval gates, and War Room moat mapping. Added machine-readable state/build-plan.json. Key finding: the #1 structural gap is the frontend reading a static TS model instead of state/ — Phase A kills that path first.",
+      "needsHumanApproval": false,
+      "confidence": "medium"
+    },
+    {
+      "id": "run_2026-06-14_frontend_buildout",
+      "type": "frontend_build",
+      "objective": "Rebuild the command center in a light minimal design and build out all feature views, wired to a Supabase-swappable data layer",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-14T00:00:00.000Z",
+      "completedAt": "2026-06-14T00:00:00.000Z",
+      "status": "completed",
+      "filesRead": [
+        "app/page.tsx",
+        "app/globals.css",
+        "lib/revenue-intelligence.ts",
+        "docs/MASTER-BUILD-PLAN.md"
+      ],
+      "filesChanged": [
+        "app/globals.css",
+        "app/(app)/layout.tsx",
+        "app/(app)/page.tsx",
+        "app/(app)/opportunities/*",
+        "app/(app)/leads/*",
+        "app/(app)/pipeline/page.tsx",
+        "app/(app)/market/page.tsx",
+        "app/(app)/competitors/*",
+        "app/(app)/offers/*",
+        "app/(app)/report/page.tsx",
+        "app/(app)/outreach/page.tsx",
+        "app/(app)/approvals/*",
+        "app/(app)/capacity/page.tsx",
+        "app/(app)/learning/page.tsx",
+        "app/(app)/agents/page.tsx",
+        "app/(app)/activity/*",
+        "app/(app)/settings/page.tsx",
+        "components/shell/nav.tsx",
+        "components/shell/Sidebar.tsx",
+        "components/shell/Topbar.tsx",
+        "components/ui/primitives.tsx",
+        "components/ui/Drawer.tsx",
+        "lib/db/types.ts",
+        "lib/db/data.ts",
+        "lib/db/index.ts"
+      ],
+      "filesRemoved": [
+        "app/page.tsx",
+        "lib/revenue-intelligence.ts"
+      ],
+      "agentsUsed": 15,
+      "summary": "Replaced the dark single-page dashboard with a light minimal (Linear/Stripe) command center: 15 routes across Main/Intelligence/Execution/System, a shared shell (sidebar + topbar), a reusable UI component library, and a Supabase-swappable async data repository (lib/db) seeded with spec-grounded mock data. Built via 14 parallel page-builder agents + 1 design-QA agent. Full Next.js production build passes (18 routes, statically prerendered); tsc clean.",
+      "validation": {
+        "typecheck": "pass",
+        "productionBuild": "pass",
+        "routes": 18,
+        "designQa": "no issues found"
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Data is local mock (lib/db/data.ts) behind an async repository; swap to Supabase by reimplementing the getters in lib/db/index.ts.",
+        "Approve/Decline and filters are client-side only (no durable writes yet).",
+        "Production build must run with a clean distDir; a stale .next/trace can be locked on Windows (use distDir override or remove .next)."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_wire_frontend_to_state",
+      "type": "state_wiring",
+      "objective": "Make the system genuinely stateful: promote all data into state/*.json, wire lib/db to read state, complete state files and agent wrappers",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "filesChanged": [
+        "state/system-state.json",
+        "state/opportunities.json",
+        "state/leads.json",
+        "state/deals.json",
+        "state/competitors.json",
+        "state/market-signals.json",
+        "state/learning-log.json",
+        "state/offers.json",
+        "state/approvals.json",
+        "state/trends.json",
+        "state/intel-reports.json",
+        "state/agent-fleet.json",
+        "state/activity-feed.json",
+        "state/source-weights.json",
+        "state/sequences.json",
+        "state/economics.json",
+        "state/kpis.json",
+        "lib/db/index.ts",
+        ".claude/agents/outreachos-state.md",
+        ".claude/agents/outreachos-frontend-product.md"
+      ],
+      "filesRemoved": [
+        "lib/db/data.ts"
+      ],
+      "summary": "Closed the #1 structural gap from the master plan (Phase A): the frontend no longer reads a static mock — lib/db now reads state/*.json and maps to UI types, Supabase-swappable. Populated the empty/sparse seed files (leads, deals, competitors, learning) with full typed data, added throttle to system-state, and created the new state files the plan calls for (offers, approvals, trends, intel-reports, agent-fleet, activity-feed, source-weights, sequences, economics, kpis). Added the 2 missing agent wrappers so all 9 skills have .claude/agents wrappers. Validator-tracked wrapper shapes preserved.",
+      "validation": {
+        "stateJsonValid": true,
+        "validateState": "state-ok",
+        "typecheck": "pass",
+        "productionBuild": "pass (18 routes)"
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Reads are wired to state; writes (approve/reject, filters) are still client-side only — durable write-back is the next step.",
+        "intel-reports.json, agent-fleet.json, activity-feed.json and similar new files are not yet covered by validate_state.py REQUIRED_FILES."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_hardened_validator",
+      "type": "enforcement",
+      "objective": "Turn the documented approval/integrity rules into enforced validator checks (first real gate)",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "filesChanged": [
+        "scripts/validate_state.py"
+      ],
+      "summary": "Hardened validate_state.py with ERROR vs WARN severity. ERROR (breaks build): record envelope + confidence enum on business files, approval kind/status enums, approvalPolicy cannot be weakened from human_required, capacity consistency (activeClients<=cap, usedSlots<=perMonth), source-weight 0..100 clamp. WARN (non-blocking): leads missing compliance, stale signals >14d, learning updates without sampleSize, missing throttle/approvals store. Verified: passes clean state (exit 0) and fails 4 tampered cases (weakened gate, bad status, missing confidence, overbooked capacity).",
+      "validation": {
+        "cleanState": "pass (exit 0, warnings=1 compliance)",
+        "tamperTests": "4/4 caught (exit 1)"
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Compliance is WARN not ERROR until the compliance field is added to leads (next step), then flip to ERROR.",
+        "Validator enforces state integrity; the approval write-back (Approve != Decline in UI) is still pending."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_outreach_docs",
+      "type": "documentation",
+      "objective": "Write platform-native outreach docs (12) + index, in the Reddit doc's quality/voice but each shaped to its own platform",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "filesChanged": [
+        "docs/outreach/README.md",
+        "docs/outreach/twitter-x.md",
+        "docs/outreach/linkedin.md",
+        "docs/outreach/cold-email.md",
+        "docs/outreach/communities.md",
+        "docs/outreach/discord-slack.md",
+        "docs/outreach/inbound-content.md",
+        "docs/outreach/warm-intro.md",
+        "docs/outreach/launch-window.md",
+        "docs/outreach/loom-prototype-audit.md",
+        "docs/outreach/funding-triggers.md",
+        "docs/outreach/research-enrichment-stack.md",
+        "docs/outreach/icp-and-tiers.md"
+      ],
+      "agentsUsed": 13,
+      "summary": "Built 12 outreach docs (8 channels + 4 research/reference/asset) via 12 parallel agents + 1 QA/index agent, each structured natively to its platform (not Reddit-cloned) but matching reddit.md's depth/voice and the shared invariants: outcome-led positioning, good-fit/not-a-fit, genuine 8-client-cap scarcity, signal-over-keyword, sourcing-vs-sending compliance, state wiring. Post-pass scrubbed all 66 em dashes from doc prose/headers (example outreach copy was already em-dash-free); numeric en-dash ranges preserved. README index split into Channels vs Research/reference/assets.",
+      "validation": {
+        "emDashesInExampleCopy": 0,
+        "emDashesInDocs": 0,
+        "validateState": "state-ok"
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Docs describe sourcing across platforms; live sourcing still requires sanctioned access paths (Reddit/Twitter manual or API; LinkedIn/Crunchbase ToS-bound).",
+        "signal-dictionaries.json holds one offer's dictionary (production-rebuild); other offers' dictionaries not yet authored."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_v5_gap_analysis",
+      "type": "planning",
+      "objective": "Map the whole project against Revenue Intelligence Engine v5.0 and produce a full gap report + phased plan of action",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "filesRead": [
+        "Revenue-Intelligence-Engine-v5.md",
+        "state/*.json",
+        "skills/*",
+        "docs/outreach/*",
+        "app/(app)/*"
+      ],
+      "filesChanged": [
+        "docs/V5-GAP-ANALYSIS-AND-PLAN.md",
+        "state/v5-gap.json",
+        "state/run-log.json"
+      ],
+      "summary": "Full v5 gap analysis. Headline: v4-shaped spine is solid (state->lib/db->Next.js, hardened validator, 13-doc outreach playbook) but v5 changes 4 foundations: fixed cap->capacity formula, single $30k goal->stages S1-S4 to $100k+, flat offers->buyer tiers T1-T4 (with lead.readiness as a separate axis), and adds productization L1-L3 + proof library + 6 Claude-native runtime skills. Documented 6 data-model conflicts (lead.tier overload, capacity ceiling, single goal, offer-tier collision, flow framing, opportunity x tier), gap matrices for state/skills/steps/features/frontend/scripts/docs, and a phased plan (Phase 0 reconcile -> 0b proof+runtime skills -> A-E S1 build -> F-O S2-S4) with do-first 10.",
+      "validation": {
+        "v5GapJsonValid": true,
+        "validateState": "state-ok"
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Plan documents the path; no Phase 0 changes applied yet (model still v4-shaped in state/types/validator).",
+        "v5 not yet parsed into docs/parsed; MASTER-BUILD-PLAN still v4-staged."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_v5_buildout",
+      "type": "implementation",
+      "objective": "Execute the v5 plan: lock the data-model spine, then build the runtime skills, UI views, scripts and docs",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "agentsUsed": 20,
+      "filesChanged": [
+        "lib/db/types.ts",
+        "lib/db/index.ts",
+        "state/system-state.json",
+        "state/leads.json",
+        "state/opportunities.json",
+        "state/offers.json",
+        "state/tiers.json",
+        "state/proof-library.json",
+        "state/productization.json",
+        "state/source-platforms.json",
+        "scripts/validate_state.py",
+        "components/shell/nav.tsx",
+        "app/(app)/leads/LeadsTable.tsx",
+        "app/(app)/leads/page.tsx",
+        "app/(app)/tiers/page.tsx",
+        "app/(app)/proof/*",
+        "app/(app)/productization/*",
+        "app/(app)/stages/page.tsx",
+        "app/(app)/capacity/page.tsx",
+        "app/(app)/opportunities/OpportunitiesTable.tsx",
+        "skills/lead-intake/*",
+        "skills/tier-classifier/*",
+        "skills/offer-generator/*",
+        "skills/case-study-matcher/*",
+        "skills/deck-builder/*",
+        "skills/outreach-writer/*",
+        "skills/productization/*",
+        ".claude/agents/(7 new)",
+        "scripts/score_opportunities.py",
+        "scripts/capacity.py",
+        "scripts/grade_predictions.py",
+        "scripts/extract_proofcase.py",
+        "docs/parsed/revenue-intelligence-engine-spec-v5.md",
+        "docs/parsed/revenue-intelligence-engine-spec-v5.json",
+        "docs/MASTER-BUILD-PLAN.md",
+        "docs/outreach/README.md"
+      ],
+      "summary": "Implemented v5 Phase 0 + 0b. INLINE spine (locked, build-green): types evolved (BuyerTier T1-T4, ProductizationLevel, Stage, CapacityModel, HiringTrigger, TierDef, ProofCase, Productization, SourcePlatform; Lead split tier->readiness + buyerTier + budgetBand + compliance; Opportunity +tier; Offer +targetBuyerTiers/productizationLevel); system-state gained stages S1-S4 + capacity formula + hiring triggers; new state files tiers/proof-library/productization/source-platforms; lib/db getters; validator stage/tier/formula-aware; nav routes; coupled leads UI migrated. THEN 19 agents + QA built: 4 new views (tiers, proof, productization, stages), capacity revamp (formula not cap), opportunities tier column, the 7 runtime skills + .claude wrappers (lead-intake, tier-classifier, offer-generator, case-study-matcher, deck-builder, outreach-writer, productization), 4 scripts (score_opportunities tier-aware, capacity, grade_predictions, extract_proofcase), v5 parsed canonical, MASTER-BUILD-PLAN re-staged to v5, outreach flow framing reconciled to offer-first.",
+      "validation": {
+        "typecheck": "pass",
+        "productionBuild": "pass (all routes)",
+        "validateState": "state-ok 0 warnings",
+        "pythonScripts": "compile + capacity.py runs",
+        "emDashes": 0
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Runtime skills + scripts are authored and consistent but not yet executed end-to-end against live external data (sourcing still needs sanctioned platform access).",
+        "Proof library is seed/representative; real verified numbers + client-name approval (publicClaims gate) needed before external use.",
+        "score_opportunities.py authored but not run against state to preserve curated seed; run it to regenerate tier-aware rankings.",
+        "Stage 2-4 phases (hiring, enterprise readiness, productization L1-L2 execution) remain business-led, per the plan."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_phaseA_decide_engine_live",
+      "type": "implementation",
+      "objective": "Phase A: make the deterministic decide-engine run, producing computed tier-aware opportunities",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "filesChanged": [
+        "scripts/score_opportunities.py",
+        "state/opportunities.json",
+        "state/run-log.json"
+      ],
+      "summary": "Fixed the competition-headroom label bug in score_opportunities.py (added 'Low' band; corrected docproc/support/crm headroom values), then ran it to regenerate state/opportunities.json from market-signals + competitors + offers + system-state. Opportunities are now COMPUTED (not hand-seeded), tier-aware (offer x segment x tier), via the v5 formula. Reproduces the worked example: Claims Automation T2 score 82 -> Push (rank 1); AI Voice Agent T1 score 44 -> De-prioritize (rank 5). Validator 0 warnings, tsc clean, record shape preserved so UI renders unchanged.",
+      "validation": {
+        "workedExample": "reproduced (claims=Push#1, voice=De-prioritize#5)",
+        "validateState": "state-ok 0 warnings",
+        "typecheck": "pass"
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Demand/margin/strategic subscores still use deterministic candidate baselines; full live derivation needs running External Intelligence sensing (Phase A sensing jobs).",
+        "Other runtime scripts (grade_predictions, build_proposal, build_delivery_plan) authored but not yet run."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_competitor_intel_sweep",
+      "type": "external_intelligence",
+      "objective": "First real competitor research sweep: best offers, content traction, paying-client proof, saturated hooks, white space",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "filesRead": [
+        "live web (WebSearch + WebFetch)"
+      ],
+      "filesChanged": [
+        "state/competitors.json",
+        "state/intel-reports.json",
+        "docs/competitor-intelligence-2026.md",
+        "state/run-log.json"
+      ],
+      "summary": "Ran a real, web-sourced competitor sweep. Replaced seed competitors with 8 real named/category competitors (The Notus, Toptal, A.Team, Kompella, WTT, generic AAA, info-product noise, AEO/GEO) with offers/pricing/hooks/threat + sources. Key finding: MVP-to-production rescue is a large under-priced category (8k+ startups, $50-500k budgets); The Notus anchors low at $7.5k fixed -> pricing power above it. Commodity automation compressing ~35%. Winning model is productized + outcome-priced (not hourly), with soft outcome commitments. Content: generic AI throttled, contrarian+data wins, our real rebuild numbers are a moat. White space: outcome-priced rescue + retainer, founding-engineer-replacement, T2 vertical L2 productization, agentic-readiness, AEO-to-pipeline. Wrote docs/competitor-intelligence-2026.md and updated the weekly report summaries + predictions.",
+      "validation": {
+        "sourced": true,
+        "emDashes": 0,
+        "validateState": "state-ok"
+      },
+      "needsHumanApproval": false,
+      "confidence": "medium",
+      "knownLimitations": [
+        "All figures are vendor-skewed web sources; directional not verified. Treat pricing as anchors, not truth.",
+        "Did not yet pull Meta Ads Library (longevity = profitable ad signal) or live Reddit/Twitter threads; those need Apify/API access for ongoing monitoring.",
+        "Predictions are now in the weekly report for the Learning loop to grade against real closes."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_competitor_intel_dashboard",
+      "type": "frontend_build",
+      "objective": "Render the live competitor/market research as rich, non-generic metrics in the command center",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "filesChanged": [
+        "lib/db/types.ts",
+        "lib/db/index.ts",
+        "state/market-benchmarks.json",
+        "app/(app)/competitors/page.tsx",
+        "state/run-log.json"
+      ],
+      "summary": "Turned the live competitor sweep into structured metric state (state/market-benchmarks.json: research headline KPIs, category demand x repricing scores, competitor price bands, offer-traction scores with proof shapes, content-angle engagement ranges, scored white-space, threat distribution, sources) + getMarketBenchmarks getter + MarketBenchmarks type. Rebuilt /competitors into a 'Competitor & Market Intelligence' dashboard that renders it all: research headline cards (rescue market $400M-$4B, 8000+ rebuilds, commodity -35%, Notus $7.5k anchor), category-demand score bars, competitor price-band range bars, offers-getting-traction, content-angle ranges, scored white-space, threat distribution, named matrix, saturated hooks, sources. tsc clean, validator 0 warnings, confirmed rendering live on the running dev server.",
+      "validation": {
+        "typecheck": "pass",
+        "validateState": "state-ok",
+        "liveRender": "confirmed via curl",
+        "emDashes": 0
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Metrics are from one web sweep (vendor-skewed, directional). Refresh needs Apify/API monitoring for ongoing live updates.",
+        "Same research could also feed the Overview and Market pages; only /competitors wired so far."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_competitor_discovery_172",
+      "type": "external_intelligence",
+      "objective": "Extensive 15-lane competitor discovery sweep across platforms; list the full roster in the dashboard",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "agentsUsed": 15,
+      "filesChanged": [
+        "state/competitor-discovery.json",
+        "lib/db/types.ts",
+        "lib/db/index.ts",
+        "app/(app)/competitors/page.tsx",
+        "app/(app)/competitors/CompetitorRoster.tsx",
+        "state/run-log.json"
+      ],
+      "summary": "Ran a 15-lane multi-agent web sweep (~200+ real searches) to discover competitors across the studio's actual set: operator-creators (LinkedIn/IG/YouTube/X), MVP-rescue studios, dev studios for funded startups, fractional CTOs, productized AAAs, D2C marketing shops, vertical-workflow shops, India creators, directories, and info-product creators, seeded with the user's names (Aryan Mahajan/NexForge+INSTIG8, Aryaman Upmanyu/LanceMart). Result: 193 raw -> 172 unique, deduped + structured (name, brand, category, platforms+handles, offer, pricing, niche, audience, content angle, claim, threat, confidence, sources). 59 high / 90 moderate / 23 low. Categories: 35 dev-studio, 30 operator-creator, 27 mvp-rescue, 26 productized-aaa, 18 vertical-workflow, 16 d2c-marketing, 12 info-product, 8 fractional-cto. Wrote state/competitor-discovery.json + getCompetitorDiscovery getter + CompetitorDiscovery type, and built a filterable/searchable roster (category chips, threat filter, detail drawer with handles+sources) at the top of /competitors. tsc clean, validator 0 warnings, confirmed rendering live.",
+      "validation": {
+        "unique": 172,
+        "raw": 193,
+        "typecheck": "pass",
+        "validateState": "state-ok",
+        "liveRender": "confirmed",
+        "emDashes": 0
+      },
+      "needsHumanApproval": false,
+      "confidence": "medium",
+      "knownLimitations": [
+        "Web-sourced; LinkedIn/Instagram are login-walled so social handles come from public snippets. Roster is to-verify, not vetted.",
+        "Some records carry low confidence / unknown pricing. Self-reported audience/revenue claims are flagged unverified.",
+        "Next: have an agent verify the top high-threat operators (real handles, real pricing) and promote the most direct into the curated competitors.json deep-dive."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_search_framework_step0",
+      "type": "documentation",
+      "objective": "Record the competitor/market keyword search framework and place it first in the flow as Step 0 Discovery",
+      "sourceAgent": "claude",
+      "startedAt": "2026-06-15T00:00:00.000Z",
+      "completedAt": "2026-06-15T00:00:00.000Z",
+      "status": "completed",
+      "filesChanged": [
+        "state/search-framework.json",
+        "skills/search-discovery/SKILL.md",
+        ".claude/agents/search-discovery.md",
+        "docs/search-framework.md",
+        "AGENTS.md",
+        "docs/outreach/README.md",
+        "state/run-log.json"
+      ],
+      "summary": "Recorded the discovery search framework as data (state/search-framework.json: 15 lanes with keyword matrix, the user's seeds Aryan Mahajan/Aryaman Upmanyu, platforms, extraction schema, dedup + real-only + gated-profile rules, writesTo). Made it re-runnable as skills/search-discovery + .claude/agents wrapper. Placed it FIRST in the flow as Step 0 Discovery: updated AGENTS.md (flow line '0 Discovery -> 1 Business info -> ...', First Read, Skill Routing lists search-discovery first, spec ref bumped to v5), prepended a Step 0 section to docs/outreach/README.md, and added docs/search-framework.md. Distinguished Step 0 keywords (competitors+market, search-framework.json) from Step 4 keywords (leads, signal-dictionaries.json).",
+      "validation": {
+        "jsonValid": true,
+        "validateState": "state-ok",
+        "emDashes": 0
+      },
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": [
+        "Framework is recorded + runnable; edit state/search-framework.json to change keywords/seeds/lanes and re-run skills/search-discovery."
+      ]
+    },
+    {
+      "id": "run_2026-06-15_linkedin_scrape_intel",
+      "type": "discovery",
+      "objective": "Step 0 Discovery, LinkedIn lane: scrape competitor/creator posts and build the LinkedIn Content Intelligence view.",
+      "sourceAgent": "search-discovery",
+      "startedAt": "2026-06-15",
+      "completedAt": "2026-06-15",
+      "status": "complete",
+      "filesChanged": [
+        "state/linkedin-scrape-list.json",
+        "state/linkedin-raw/all-posts.json",
+        "state/linkedin-analysis.json",
+        "state/linkedin-posts.json",
+        "scripts/linkedin_scrape.mjs",
+        "scripts/linkedin_analyze.mjs",
+        "lib/db/types.ts",
+        "lib/db/index.ts",
+        "components/shell/nav.tsx",
+        "app/(app)/linkedin/page.tsx",
+        "app/(app)/linkedin/LinkedinExplorer.tsx"
+      ],
+      "summary": "Decided Apify over Claude agents for full scrape (login wall blocks agents from verbatim text + engagement). Presented 22-candidate tick list, confirmed 14 of 18 recommended profiles to the right person via headline-matched search, excluded 4 unconfirmable. Scraped 420 posts via harvestapi LinkedIn actor for 0.84 USD. Analyzed 13 creators (Lasse excluded as reshare-only): per-creator engagement baseline, outliers (2.5x own median), hooks, topic words, hashtags, cadence, growth trend. New /linkedin page renders leaderboard, biggest hits, and a creator deep-dive with every post word for word.",
+      "validation": "state-ok, warnings=0; tsc --noEmit clean; /linkedin renders HTTP 200 on dev server.",
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": "Engagement is point-in-time as of scrape; follower counts not captured (outliers use each creator own median). 4 profiles unresolved (George Kane, Yashraj S., Aishwarya Srinivasan, Rahul Jindal). Lasse Flagstad feed was reshare-only in the window."
+    },
+    {
+      "id": "run_2026-06-15_linkedin_swipe_and_resolve",
+      "type": "discovery",
+      "objective": "LinkedIn lane follow-up: (a) build outlier swipe file, (b) resolve the 4 held-out profiles.",
+      "sourceAgent": "search-discovery",
+      "startedAt": "2026-06-15",
+      "completedAt": "2026-06-15",
+      "status": "complete",
+      "filesChanged": [
+        "state/linkedin-raw/extra-posts.json",
+        "state/linkedin-raw/all-posts.json",
+        "state/linkedin-analysis.json",
+        "state/linkedin-posts.json",
+        "state/linkedin-swipe-file.json",
+        "scripts/linkedin_swipe.mjs",
+        "lib/db/types.ts",
+        "lib/db/index.ts",
+        "app/(app)/linkedin/page.tsx",
+        "app/(app)/linkedin/SwipeFile.tsx"
+      ],
+      "summary": "(b) Resolved 1 of 4 held-out profiles: Aishwarya Srinivasan (aishwarya-srinivasan) confirmed and scraped (12 original posts, med 100, one 1273 outlier, rising). George Kane, Yashraj S., Rahul Jindal still unconfirmable without exact URLs (too many same-name profiles, no headline match). Peer set now 14 creators, 450 posts. (a) Built swipe file: 57 outlier posts (beat own median 2.5x+), ranked by engagement, classified into 8 hook archetypes (statement 18, proof-number 16, contrarian 15, announcement 3, question 2, listicle 1, death-of 1, personal-story 1), each with why-it-works + adapt-for-us guidance keeping us outcome-led and on-style. Top hit: Khushpreet I am a solopreneur making 160K/month, 4199 eng at 58x her median. New /linkedin swipe-file section is copyable and archetype-filterable.",
+      "validation": "tsc --noEmit clean; /linkedin renders HTTP 200; 0 em dashes in authored prose (verbatim quotes preserved).",
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": "3 profiles still unresolved (George Kane, Yashraj S., Rahul Jindal) pending exact URLs from user. Aishwarya owner-share was exactly 40 percent (heavy resharer); 12 originals analyzed. Archetype classifier is heuristic and directional."
+    },
+    {
+      "id": "run_2026-06-15_linkedin_our_drafts",
+      "type": "outreach-content",
+      "objective": "Draft our own LinkedIn hooks in the proof-number and contrarian lanes, grounded in real proof, behind the approval gate.",
+      "sourceAgent": "outreach-sales",
+      "startedAt": "2026-06-15",
+      "completedAt": "2026-06-15",
+      "status": "complete",
+      "filesChanged": [
+        "state/linkedin-drafts.json",
+        "lib/db/types.ts",
+        "lib/db/index.ts",
+        "app/(app)/linkedin/page.tsx",
+        "app/(app)/linkedin/OurDrafts.tsx"
+      ],
+      "summary": "5 LinkedIn post drafts: 3 proof-number (SaaS rebuild 4.2s to 380ms at 3x data; underwriter claims review cut 60 percent / 2 reviewer-days back; healthcare intake 70 percent faster, no-shows down 18 percent) and 2 contrarian (production-problem-in-an-AI-costume; founding-engineer-replacement, shipping resumed in 2 weeks, 0 incidents). Every number traces to a ProofCase. All status:draft, needsApproval:true; double-gated because the underlying proof cases are themselves draft/needs-approval. Surfaced on /linkedin as Our drafts with good-fit/not-a-fit framing and copy buttons.",
+      "validation": "tsc clean; /linkedin HTTP 200; 0 em dashes in authored prose; no hype verbs.",
+      "needsHumanApproval": true,
+      "confidence": "high",
+      "knownLimitations": "Drafts quote proof numbers that need human public-claims approval before posting. Two proof cases (healthcare, founding-eng) are medium confidence and still draft status."
+    },
+    {
+      "id": "run_2026-06-15_linkedin_perf_fix",
+      "type": "frontend",
+      "objective": "Fix slow /linkedin load: stop shipping all 450 posts into the client payload.",
+      "sourceAgent": "frontend-product",
+      "startedAt": "2026-06-15",
+      "completedAt": "2026-06-15",
+      "status": "complete",
+      "filesChanged": [
+        "app/api/linkedin-posts/route.ts",
+        "app/(app)/linkedin/LinkedinExplorer.tsx",
+        "app/(app)/linkedin/page.tsx"
+      ],
+      "summary": "Explorer now fetches one creator posts on demand via /api/linkedin-posts?slug= with in-memory cache, instead of receiving all 450 posts (742KB) as props. Page also passes a topPosts-stripped analysis to the client. Page HTML dropped 1284KB to 413KB; warm page ~90-190ms; per-creator fetch ~13ms/50KB.",
+      "validation": "tsc clean; page and api HTTP 200; warm page 0.09-0.19s; no em dashes.",
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": "Swipe file (99KB) still inlined (acceptable). First request after a code change pays the usual Next dev recompile."
+    },
+    {
+      "id": "run_2026-06-15_linkedin_leaderboard_drilldown",
+      "type": "frontend",
+      "objective": "Make engagement leaderboard rows clickable, open a creator detail drawer with best posts and engagement.",
+      "sourceAgent": "frontend-product",
+      "startedAt": "2026-06-15",
+      "completedAt": "2026-06-15",
+      "status": "complete",
+      "filesChanged": [
+        "app/(app)/linkedin/LeaderboardPanel.tsx",
+        "app/(app)/linkedin/page.tsx",
+        "app/globals.css"
+      ],
+      "summary": "Leaderboard is now a client panel: each row is a button that opens a Drawer with the creator headline, stat grid (median, mean, max, outliers, original count, posts/wk), growth-trend line with window dates, and best 8 posts fetched on demand from /api/linkedin-posts with engagement counts and outlier flags. Hover affordance added.",
+      "validation": "tsc clean; /linkedin HTTP 200 warm ~0.19s; drawer fetch reuses cached api route.",
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": "Drawer best-posts capped at 8; full set still in the deep-dive explorer below."
+    },
+    {
+      "id": "run_2026-06-15_linkedin_post_integration",
+      "type": "integration",
+      "objective": "Scaffold LinkedIn OAuth + posting for approved drafts, dormant until configured.",
+      "sourceAgent": "frontend-product",
+      "startedAt": "2026-06-15",
+      "completedAt": "2026-06-15",
+      "status": "complete",
+      "filesChanged": [
+        "lib/linkedin.ts",
+        "lib/linkedin-drafts.ts",
+        "app/api/linkedin/status/route.ts",
+        "app/api/linkedin/auth/route.ts",
+        "app/api/linkedin/callback/route.ts",
+        "app/api/linkedin/approve/route.ts",
+        "app/api/linkedin/post/route.ts",
+        ".secrets/linkedin.example.json",
+        "lib/db/index.ts",
+        "lib/db/types.ts",
+        "app/(app)/linkedin/OurDrafts.tsx"
+      ],
+      "summary": "Built LinkedIn posting integration for our own approved drafts via the current Posts API (POST /rest/posts), identity from /v2/userinfo, scopes openid profile w_member_social. 3-legged OAuth: /api/linkedin/auth (CSRF cookie) -> LinkedIn consent -> /api/linkedin/callback exchanges code, resolves author URN, stores token in .secrets/linkedin-token.json (gitignored). Commentary is little-text-escaped; LinkedIn-Version 202606 + X-Restli-Protocol-Version headers. Drafts UI now shows connection status + Connect button, per-draft Approve (with claim-verification confirm) and Post actions; post is refused server-side unless status==approved. Stays fully dormant until .secrets/linkedin.json is added (status.configured=false). Verified: status unconfigured, auth 400, post-unapproved refused, approve persist+revert round-trip, page HTTP 200.",
+      "validation": "tsc clean; 0 em dashes in authored code; dormant-state endpoints correct; approve/post gate enforced.",
+      "needsHumanApproval": true,
+      "confidence": "high",
+      "knownLimitations": "No native scheduling (immediate post). Token expires ~60 days; refresh-token handling not yet wired (reconnect on expiry). Company-page posting (w_organization_social / Community API) not built; personal profile only. Fresh-draft state read from disk works in dev; in a bundled prod build the page import would be static."
+    },
+    {
+      "id": "run_2026-06-17_supabase_write_through",
+      "type": "integration",
+      "objective": "Connect frontend to Supabase: write-through (file + Supabase) + reads from Supabase + continuous sync watcher.",
+      "sourceAgent": "frontend-product",
+      "startedAt": "2026-06-17",
+      "completedAt": "2026-06-17",
+      "status": "complete",
+      "filesChanged": [
+        "lib/db/write.ts",
+        "lib/linkedin-drafts.ts",
+        "app/api/linkedin/approve/route.ts",
+        "app/api/linkedin/post/route.ts",
+        "scripts/supabase_sync.mjs",
+        "scripts/verify_supabase.mjs",
+        "package.json"
+      ],
+      "summary": "Reads come from Supabase via getStateDoc (JSON fallback). Writes go to both: writeStateDoc writes the local JSON file then upserts app_state (used by LinkedIn approve/post routes). A continuous watcher (npm run sync:supabase) mirrors any state/*.json change to Supabase, covering Python validators, Node scrapers, agents, and manual edits. Added verify:supabase and sync:supabase npm scripts.",
+      "validation": "tsc clean; watcher initial-sync + live-change upsert verified.",
+      "needsHumanApproval": false,
+      "confidence": "high",
+      "knownLimitations": "Watcher must be running to mirror external script/agent writes live; app route writes are immediate via service role. Drafts still read fresh from local file for approval-flow correctness while also written to Supabase. Dev server must be restarted once to load .env.local and read from Supabase."
+    },
+    {
+      "id": "run_2026-06-18_twitter_intel",
+      "type": "discovery",
+      "objective": "Build full X/Twitter content intelligence (mirror of LinkedIn) via 12-agent discovery swarm + Apify.",
+      "sourceAgent": "search-discovery",
+      "startedAt": "2026-06-18",
+      "completedAt": "2026-06-18",
+      "status": "complete",
+      "filesChanged": [
+        "state/twitter-scrape-list.json",
+        "state/twitter-raw/all-tweets.json",
+        "state/twitter-analysis.json",
+        "state/twitter-posts.json",
+        "state/twitter-swipe-file.json",
+        "state/twitter-drafts.json",
+        "scripts/build_twitter_list.mjs",
+        "scripts/twitter_scrape.mjs",
+        "scripts/twitter_analyze.mjs",
+        "scripts/twitter_swipe.mjs",
+        "lib/db/types.ts",
+        "lib/db/index.ts",
+        "components/shell/nav.tsx",
+        "app/api/twitter-posts/route.ts",
+        "app/(app)/twitter/page.tsx",
+        "app/(app)/twitter/TwitterExplorer.tsx",
+        "app/(app)/twitter/TwitterSwipeFile.tsx",
+        "app/(app)/twitter/TwitterDrafts.tsx",
+        "app/(app)/twitter/TwitterLeaderboardPanel.tsx"
+      ],
+      "summary": "12-agent discovery swarm found real X creators across 11 niches; deduped to 58 scrape handles + 23 roster-only. Scraped 2049 original tweets via Apify kaito scraper (/usr/bin/bash.51) for 52/58 handles. Analyzed: per-creator engagement baseline (likes+RT+replies+quotes+bookmarks), 258 outliers, hooks, topic words, cadence, growth trend. Swipe file (258 outliers, 9 archetypes). 5 proof-grounded X drafts behind approval gate. New /twitter page: KPIs, clickable leaderboard with drawer, biggest hits, drafts, swipe file, creator deep-dive with per-creator tweet fetch. All seeded to Supabase.",
+      "validation": "tsc clean; 0 em dashes in authored code; /twitter compiles (running :3000 is a separate auth-gated instance); Supabase 39/39 local docs identical.",
+      "needsHumanApproval": true,
+      "confidence": "high",
+      "knownLimitations": "6 handles returned no tweets (wrong/changed handle or reply-only timelines): codyschneiderxx, rileybrown_ai, marc_louvion, dannypostmaa, vxanand, AmazingCTO. X auto-posting needs the paid X API; drafts are copy-and-post. Render not visually verified due to the separate auth-gated server on :3000."
+    },
+    {
+      "id": "run_2026-06-18_reddit_intel",
+      "type": "discovery",
+      "objective": "Build full Reddit content + demand intelligence (mirror of LinkedIn/Twitter, Reddit is top lead channel).",
+      "sourceAgent": "search-discovery",
+      "startedAt": "2026-06-18",
+      "completedAt": "2026-06-18",
+      "status": "complete",
+      "filesChanged": [
+        "state/reddit-scrape-list.json",
+        "state/reddit-raw/all-posts.json",
+        "state/reddit-analysis.json",
+        "state/reddit-posts.json",
+        "state/reddit-swipe-file.json",
+        "state/reddit-drafts.json",
+        "scripts/build_reddit_list.mjs",
+        "scripts/reddit_scrape.mjs",
+        "scripts/reddit_analyze.mjs",
+        "scripts/reddit_swipe.mjs",
+        "lib/db/types.ts",
+        "lib/db/index.ts",
+        "components/shell/nav.tsx",
+        "app/api/reddit-posts/route.ts",
+        "app/(app)/reddit/page.tsx",
+        "app/(app)/reddit/RedditExplorer.tsx",
+        "app/(app)/reddit/RedditSwipeFile.tsx",
+        "app/(app)/reddit/RedditDrafts.tsx",
+        "app/(app)/reddit/RedditLeaderboardPanel.tsx"
+      ],
+      "summary": "10-agent discovery swarm mapped 43 wedge subreddits across 10 categories with buying-signal phrases. Scraped 1260 top/year posts via practicaltools/apify-reddit-api (free Reddit JSON blocked from datacenter IP; this actor returns upVotes+comments, cost ~/usr/bin/bash). Analyzed per-subreddit: engagement baseline, outliers, hooks (titles), topic words, and 170 demand-signal posts (buyers expressing a need = leads). Swipe file (76 outliers, archetypes). 5 Reddit-native proof-grounded drafts (comments+posts). New /reddit page: KPIs, demand-signals/leads section, clickable subreddit leaderboard with drawer, biggest hits, drafts, swipe file, subreddit deep-dive with outliers/leads filter. Seeded to Supabase.",
+      "validation": "tsc clean; 0 em dashes in authored code; /reddit HTTP 200; api route 200.",
+      "needsHumanApproval": true,
+      "confidence": "high",
+      "knownLimitations": "r/SaaSales returned no posts (tiny/restricted). Demand-signal detection is heuristic (help-seeking/hiring/pain language), confirm each before outreach. Apify residential proxy for raw Reddit JSON was unavailable on the free tier; used a Reddit-API actor instead."
+    },
+    {
+      "id": "run_2026-06-20_heart_campaign",
+      "type": "outreach-content",
+      "objective": "Plan and finalize heart-touching ICP scripts/posts, best emails, and offer funnels via a 20-agent workflow, grounded in proof-library and verified for compliance.",
+      "sourceAgent": "outreachos-heart-campaign (workflow)",
+      "startedAt": "2026-06-20",
+      "completedAt": "2026-06-20",
+      "status": "complete",
+      "agents": 20,
+      "subagentTokens": 701591,
+      "filesChanged": [
+        "state/campaign/voice-playbook.json",
+        "state/campaign/social-posts.json",
+        "state/campaign/email-sequences.json",
+        "state/campaign/offers-funnels.json",
+        "state/campaign/compliance-report.json",
+        "state/campaign/CAMPAIGN.md"
+      ],
+      "outputs": {
+        "segments": 6,
+        "emailSequences": 4,
+        "offerDocs": 2,
+        "artifactsAudited": 60,
+        "initialFails": 14,
+        "finalEmDashes": 0,
+        "finalHypeWords": 0
+      },
+      "approval": {
+        "needsHumanApproval": true,
+        "gates": [
+          "publicClaims",
+          "outreachSend",
+          "proposalSend"
+        ],
+        "note": "All drafts double-gated. ProofCase claims and per-send capacity counts require human verification."
+      },
+      "confidence": "high"
+    }
+  ]
+}

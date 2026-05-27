@@ -1,0 +1,10 @@
+{
+  "sources": [
+    { "source": "Competitor pricing", "weight": 92, "trend": "up" },
+    { "source": "Job boards", "weight": 78, "trend": "up" },
+    { "source": "Crunchbase", "weight": 54, "trend": "down" },
+    { "source": "Product Hunt", "weight": 61, "trend": "flat" },
+    { "source": "Reddit", "weight": 49, "trend": "flat" },
+    { "source": "G2", "weight": 57, "trend": "up" }
+  ]
+}

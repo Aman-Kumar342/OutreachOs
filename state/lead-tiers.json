@@ -1,0 +1,135 @@
+{
+  "generatedAt": "2026-06-25",
+  "note": "Lead-gen qualifier output. A/B/C tiers written by the Claude Code multi-agent qualifier (.claude/workflows/leadgen-qualify.js) via scripts/write_lead_tiers.mjs. A = outreach-ready, B = review/maybe (one proof from A), C = archived. Keyed by candidateId within each tier.",
+  "niche": "customer support automation",
+  "tiers": {
+    "A": {},
+    "B": {},
+    "C": {
+      "c:nfig.ai": {
+        "status": "archived",
+        "candidateId": "c:nfig.ai",
+        "name": "nfig.ai",
+        "domain": "nfig.ai",
+        "tier": "C",
+        "composite": 6,
+        "fit": 5,
+        "intent": 5,
+        "budget": "none",
+        "corroboration": 1,
+        "fitReasons": [
+          "dev-tool concept, not a SaaS buyer"
+        ],
+        "sources": [
+          "hackernews"
+        ],
+        "disqualifierReason": "domain parked/for sale — company defunct",
+        "createdAt": "2026-06-25T14:57:19.156Z",
+        "updatedAt": "2026-06-25T14:57:19.156Z"
+      },
+      "c:integuru.com": {
+        "status": "archived",
+        "candidateId": "c:integuru.com",
+        "name": "integuru.com",
+        "domain": "integuru.com",
+        "tier": "C",
+        "composite": 28,
+        "fit": 28,
+        "intent": 22,
+        "budget": "inferred",
+        "corroboration": 1,
+        "sources": [
+          "hackernews"
+        ],
+        "disqualifierReason": "integration/automation dev shop — a builder, not a buyer",
+        "createdAt": "2026-06-25T14:57:19.156Z",
+        "updatedAt": "2026-06-25T14:57:19.156Z"
+      },
+      "c:minicor.com": {
+        "status": "archived",
+        "candidateId": "c:minicor.com",
+        "name": "minicor.com",
+        "domain": "minicor.com",
+        "tier": "C",
+        "composite": 39,
+        "fit": 40,
+        "intent": 30,
+        "budget": "observed",
+        "corroboration": 1,
+        "sources": [
+          "hackernews"
+        ],
+        "createdAt": "2026-06-25T14:57:19.156Z",
+        "updatedAt": "2026-06-25T14:57:19.156Z"
+      },
+      "c:auxx.ai": {
+        "status": "archived",
+        "candidateId": "c:auxx.ai",
+        "name": "auxx.ai",
+        "domain": "auxx.ai",
+        "tier": "C",
+        "composite": 30,
+        "fit": 30,
+        "intent": 25,
+        "budget": "none",
+        "corroboration": 1,
+        "sources": [
+          "hackernews"
+        ],
+        "createdAt": "2026-06-25T14:57:19.156Z",
+        "updatedAt": "2026-06-25T14:57:19.156Z"
+      },
+      "c:usechamber.io": {
+        "status": "archived",
+        "candidateId": "c:usechamber.io",
+        "name": "usechamber.io",
+        "domain": "usechamber.io",
+        "tier": "C",
+        "composite": 37,
+        "fit": 38,
+        "intent": 28,
+        "budget": "observed",
+        "corroboration": 1,
+        "sources": [
+          "hackernews"
+        ],
+        "createdAt": "2026-06-25T14:57:19.156Z",
+        "updatedAt": "2026-06-25T14:57:19.156Z"
+      },
+      "c:mailai.live": {
+        "status": "archived",
+        "candidateId": "c:mailai.live",
+        "name": "mailai.live",
+        "domain": "mailai.live",
+        "tier": "C",
+        "composite": 29,
+        "fit": 30,
+        "intent": 24,
+        "budget": "none",
+        "corroboration": 1,
+        "sources": [
+          "hackernews"
+        ],
+        "createdAt": "2026-06-25T14:57:19.156Z",
+        "updatedAt": "2026-06-25T14:57:19.156Z"
+      },
+      "c:simplex.sh": {
+        "status": "archived",
+        "candidateId": "c:simplex.sh",
+        "name": "simplex.sh",
+        "domain": "simplex.sh",
+        "tier": "C",
+        "composite": 32,
+        "fit": 35,
+        "intent": 22,
+        "budget": "inferred",
+        "corroboration": 1,
+        "sources": [
+          "hackernews"
+        ],
+        "createdAt": "2026-06-25T14:57:19.156Z",
+        "updatedAt": "2026-06-25T14:57:19.156Z"
+      }
+    }
+  }
+}

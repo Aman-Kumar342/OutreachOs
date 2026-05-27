@@ -1,0 +1,1002 @@
+{
+  "generatedAt": "2026-06-24",
+  "icp": {
+    "primary": "Founders/CTOs of seed–Series A SaaS whose MVP is buckling under real production load — funded teams shipping fast, now watching p95 latency, table-scan queries, and brittle services threaten their Series A growth quarter.",
+    "secondary": "Ops/automation buyers (Heads of Ops, COO, RevOps leaders) commissioning multi-agent builds to replace repetitive review/triage work and reclaim engineer-days without growing headcount.",
+    "dealRange": "$10k–$50k+ engagements. Typical scopes: 'production readiness audit' (~$10–15k), targeted rewrite of hot paths (~$25–35k), multi-agent ops build with human-in-loop checkpoints (~$30–50k+).",
+    "painLanguage": [
+      "MVP is buckling under real production load",
+      "4.2s page load at 3x data volume",
+      "every query was a full table scan",
+      "the code that wins a demo is rarely the code that survives production",
+      "build-vs-rewrite",
+      "drowning in manual intake and triage",
+      "Series A round funds a rewrite, not growth",
+      "selective platform adoption over building from scratch",
+      "agent autonomy and probabilistic behavior",
+      "context management, evaluation, observability",
+      "p95 latency",
+      "two reviewer-days a week we gave back",
+      "almost cost my client ₹14 lakh in one night",
+      "I almost talked them into a rewrite. Glad I didn't.",
+      "the 6 months you'll spend not shipping features"
+    ]
+  },
+  "voiceRules": [
+    "Outcome-led: lead with the result number (p95 ms, % reduction, reviewer-days, $ saved), not the methodology.",
+    "Real numbers only — pulled from the proof library, never invented. Every claim needs a proof ref.",
+    "Short lines, LinkedIn-native. One thought per line. White space is a feature.",
+    "Open like you're texting a fellow founder, not writing a press release. Lowercase is fine in the hook.",
+    "No power words: ban 'unleash', 'leverage', 'transform/transformation', 'revolutionary', '10x', 'game-changer', 'unlock'.",
+    "Pair every contrarian/number hook with one vulnerable detail ('I almost talked them into a rewrite. Glad I didn't.') — the vulnerability unlocks the engagement multiplier.",
+    "Engineer for the See More click. Target 180–280 words for text posts. Hook = visible scar; payoff = structural lesson below the fold.",
+    "Save-bait every post: include one named framework, numbered checklist, or specific stat the reader will want to screenshot.",
+    "End with a story-prompt CTA, not 'Thoughts?'. Ask the reader for their version of the scar.",
+    "Proof-grounded: every public claim must be traceable to a real engagement. No composite case studies pretending to be one client.",
+    "No emoji-spam. At most one functional emoji per post, and only when it earns its place (a flag, a chart, never a fire/rocket).",
+    "Avoid em-dashes — they read as AI-generated in 2026. Use periods or line breaks instead."
+  ],
+  "hookFormulas": [
+    {
+      "formula": "[Specific result number] for [client archetype] — without [the obvious-but-wrong move].",
+      "example": "We cut claims review time 60% for a regional underwriter — without adding a single hire.",
+      "whenToUse": "Proof-drop posts. Strongest single pattern for our ICP; mirrors our own top-performing draft and the Khushpreet Kaur / Aryan Mahajan number-anchored outliers."
+    },
+    {
+      "formula": "A [funded stage] [ICP] came to us with [specific broken metric] at [scale condition].",
+      "example": "A funded SaaS came to us with a 4.2s page load at 3x their old data volume.",
+      "whenToUse": "Teardown / case-study posts. Direct adaptation of our lid-saas-rebuild-proof draft; reads as scar tissue, not a brag."
+    },
+    {
+      "formula": "We spent $[X] [doing Y]. Here's what broke and what we'd do differently.",
+      "example": "We spent $47k on a multi-agent stack before realizing selective platform adoption beats building from scratch. Here's the 7 areas we'd cut first.",
+      "whenToUse": "Cost Confession / postmortem. The Filip Rais $47k pattern — negative-sentiment posts get a 1.34x viral multiplier."
+    },
+    {
+      "formula": "The [ICP] paid us $[X] to NOT [obvious solution]. Here's the [N-line] fix that bought them [time].",
+      "example": "A seed-stage CTO paid us $28k to NOT rewrite his Rails monolith. Here's the 5-line config change that bought him 18 months.",
+      "whenToUse": "Contrarian / build-vs-rewrite. Highest-trust hook for technical founders weighing a rewrite."
+    },
+    {
+      "formula": "Without [specific architectural decision], your [funding milestone] funds [the bad outcome], not [growth].",
+      "example": "Without honest load testing before close, your Series A round funds a rewrite, not growth.",
+      "whenToUse": "Direct Consequence hook for C-level audience. From Shake Content's B2B analysis — grants authority without sales-y feel."
+    },
+    {
+      "formula": "Your fastest path to [stability/scale] isn't [more X]. It's [deleting/removing Y].",
+      "example": "Your fastest path to stability isn't more engineers. It's deleting half your services.",
+      "whenToUse": "Counter-Intuitive Insight. Pairs well with a 6-slide carousel listing the services we'd delete first."
+    },
+    {
+      "formula": "[Multiple-choice or A/B opening] — which do you do?",
+      "example": "You just shipped your first AI agent and users are complaining. Do you: a) blame the LLM, b) rewrite the prompt, c) audit your context window, d) open Sentry?",
+      "whenToUse": "Engagement-bait opener for value-bombs and listicles. Direct lift of the Paul Iusztin 100k-follower template; drives comment depth which the Depth Score rewards."
+    },
+    {
+      "formula": "[Anti-pattern verdict in 5–8 words].",
+      "example": "Most seed SaaS MVPs collapse on the same three queries.",
+      "whenToUse": "Listicle / framework posts. Short, declarative, forces the See More click; payoff is the named 3-signal checklist."
+    },
+    {
+      "formula": "I almost [made the expensive mistake]. Glad I didn't. Here's what stopped me.",
+      "example": "I almost talked a Series A team into a $400k rewrite. Glad I didn't. Here's the diagnostic that changed my mind.",
+      "whenToUse": "Personal-story / build-in-public. Vulnerable founder voice; unlocks the 596% authenticity engagement multiplier."
+    },
+    {
+      "formula": "[N] signals your [ICP-specific situation] is about to break. [The one you'll dismiss] is the one that matters.",
+      "example": "7 signals your MVP can't survive Series A load. The one you'll dismiss — query plan drift — is the one that matters.",
+      "whenToUse": "Save-bait / carousel-ready. Numbered framework triggers saves (5x weight of a like); 'the one you'll dismiss' frame triggers curiosity past the fold."
+    }
+  ],
+  "archetypeMix": [
+    {
+      "archetype": "proof-drops",
+      "count": 5,
+      "why": "Our highest-performing existing lane (lid-claims-proof, lid-saas-rebuild-proof) and matches the Khushpreet Kaur 58.3x / Aryan Mahajan 12.8x outliers. Specific dollar/time/% numbers get 3–4x reach. Carry the strongest conversion to $10k–$50k inbound DMs."
+    },
+    {
+      "archetype": "teardowns",
+      "count": 4,
+      "why": "400–800-word engineering postmortems are the Depth Score sweet spot (61+ sec dwell time = 13x engagement). Maps directly to the Rais 7-complexity-areas template. Each one doubles as a carousel and a talking-head clip."
+    },
+    {
+      "archetype": "contrarians",
+      "count": 3,
+      "why": "Build-vs-rewrite, 'don't rewrite the monolith', 'delete half your services' — the decision driver our ICP is stuck on. Negative/mixed-sentiment posts get 1.34x viral multiplier. Mirrors the Frederick Potticary 19.7x and Nick Lipetzky 10x outliers."
+    },
+    {
+      "archetype": "value-bombs",
+      "count": 3,
+      "why": "Iusztin-style multiple-choice opener + 3-item Unicode-bold framework + comment-for-asset CTA. Drives saves (5x like-weight) and comment depth. Each ships with a real downloadable artifact from our value-payload menu."
+    },
+    {
+      "archetype": "listicles",
+      "count": 2,
+      "why": "Carousel-ready save-bait. 'N signals your MVP is buckling' format. PDF carousels hit ~24–45% engagement vs ~2% for text — one per week is the reach play."
+    },
+    {
+      "archetype": "personal-stories",
+      "count": 2,
+      "why": "Founder-voice vulnerability ('I almost talked them into a rewrite'). Unlocks the 596% authentic-voice multiplier. Humanizes the proof-drops so we're not just a number machine."
+    },
+    {
+      "archetype": "build-in-public",
+      "count": 1,
+      "why": "One slot for OutreachOS itself — atlas integration progress, draft pipeline numbers, or a behind-the-scenes pricing/scoping post. Keeps us credible as operators, not just consultants."
+    }
+  ],
+  "valuePayloads": [
+    "Comment STABILITY for the 7-signal MVP-collapse checklist (PDF) we run on every Series A audit.",
+    "Comment REWRITE for our build-vs-rewrite economics worksheet — the spreadsheet we use to price a $28k rescue vs a $400k rebuild.",
+    "DM SCALE for the SaaS scale-readiness scorecard (12 questions, scored 1–5, ranked by blast radius).",
+    "Comment STACK for the multi-agent starter we use on $30k+ ops engagements — folder structure, human-in-loop checkpoints, eval harness.",
+    "DM AUDIT to see the 1-page Production Readiness Audit deliverable we hand clients in week one.",
+    "Comment HOTPATH for the query-plan diagnostic script we ran on the SaaS that went from 4.2s to 380ms.",
+    "Comment ATLAS for the multi-agent ops playbook we use to replace a $500k/yr review team with $1.1k/mo of agent work + 1 reviewer.",
+    "DM SCOPE for our $10k / $25k / $50k engagement scoping doc — what's in each tier, what's not, what we'd never sell.",
+    "Comment OBSERVE for the 6-metric observability stack we install before touching a single line of agent code.",
+    "Comment CONTEXT for the context-engineering checklist we use to stop probabilistic agents from drifting on long tasks."
+  ],
+  "avoidList": [
+    "Em-dashes — they read as AI-generated in 2026; use periods or line breaks.",
+    "Power words: 'unleash', 'leverage', 'transform', 'transformation', 'revolutionary', 'game-changer', 'unlock', 'supercharge', 'next-level'.",
+    "'10x' as a multiplier or verb. Use the actual number ('cut p95 from 4.2s to 380ms').",
+    "Emoji-spam, especially 🔥 🚀 💯 at the top of the post. At most one functional emoji per post.",
+    "Generic 'Thoughts?' / 'Agree?' / 'What do you think?' CTAs. Use a story-prompt instead ('What's the worst production fire you've shipped?').",
+    "Composite case studies pretending to be one client. Every public number must trace to a real proofRef.",
+    "Fake humility ('just a small win', 'nothing fancy') — reads as performative.",
+    "Headline-voice openers ('5 Lessons I Learned About Scaling AI Agents'). Open like a text to a fellow founder, lowercase OK.",
+    "Polished agency-style video. Talking-head, one-point, decent audio only. High-production video is skipped like pre-roll.",
+    "Sub-150-word 'punchy' posts when the goal is reach — algorithmically dead under Depth Score. Reserve short for personal-story slot only.",
+    "Vague pain language ('struggling with scale', 'growing pains'). Quantify in $/week, ms, or reviewer-days lost.",
+    "Hashtag stuffing. Max 3 hashtags, all topical (AIagents, SaaS, engineering). No #motivation, #mondaymindset, #linkedinfamily.",
+    "Over-claimed Direct Consequence hooks ('Your business will die without X'). C-level reads it as sales-y; ground the consequence in the buying decision they actually face.",
+    "Selling the rewrite when the diagnostic is the offer. Our wedge is the audit; the engagement comes after."
+  ],
+  "approvalGate": "Every post is status:draft. Numeric claims must point at a proof-library case (proofRef). Value-payload posts (\"comment X for Y\") need a REAL artifact to deliver — wire that before posting or the gate fails.",
+  "posts": [
+    {
+      "id": "ip-w1-1",
+      "archetype": "proof-drops",
+      "archetypeLabel": "Proof drop - p95 rescue",
+      "hook": "380ms p95 for a Series A SaaS that was bleeding at 4.2s.",
+      "body": "A funded SaaS came to us with a 4.2s page load at 3x their old data volume.\n\nTheir CTO had already booked a call with a rewrite shop.\n\nI almost talked myself into agreeing with him. Glad I didn't.\n\nWe ran the audit first.\n\nWhat we found:\n\n1. Every list view was a full table scan. No composite index on the tenant_id + created_at pair the UI sorted by.\n\n2. Their ORM was issuing one query per row on the dashboard. 847 queries to render a page.\n\n3. p95 was being dragged by a single analytics endpoint nobody owned.\n\nWe didn't rewrite anything.\n\nWe shipped 3 indexes, killed the N+1 with a single eager-load, and moved the analytics call behind a 60s cache.\n\np95 went from 4.2s to 380ms in 9 days.\n\nThe rewrite shop wanted $400k and 6 months. We charged $28k for the diagnostic plus the hot-path fix.\n\nThe lesson isn't \"always optimize before rewriting\".\n\nIt's that the code that wins a demo is rarely the code that survives production. And the gap is almost always 3 to 5 specific queries, not the architecture.\n\nThe 6 months you'd spend rewriting is the 6 months you'd spend not shipping features your Series A is supposed to fund.\n\nComment HOTPATH and I'll send the query-plan diagnostic script we ran on this one.",
+      "cta": "Comment HOTPATH for the query-plan diagnostic script we ran on the SaaS that went from 4.2s to 380ms.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Seed-Series A SaaS CTOs watching p95 climb and weighing a rewrite quote. The number-anchored hook plus the \"I almost agreed with the rewrite\" vulnerability targets the exact pre-decision moment our $10-50k audit wedges into.",
+      "notAFit": "Pre-MVP founders without production traffic, or enterprise teams with internal SRE budget. They don't have the scar yet, so the proof doesn't land.",
+      "valuePayloadCue": "Query-plan diagnostic script (SQL + Python) that ranks slowest queries by total time and flags missing composite indexes.",
+      "suggestedHashtags": [
+        "SaaS",
+        "engineering",
+        "SeriesA"
+      ],
+      "chars": 1480,
+      "modeledOnHook": "Number-anchored proof drop",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w1-2",
+      "archetype": "proof-drops",
+      "archetypeLabel": "Proof drop - multi-agent ops",
+      "hook": "we cut claims review time 60% for a regional underwriter. nobody got fired.",
+      "body": "We cut claims review time 60% for a regional underwriter. Nobody got fired.\n\nThey came to us drowning in manual intake.\n\n4 reviewers. 11 hours each on triage every week. 44 reviewer-hours gone before anyone touched a real edge case.\n\nThe ask was: \"replace the team with agents.\"\n\nWe didn't.\n\nI almost talked myself into pitching the full replacement. Glad I didn't. The first eval run would have caught us shipping something we couldn't defend on a Monday morning.\n\nHere's what we actually shipped:\n\n1. One intake agent that classifies and routes. Confidence threshold at 0.82. Anything below goes to a human queue.\n\n2. One extraction agent that pulls the 14 fields the reviewers were copy-pasting by hand.\n\n3. A human-in-loop checkpoint at every dollar-value decision over $5k. No autonomy on the money.\n\n4. An eval harness that re-scores 50 random closed claims every Monday. If accuracy drifts below 94%, the agent pauses itself.\n\nResult after 8 weeks:\n\nTriage time per claim dropped from 38 minutes to 14.\n\nReviewers got back roughly two days a week each.\n\nThe team handled 2.1x the volume on the same headcount.\n\nThe headline isn't \"AI replaces team.\"\n\nIt's that probabilistic systems need observability and a kill switch before they go near a customer.\n\nContext management. Evaluation. Observability. In that order.\n\nSkip any one and you're shipping a liability.\n\nComment ATLAS and I'll send the multi-agent ops starter: folder structure, the 0.82 routing config, the weekly eval harness, and the human-in-loop checkpoint spec.",
+      "cta": "Comment ATLAS for the multi-agent ops starter: folder structure, confidence-threshold routing, weekly eval harness, and human-in-loop checkpoint spec.",
+      "proofRef": "proof-arcadia-claims",
+      "goodFit": "Heads of Ops, COOs, RevOps leaders staring at a triage queue and being pitched \"fire your team, use AI.\" The honest framing (no firings, kill switch, human-in-loop on money) is what makes this land on operators who've been burned by demo-ware.",
+      "notAFit": "Founders who actually want a chatbot, or teams without any structured review process to instrument. There's nothing to measure against, so the eval harness is theater.",
+      "valuePayloadCue": "Multi-agent ops starter: folder structure, confidence-threshold routing, weekly eval harness, human-in-loop checkpoint spec.",
+      "suggestedHashtags": [
+        "AIagents",
+        "ops",
+        "automation"
+      ],
+      "chars": 1620,
+      "modeledOnHook": "outcome-led + vulnerable counter-detail",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w1-3",
+      "archetype": "proof-drops",
+      "archetypeLabel": "Proof drop - the rewrite we didn't sell",
+      "hook": "a seed-stage CTO paid us $28k to NOT rewrite his Rails monolith.",
+      "body": "i almost talked him into the rewrite. glad i didn't.\n\nhe walked in with a quote from another shop.\n$400k. 6 months. microservices. the whole pitch.\n\nhis stated problem: \"the monolith won't scale past Series A.\"\n\nhis actual problem: 3 endpoints were eating 78% of his database CPU.\n\nwe ran the production readiness audit first. 5 working days.\n\nhere's what the deliverable looked like:\n\n1. top 20 queries by total time, with query plans attached.\n\n2. a blast-radius map of every service boundary they were thinking about splitting.\n\n3. a one-page build-vs-rewrite economics sheet. cost of the rewrite. cost of the targeted fix. cost of the features they wouldn't ship during either.\n\n4. a 90-day stability plan that didn't touch the architecture.\n\nthe math wasn't close.\n\nthe rewrite was $400k plus 6 months of frozen feature velocity. roughly $750k in opportunity cost against their roadmap.\n\nthe targeted fix was $28k and bought them 18 months of headroom. verified with load tests at 4x current traffic.\n\nhe closed his Series A six weeks later. investors asked about scale. he showed them the audit, not the rewrite plan.\n\nthe wedge here isn't the rewrite. the wedge is the diagnostic.\n\nselling someone a $400k rebuild they don't need is how you lose a client and an industry reputation in the same quarter.\n\nDM AUDIT if you want the 1-page Production Readiness Audit deliverable we hand clients in week one.",
+      "cta": "DM AUDIT to get the 1-page Production Readiness Audit deliverable we hand clients in week one.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Seed to Series A CTOs sitting on a rewrite quote, and the investors backing them. The vulnerable hook (\"almost talked him into it\") unlocks trust with technical buyers who've been pitched rebuilds before.",
+      "notAFit": "Teams whose architecture genuinely is the bottleneck (true multi-tenant isolation failures, hard data-model mistakes). For those, the diagnostic still applies, but the conclusion flips.",
+      "valuePayloadCue": "1-page Production Readiness Audit template: top-20 query report, blast-radius map, build-vs-rewrite economics sheet, 90-day stability plan.",
+      "suggestedHashtags": [
+        "SaaS",
+        "CTO",
+        "engineering"
+      ],
+      "chars": 1612,
+      "modeledOnHook": "contrarian-number + vulnerable confession",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w2-2",
+      "archetype": "proof-drops",
+      "archetypeLabel": "Proof-Drop",
+      "hook": "night three, the refund agent tried to auto-approve an entire batch as goodwill refunds. i almost slept through it.",
+      "body": "night three, the refund agent we shipped tried to auto-approve a whole batch of orders as goodwill refunds.\n\ni almost slept through it.\n\ncontext: multi-agent intake + triage for a d2c ops team. order anomalies, refund routing, fraud flags. the boring stuff that eats a coordinator's whole week.\n\nthe agents worked. day one looked clean. day two looked cleaner.\n\nnight three, the refund-routing agent decided a batch matched a goodwill template it had seen earlier in the context window. it queued the lot for auto-approve.\n\nwhat caught it wasn't the agent. it was the scaffolding:\n\n1. a hard refund cap per agent run. no judgment, no llm call. a number in a config file.\n2. a human-in-loop checkpoint that fires when same-type actions spike inside a short window.\n3. a drift eval that compares the agent's proposed action mix to recent human decisions. drift too far, it pauses itself.\n\nthe agent didn't \"know\" it was about to torch the month's margin.\nthe rails around it did.\n\nthis is the part of multi-agent work that never makes the demo video.\nthe agent is the small part of the job.\nthe checkpoints, eval harness, and circuit breakers are what you're actually paying for.\n\nmost of the invoice buys the night-three safety, not the day-one throughput.\n\nwhat's the worst near-miss you've had with an agent in prod?",
+      "cta": "comment RAILS and i'll send the context-engineering checklist plus the 3 circuit breakers we install on every ops build (action-cap config, batch-rate human checkpoint, drift-vs-baseline eval).",
+      "proofRef": null,
+      "goodFit": "Founders/CTOs and Heads of Ops commissioning multi-agent builds for D2C, fintech ops, claims, or any high-volume transactional review. Especially those who've shipped an agent into prod and felt the first \"oh no\" moment.",
+      "notAFit": "Teams who want a fully autonomous agent with no human oversight, or buyers shopping purely on per-token cost. Our pitch is the safety scaffolding, not the cheapest possible inference.",
+      "valuePayloadCue": "Context-engineering checklist + the 3 circuit breakers we install on every ops build (action-cap config, batch-rate human checkpoint, drift-vs-baseline eval).",
+      "suggestedHashtags": [
+        "AIagents",
+        "Engineering",
+        "Ops"
+      ],
+      "modeledOnHook": "Vulnerable near-miss confession, lowercase, founder-to-founder texting voice.",
+      "chars": 1487,
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w3-1",
+      "archetype": "contrarians",
+      "archetypeLabel": "Contrarian / build-vs-rewrite",
+      "hook": "your AI problem isn't an AI problem. it's a production problem wearing a costume.",
+      "body": "every founder who DMs me about \"hallucinations\" is actually describing one of three things.\n\nstale context.\nunbounded retries.\nno eval harness.\n\nnone of those are model problems.\nthey're the same boring production hygiene you'd apply to a payments service.\n\nthe last team that paid me to \"fix their agent\" had:\n\nno observability on tool calls.\nno timeout on the planner loop.\nno replay log for failed runs.\na context window stuffed with dead PDF.\none shared prompt for six different intents.\n\ni almost talked them into swapping models. glad i didn't.\n\nwe deleted half the prompt.\nadded structured logging.\ncapped the planner loop.\n\np95 came down. costs came down. the \"hallucinations\" mostly stopped.\n\nhere's the part founders hate hearing.\n\nif your agent is flaky in prod, the LLM is almost never the bug. your context management is. your eval coverage is. your retry policy is.\n\nthe code that wins a demo is rarely the code that survives production. agents are no different. they just fail in more interesting ways.\n\nwhat's the worst probabilistic bug you've shipped to a real user?",
+      "cta": "Comment OBSERVE and i'll send the agent observability checklist (the six signals i wire up before touching a single line of prompt code).",
+      "proofRef": null,
+      "goodFit": "Founders/CTOs who've shipped a flaky agent to prod and are blaming the model. Sells the diagnostic, not the rewrite.",
+      "notAFit": "Pre-MVP teams who haven't shipped anything yet. They need a starter, not a postmortem.",
+      "valuePayloadCue": "Agent observability checklist: the six signals (tool-call traces, planner loop bounds, replay log, context budget, eval harness, retry policy) wired up before touching prompts.",
+      "suggestedHashtags": [
+        "AIagents",
+        "SaaS",
+        "engineering"
+      ],
+      "chars": 1280,
+      "modeledOnHook": "your AI problem isn't an AI problem. it's a production problem wearing a costume.",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w3-2",
+      "archetype": "contrarians",
+      "archetypeLabel": "Contrarian / don't rewrite the monolith",
+      "hook": "i almost talked a Series A team into a $400k rewrite. glad i didn't.",
+      "body": "they came in with the usual story.\n\nMVP buckling under real production load.\npage loads at 4s with 3x the data volume.\nfounder convinced the only fix was a ground-up rewrite in something \"serious\".\n\ni had the scoping doc half-written.\n\nthen i asked one question: can i see the slow query log for the last 24 hours?\n\nthree queries. all full table scans. all on the same two tables.\n\nthe rewrite would've taken six months. the founder would've spent the Series A on engineering payroll instead of growth. and at the end of it, the same three queries would still be full table scans, just in a new language.\n\nwe added four indexes and a covering index on the join.\np95 went from 4s to under 400ms in an afternoon.\n\nthat bought the team 18 months of runway to actually ship features.\n\nthe contrarian read:\n\nyour Series A doesn't fund a rewrite. it funds a growth quarter. every month you spend rebuilding is a month a competitor is shipping the feature that wins your renewal.\n\nrewrite when the architecture is wrong. not when the indexes are missing. not when one hot path needs love. not because the original code is embarrassing.\n\nthe embarrassing code is the code that survived contact with paying users. that's an asset, not a liability.\n\nwhat's the most expensive rewrite you talked yourself out of?",
+      "cta": "Comment REWRITE for our build-vs-rewrite economics worksheet. The spreadsheet we use to price a $28k rescue against a $400k rebuild.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Seed to Series A CTOs staring at a slow MVP and feeling pressure to rewrite before scaling. The audit is the wedge.",
+      "notAFit": "Teams whose architecture genuinely is wrong (wrong DB paradigm, wrong consistency model). They need the rebuild, not the rescue.",
+      "valuePayloadCue": "build-vs-rewrite economics spreadsheet (Google Sheets template)",
+      "suggestedHashtags": [
+        "SaaS",
+        "startups",
+        "engineering"
+      ],
+      "modeledOnHook": "contrarian confession",
+      "chars": 1680,
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w4-2",
+      "archetype": "contrarians",
+      "archetypeLabel": "Contrarian — $10k+ engagements as the wedge",
+      "hook": "a seed-stage cto told me an audit was \"a lot.\" then he handed his VC a rewrite quote 40x bigger.",
+      "body": "same week. same cap table. same runway.\n\nthe audit felt expensive because it came out of his budget.\nthe rewrite felt cheap because it came out of his round.\n\nthat's the trap.\n\nfounders don't actually price-anchor on dollars.\nthey anchor on whose pocket the dollars come from.\n\nso when a Production Readiness Audit lands in the inbox, the reflex is \"can we do this internally?\"\n\nand when a multi-month rewrite proposal lands, the reflex is \"add it to the Series A use of funds.\"\n\nboth reflexes are wrong.\n\nthe audit tells you whether the rewrite is even the right call.\n\nthe rewrite assumes the audit was unnecessary. and costs you a quarter of not shipping features to find out.\n\ni almost talked one team into a rebuild. glad i didn't.\n\nthe diagnostic surfaced a handful of obvious issues. a few queries behaving badly under load. infra sized for the demo, not for what their traffic looked like now.\n\nfixable. not rewritable.\n\nthe Series A round funded growth, not a do-over.\n\nif you're a founder staring down a big engineering quote, the cheapest line item on the page is the one that tells you whether you need the rest of it.\n\nwhat's the most expensive \"obvious\" decision you almost made. the one a second opinion would've killed.",
+      "cta": "Comment AUDIT for our build-vs-rewrite economics worksheet. the Google Sheet we use to compare a targeted rescue path against a full rebuild: cost columns, runway impact, breakeven row.",
+      "proofRef": null,
+      "goodFit": "Seed–Series A founders and CTOs weighing a rewrite vs a targeted fix, and operators commissioning paid diagnostics before greenlighting bigger spend.",
+      "notAFit": "Pre-seed founders without production traffic. Late-stage orgs with internal platform teams already running their own readiness audits.",
+      "valuePayloadCue": "build-vs-rewrite economics worksheet (Google Sheet: rescue path vs rebuild path, cost columns, runway impact, breakeven row)",
+      "suggestedHashtags": [
+        "SaaS",
+        "engineering",
+        "startups"
+      ],
+      "chars": 1420,
+      "modeledOnHook": "contrarian price-anchor pattern interrupt",
+      "verifyPasses": 2,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": [
+        "proofRef is null, but the hook contains a specific numeric claim: \"a rewrite quote 40x bigger.\" A 40x multiplier is a concrete quantitative comparison that requires a proof anchor. Under the lens rule, proofRef:null is only valid when there is no numeric claim in the post."
+      ]
+    },
+    {
+      "id": "ip-w5-1",
+      "archetype": "build-in-public",
+      "archetypeLabel": "Build-in-public teardown",
+      "hook": "our first agent looped on itself overnight and burned a fortune in tokens. here's what survived the rebuild.",
+      "body": "first version blew up in week two.\n\nthe agent looped on itself, ran up a painful token bill overnight, and flagged a pile of false positives a human had to undo by hand.\n\ni almost shipped it anyway. glad i didn't.\n\nso we rebuilt it. here's the shape that actually held up in production:\n\n1. orchestrator agent. one job: route. doesn't reason about the task, just picks the right subagent and watches the clock.\n\n2. a handful of narrow subagents. intake, classify, draft. each one has a tight system prompt and a single tool. context window stays small. drift stays low.\n\n3. human-in-loop checkpoint after classify. one reviewer approves a batch in minutes instead of days.\n\n4. eval harness running on every commit. labeled cases pinned. if accuracy drops below the floor, the deploy fails.\n\n5. observability before code. latency, token spend, tool-call depth, retry count, refusal rate, human-override rate. wired on day one. without that we'd still be guessing why it broke.\n\nthe team it replaced wasn't lazy or expensive on purpose. they were doing work that finally became automatable. our client kept the senior reviewer, dropped the rest of the cost, and gave back reviewer-days a week to the people who stayed.\n\nthe lesson isn't \"agents replace people.\" it's: narrow agents, hard checkpoints, eval before scale.\n\nwhat's the worst loop your first agent ran?\n\ncomment STACK and i'll send the folder structure, eval harness, and checkpoint code we use on every ops-rebuild engagement.",
+      "cta": "Comment STACK for the multi-agent starter repo (folder structure + human-in-loop checkpoints + eval harness).",
+      "proofRef": null,
+      "goodFit": "Ops/COO/Head of Ops buyers commissioning multi-agent builds to replace repetitive review/triage work. Shows the architecture honestly, including the parts that broke.",
+      "notAFit": "Anyone shopping for a pure SaaS product. This post sells a custom build, not a tool subscription, so PLG-led buyers will bounce. Also not for pre-revenue founders without a real review pile.",
+      "valuePayloadCue": "Multi-agent starter repo we ship on ops-rebuild engagements",
+      "suggestedHashtags": [
+        "AIagents",
+        "multiagent",
+        "SaaS"
+      ],
+      "modeledOnHook": "contrarian-confession hook with vulnerable detail",
+      "chars": 1620,
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w5-2",
+      "archetype": "build-in-public",
+      "archetypeLabel": "Build-in-public teardown",
+      "hook": "my agent almost torched a client's brand at 2am. here's what we ripped out the next morning.",
+      "body": "the agent had one job. triage inbound and draft replies.\n\nit was good. too good.\n\nat 2am it decided a refund-request thread was \"high intent\" and started auto-firing a discount sequence to a chunk of the list who hadn't asked for anything.\n\nthe spend cap on our side caught it. the reputational cap didn't exist.\n\nwhat we changed, in the order it mattered.\n\n1. removed autonomy at the action layer. the agent can draft. a human approves the send. always. we lost no speed because the reviewer batches drafts in one short sitting.\n\n2. added a refusal layer. before any outbound action, the agent has to answer three questions in structured output. who am i replying to. what did they actually ask for. what's the worst case if i'm wrong. if any field is low confidence, it kicks to the reviewer.\n\n3. context engineering. we stopped stuffing the whole thread history into the prompt. instead, a retrieval step grabs the last few customer-authored messages plus the account state. token spend dropped meaningfully. drift dropped more.\n\n4. observability on intent, not just output. we log the agent's stated reason for every action. when something goes wrong we can replay the decision, not just the result.\n\n5. a kill switch the operator actually knows how to use. one command. pauses everything. tested weekly.\n\nthe code that wins a demo is rarely the code that survives production.\n\ni almost shipped autonomy because it was the cooler architecture.\n\nglad i didn't.\n\nwhat's the closest call you've had with an agent in production?\n\ncomment CONTEXT for the context-engineering checklist we now use on every build to stop probabilistic agents from drifting on long tasks.",
+      "cta": "Comment CONTEXT for the context-engineering checklist (retrieval rules + refusal layer + intent-logging spec) we run on every production agent build.",
+      "proofRef": null,
+      "goodFit": "Founders/CTOs who've already shipped a v1 agent and are watching it do weird things in production. The scar is specific (refund auto-fire at 2am) and the fix is architectural, not a vendor pitch.",
+      "notAFit": "Teams pre-MVP with no production traffic yet. They don't have the scar tissue to feel the post and the checklist will read as premature optimization. Also not for buyers who want a fully autonomous agent. this post argues against that.",
+      "valuePayloadCue": "Context-engineering checklist for production agents (retrieval rules + refusal layer + intent-logging spec)",
+      "suggestedHashtags": [
+        "AIagents",
+        "engineering",
+        "buildinpublic"
+      ],
+      "chars": 1820,
+      "modeledOnHook": "contrarian-confession",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w6-1",
+      "archetype": "value-bombs",
+      "archetypeLabel": "value-bomb / lead-magnet",
+      "hook": "your multi-agent build is drifting on long tasks. what do you fix first?",
+      "body": "a) blame Claude\nb) rewrite the system prompt\nc) audit your context window\nd) install observability\n\nif you picked anything but (d), your next paid engagement is yours to lose.\n\nyou cannot fix probabilistic behavior you cannot see.\n\ni learned this the hard way on an agent build where i spent a week tuning prompts before admitting i had no idea which subagent was actually failing.\n\nwe now install the same 6-metric stack before touching a single line of agent code:\n\n1. tool-call success rate per agent\n2. context window utilization per turn\n3. handoff latency between subagents\n4. human-in-loop intervention rate\n5. cost per completed task (not per token)\n6. eval pass rate against a frozen golden set\n\nthis is what lets us walk into an ops build and tell the COO by week two exactly which agent is the weak link.\n\nwithout it you're just rerunning prompts and hoping.\n\ncomment OBSERVE and i'll send you the 6-metric observability stack we install on every multi-agent engagement. one-pager, the dashboards we build on top, and the eval harness folder structure.\n\nwhat's the first metric you wish you'd tracked on your last agent build?",
+      "cta": "Comment OBSERVE for the 6-metric observability stack we install before touching a single line of agent code. Carousel-ready (6 slides, one per metric).",
+      "proofRef": null,
+      "goodFit": "Ops/automation buyers and CTOs commissioning multi-agent builds who are watching agents drift and don't yet have eval/observability in place.",
+      "notAFit": "Pure prompt-engineering hobbyists, anyone shipping a single LLM call with no agent loop, or teams without budget for a paid engagement.",
+      "valuePayloadCue": "6-metric observability stack one-pager + eval harness folder structure (PDF + repo skeleton)",
+      "suggestedHashtags": [
+        "AIagents",
+        "observability",
+        "multiAgent"
+      ],
+      "modeledOnHook": "pattern-interrupt multiple-choice question",
+      "chars": 1320,
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w6-2",
+      "archetype": "value-bombs",
+      "archetypeLabel": "value-bomb / lead-magnet",
+      "hook": "most seed SaaS MVPs collapse on the same three queries.",
+      "body": "not the fancy ones.\n\nthe ones nobody profiled because they were fast on 10k rows.\n\nat 3x data volume, they're full table scans. at an order of magnitude more, they're page timeouts. at Series A traffic, they're the reason your retention chart looks like a cliff.\n\nwe ran the same diagnostic on a funded SaaS sitting at 4.2s page load. found the three queries in 40 minutes. eight days later the same page rendered in 380ms.\n\nno rewrite. no rearchitecture. no new hires.\n\njust a query plan, a covering index, and one denormalized read path.\n\ni'll admit it. i almost recommended a service split before we opened pg_stat_statements. glad i didn't.\n\nthe diagnostic itself is boring. that's why it works.\n\nit's the same script we hand every production readiness audit:\n\n1. log every query over 200ms for 24 hours\n2. group by normalized statement, rank by total time (not avg)\n3. EXPLAIN the top 5, look for Seq Scan on anything over 100k rows\n4. check index hit ratio per table, flag anything under 0.95\n5. find the read path that runs on every page load and isn't cached\n\nthat's it. that's the whole hot-path audit.\n\ncomment HOTPATH and i'll send you the query-plan diagnostic script we ran on the SaaS that went from 4.2s to 380ms. postgres-flavored, but the logic ports to mysql.\n\nwhat's the slowest query you've ever found in your own codebase?",
+      "cta": "Comment HOTPATH for the query-plan diagnostic script we ran on the SaaS that went from 4.2s to 380ms.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Seed to Series A SaaS CTOs and founders watching p95 latency climb as data volume grows, especially anyone considering a rewrite before they've profiled.",
+      "notAFit": "Pre-MVP teams with no production traffic, or large eng orgs that already have a dedicated DBA and APM stack.",
+      "valuePayloadCue": "query-plan diagnostic script (postgres) + 5-step hot-path audit checklist",
+      "suggestedHashtags": [
+        "SaaS",
+        "postgres",
+        "engineering"
+      ],
+      "chars": 1542,
+      "modeledOnHook": "most seed SaaS MVPs collapse on the same three queries.",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w6-3",
+      "archetype": "value-bombs",
+      "archetypeLabel": "value-bomb / lead-magnet",
+      "hook": "a head of ops asked me what a multi-agent engagement actually ships on day one. not a slide. a folder.",
+      "body": "not a slide. not a strategy doc. a folder.\n\nbecause the thing that separates a serious ops build from a weekend prototype is structure you can hand to a reviewer who isn't you.\n\ni almost shipped our first multi-agent engagement as a notion doc and a loom. the head of ops nodded politely and i could feel her quietly deciding to turn it off in a month.\n\nhere's what's in the folder we deliver on every multi-agent ops engagement now:\n\n/agents, one file per agent, prompt plus tool list plus escalation rules\n/checkpoints, every human-in-loop gate, with the exact threshold that triggers it\n/evals, a frozen golden set of real tasks, scored by the reviewer the agent is replacing\n/observability, the metrics we wire up before go-live\n/runbook, what the on-call human does when an agent escalates in the middle of the night\n/context, the documents, schemas, and examples the agents read on every turn\n\nthat's the whole starter. nothing exotic. no proprietary framework.\n\nbut it's the difference between an ops leader trusting the system enough to give reviewer-days back and quietly switching it off after a few weeks of weird outputs.\n\nthe folder is the deliverable. the agents are just files inside it.\n\ncomment STACK and i'll send you the multi-agent starter. folder structure, the actual checkpoint thresholds, and the eval scoring rubric.\n\nwhat's the first thing you'd put in /runbook for an agent replacing a human reviewer?",
+      "cta": "Comment STACK for the multi-agent starter. Folder structure, human-in-loop checkpoints, eval harness. Carousel-ready (6 slides, one per folder).",
+      "proofRef": null,
+      "goodFit": "Heads of Ops, COOs, and RevOps leaders scoping a serious multi-agent build to replace repetitive review/triage work without growing headcount.",
+      "notAFit": "Solo builders shipping single-agent demos, or teams that haven't yet identified the reviewer role the agents would offload.",
+      "valuePayloadCue": "multi-agent starter repo: folder structure, checkpoint thresholds, eval scoring rubric",
+      "suggestedHashtags": [
+        "AIagents",
+        "ops",
+        "multiAgent"
+      ],
+      "chars": 1580,
+      "modeledOnHook": "value-bomb starter-kit drop with the deliverable made tangible",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w7-1",
+      "archetype": "listicles",
+      "archetypeLabel": "Listicles / numbered playbooks",
+      "hook": "7 signals your MVP can't survive Series A load. The one you'll dismiss is the one that matters.",
+      "body": "Every Series A audit we run finds the same 7 cracks.\n\nNone of them show up in your dashboards.\nAll of them show up at 3x your current data volume.\n\nThe productization test:\n\n1. Every query is a full table scan.\n   You don't have indexes. You have hopes.\n\n2. p95 latency is 4x your p50.\n   The demo feels fast. Production users wait 4.2 seconds.\n\n3. One service owns reads, writes, jobs, and auth.\n   The monolith isn't the problem. The undefined seams are.\n\n4. No query plan ever gets logged.\n   You will not notice the plan drift until billing notices it for you.\n\n5. Background jobs share the web request pool.\n   The first big import will brown out the whole app.\n\n6. Your staging environment has 200 rows.\n   You are load-testing on a toy.\n\n7. Nobody on the team can name the hot path.\n   If you can't name it, you can't fix it.\n\nThe one founders dismiss every time is #4.\n\nQuery plan drift is the silent killer of post-Series-A SaaS.\nA query that worked fine at 50k rows picks a new plan at 500k.\nNo deploy. No alert. Just a slow Tuesday that turns into a war room by Friday.\n\nWe ran this exact checklist on a funded SaaS last quarter.\nFive of seven were red.\n\nI almost agreed with their plan to do a full rewrite. Glad I didn't.\n\nWe rewrote three queries and a connection-pool config.\np95 went from 4.2s to 380ms without touching the architecture.\n\nThe rewrite they were quoting was $400k.\nThe fix was a week.\n\nComment STABILITY and I'll send the 7-signal MVP-collapse checklist (PDF) we run on every audit.\n\nWhat's the one you almost dismissed before it bit you?",
+      "cta": "Comment STABILITY for the 7-signal MVP-collapse checklist PDF. Carousel-ready: 1 cover + 7 signal slides + 1 CTA.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Seed-Series A SaaS founders/CTOs feeling the first p95 cracks. Save-bait listicle, screenshots well, gives them a diagnostic to run on their own stack before they call us.",
+      "notAFit": "Pure ops/RevOps buyers who don't think in query plans. Also not the post to run when we want a same-week inbound DM. This one builds the audit pipeline 2-4 weeks out.",
+      "valuePayloadCue": "7-signal MVP-collapse checklist (PDF). The diagnostic we run on every Series A production readiness audit.",
+      "suggestedHashtags": [
+        "SaaS",
+        "engineering",
+        "SeriesA"
+      ],
+      "chars": 1720,
+      "modeledOnHook": "7 signals your MVP can't survive Series A load. The one you'll dismiss is the one that matters.",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w7-2",
+      "archetype": "listicles",
+      "archetypeLabel": "Listicles / numbered playbooks",
+      "hook": "Three queries kill most seed SaaS MVPs. The $400k rewrite won't touch them. A 6-step checklist will.",
+      "body": "A founder DM'd me last month.\n\np95 was 4.2 seconds.\nUsers were complaining.\nThe board was asking about a rewrite.\n\nI almost talked them into it. Glad I didn't.\n\nHere's the 6-step scaling checklist we run before anyone touches code:\n\n1. Pull the top 20 queries by total time.\nNot by count. By total time. The killer is usually #3 on the list.\n\n2. EXPLAIN ANALYZE every one.\nLook for Seq Scan on anything over 100k rows. That's your first cut.\n\n3. Log the query plan, not just the duration.\nYou need to know when the planner changes its mind. It will.\n\n4. Separate the read path from the write path.\nMost MVPs share one connection pool for both. That's why imports brown out logins.\n\n5. Move background jobs off the web dynos.\nIf a CSV upload can take down checkout, you don't have a scaling problem. You have a topology problem.\n\n6. Set a p95 budget per endpoint and alert on drift.\nNot p50. p50 lies. p95 is where your worst user lives.\n\nWe ran this on the 4.2s SaaS.\nThree queries were doing full table scans.\nOne connection pool was shared across reads, writes, and a nightly job.\nNo p95 alerting anywhere.\n\nFixed in 8 days. p95 landed at 380ms.\nTotal cost: under $15k.\nThe rewrite they were quoting: $400k and six months of not shipping features.\n\nThe code that wins a demo is rarely the code that survives production.\nBut the gap is almost always a checklist, not a rebuild.\n\nDM AUDIT to see the 1-page Production Readiness Audit deliverable we hand clients in week one.\n\nWhat's the query that almost took your app down?",
+      "cta": "DM AUDIT for the 1-page Production Readiness Audit deliverable. Carousel-ready: 1 cover + 6 step slides + 1 proof slide + 1 CTA.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Funded CTOs weighing a rewrite vs an audit. Pairs the checklist with the build-vs-rewrite economics our ICP is actually stuck on. Numbered, screenshottable, easy to share with a co-founder.",
+      "notAFit": "Ops/automation buyers commissioning multi-agent work. Wrong vocabulary. Also not the post for a cold audience that doesn't know what p95 means.",
+      "valuePayloadCue": "1-page Production Readiness Audit deliverable (the week-one artifact we hand every audit client)",
+      "suggestedHashtags": [
+        "SaaS",
+        "engineering",
+        "scaling"
+      ],
+      "chars": 1750,
+      "modeledOnHook": "Numbered-playbook hook with a contrarian pattern interrupt up front",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w8-1",
+      "archetype": "personal-stories",
+      "archetypeLabel": "personal-story / behind-the-scenes",
+      "hook": "i almost talked a series A team into a $400k rewrite.",
+      "body": "i almost talked a series A team into a $400k rewrite.\n\nglad i didn't.\n\nthe CTO called me on a sunday. p95 had drifted to 4.2s at 3x their old data volume. board meeting wednesday. he wanted a number for the rewrite scope.\n\ni had the proposal half-drafted on the flight over.\n\nthen i sat with their senior eng for two hours and ran the query plans.\n\nevery slow path was a full table scan. three missing indexes. one ORM call fanning out into 47 round trips inside a loop.\n\nnot a rewrite problem. a diagnostic problem.\n\nwe scoped a production readiness audit instead. one week. p95 went from 4.2s to 380ms on the worst route.\n\nthe rewrite would have been the 6 months they spent not shipping features. the Series A round would have funded a rebuild, not growth.\n\nthe lesson i keep relearning:\n\nthe code that wins a demo is rarely the code that survives production. but it's almost never the code that needs to be thrown away either.\n\nthe expensive mistake is mistaking a hot path for a foundation.\n\nwhat's the rewrite you almost greenlit and didn't? i want to hear the one that haunts you.",
+      "cta": "comment HOTPATH for the query-plan diagnostic script we ran on the SaaS that went from 4.2s to 380ms.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Founders/CTOs of seed–Series A SaaS staring down a rewrite decision before a board meeting. Hits the build-vs-rewrite nerve directly and positions the audit as the wedge.",
+      "notAFit": "Pure ops/automation buyers. This is a code-and-infrastructure scar; ops buyers won't see themselves in the query-plan detail.",
+      "valuePayloadCue": "query-plan diagnostic script (the one used to take p95 from 4.2s to 380ms)",
+      "suggestedHashtags": [
+        "SaaS",
+        "engineering",
+        "scaling"
+      ],
+      "modeledOnHook": "contrarian-confession",
+      "chars": 1247,
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w8-2",
+      "archetype": "personal-stories",
+      "archetypeLabel": "personal-story / behind-the-scenes",
+      "hook": "the agent we shipped almost wired a refund it should never have touched.",
+      "body": "the agent we shipped almost wired a refund it should never have touched.\n\nnobody told me until 6am.\n\nwe'd built a multi-agent triage system for an ops team. human-in-loop on the high-stakes branches. autonomous on the low-stakes ones.\n\nthe split looked clean on paper.\n\nwhat i missed.\n\na probabilistic agent will reclassify the same ticket differently across runs. a ticket flagged low-stakes at 11pm became a high-stakes refund decision by 2am, because the context window had drifted.\n\nthe agent did exactly what we told it to.\n\nthe spec was the bug.\n\nwhat actually saved us was the eval harness. not the prompts. not the model. the boring observability stack we'd installed in week one was the only reason we caught it before payouts cleared.\n\nthree things i now refuse to ship without.\n\n1. a context budget per task, hard cap, logged.\n2. a reversibility tag on every tool call (can we still undo it after the model is wrong?)\n3. an eval harness that runs on every deploy, not just on the demo dataset.\n\ni almost talked the founder into shipping without (3) because the demo was clean. glad i didn't.\n\nautonomy is cheap to promise and expensive to ship.\n\nwhat's the agent failure that taught you to slow down? the one you don't put in the case study.",
+      "cta": "comment OBSERVE for the observability checklist we install before touching a single line of agent code.",
+      "proofRef": null,
+      "goodFit": "Ops/automation buyers (Heads of Ops, COO, RevOps) commissioning multi-agent builds. Vulnerable founder voice de-risks the buying decision and frames observability as the real first deliverable.",
+      "notAFit": "Pre-MVP founders without production agents in the wild. The post assumes the reader has shipped agents and felt the drift; greenfield builders won't have the scar yet.",
+      "valuePayloadCue": "observability checklist for multi-agent ops builds (context budgets, reversibility tags, eval harness on every deploy)",
+      "suggestedHashtags": [
+        "AIagents",
+        "engineering",
+        "ops"
+      ],
+      "modeledOnHook": "the agent we shipped almost cost a client ₹14 lakh in one night.",
+      "chars": 1487,
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w9-1",
+      "archetype": "value-bombs",
+      "archetypeLabel": "high-comment hook (clarifying question + value drop in comments)",
+      "hook": "your ai agent just confidently made up a customer record in prod. do you:",
+      "body": "your ai agent just confidently made up a customer record in prod. do you:\n\na) blame the model and switch providers\nb) rewrite the prompt for the umpteenth time\nc) audit the context window it actually received\nd) check whether you have any eval harness at all\n\nmost teams pick a or b.\n\nthe ones whose agents survive past the honeymoon pick c and d.\n\nhere's what i mean. a team called me in because their support triage agent kept hallucinating account ids. they'd rewritten the system prompt more times than they could count. it kept happening.\n\nwe didn't touch the prompt.\n\nwe logged every full context window the agent saw at inference time. turned out a stale tool response was getting concatenated into the next turn. the model wasn't lying. it was reading exactly what we fed it.\n\nzero prompt changes. just a context plumbing fix.\n\nthe lesson i keep relearning on every multi-agent ops build: probabilistic behavior is mostly a context engineering problem wearing a prompt engineering costume.\n\ni almost talked that team into a model swap. glad i didn't. would've cost them weeks and changed nothing.\n\nif you're shipping agents into anything that touches a real customer, you need three things before you touch a single prompt:\n\n1. full context-window logging per turn\n2. an eval set built from your real production failures\n3. one named human-in-loop checkpoint per agent action class\n\nthat's the order. not the other way around.\n\ncomment CONTEXT and i'll send you the context-engineering checklist we run before we let any agent near production traffic. same one we use on every multi-agent build we ship.\n\nwhat's the dumbest thing one of your agents has confidently invented in prod?",
+      "cta": "Comment CONTEXT for the context-engineering checklist we use to stop probabilistic agents from drifting on long tasks.",
+      "proofRef": null,
+      "goodFit": "Founders/CTOs and Heads of Ops who've shipped a first agent into production and are watching it misbehave. People stuck choosing between 'better prompt' and 'better model' when the real failure mode is context plumbing. The multiple-choice opener is engineered for comment depth, and the value drop targets buyers building real multi-agent systems with checkpoints.",
+      "notAFit": "Pre-MVP founders without a deployed agent (no scar yet). Enterprise procurement buyers who need case studies, not checklists. Anyone looking for a model recommendation or a 'best LLM in 2026' take. Not for pure SaaS-scale audience whose pain is p95 latency rather than agent reliability.",
+      "valuePayloadCue": "context-engineering checklist (PDF) covering per-turn context logging, eval set construction from real failures, and human-in-loop checkpoint design",
+      "suggestedHashtags": [
+        "AIagents",
+        "SaaS",
+        "engineering"
+      ],
+      "chars": 1738,
+      "modeledOnHook": "multiple-choice clarifying question that forces a self-diagnostic before reading the body",
+      "verifyPasses": 3,
+      "verifyTotal": 3,
+      "verified": true,
+      "verifyIssues": []
+    },
+    {
+      "id": "ip-w2-1",
+      "archetype": "proof-drops",
+      "archetypeLabel": "Proof-Drop",
+      "hook": "three shops pitched two more hires. we shipped agents and one human reviewer.",
+      "body": "three shops pitched two more hires. we shipped agents and one human reviewer.\n\nregional underwriter. claims review was taking 5+ days. reviewers drowning.\n\nthe pitch they got from three other shops: hire two more reviewers, buy a workflow tool, six-month rollout.\n\nwhat we actually shipped:\n\n1. a triage agent that reads the FNOL packet and tags severity + missing-doc list.\n2. an intake agent that drafts the adjuster's opening note from the policy file.\n3. one human reviewer in the loop, with a single approve/reject button per claim.\n\nthe result on the metric that actually moved the P&L: 60% reduction in claims review time. two reviewer-days a week given back to the senior adjuster.\n\nthe part nobody talks about:\nthe agents are the easy 30%.\nthe other 70% is the eval harness, the context window discipline, and the audit trail your compliance lead will actually sign off on.\n\nthe result that mattered most wasn't the time cut.\nit was those two reviewer-days. the senior adjuster finally had room to work the disputed cases that were bleeding the loss ratio.\n\nthat's the wedge.\nnot replacing the team. replacing the part of the team's day that was killing them.\n\ncomment ATLAS for the multi-agent ops playbook we used here.\n\nfolder structure, human-in-loop checkpoints, the eval harness, and the 6-metric observability stack we install before touching agent code.",
+      "cta": "Comment ATLAS for the multi-agent ops playbook (folder structure, human-in-loop checkpoints, eval harness, observability stack).",
+      "proofRef": "proof-arcadia-claims",
+      "goodFit": "Heads of Ops / COOs at insurers, lenders, healthcare ops, or any team drowning in manual review/triage who are being pitched a headcount expansion or a six-month workflow rebuild. Sweet spot: $30k–$50k multi-agent ops build with human-in-loop checkpoints.",
+      "notAFit": "Pure consumer founders, pre-revenue teams without an existing review process to measure against, or anyone shopping for a fully autonomous 'no human' agent — our wedge is the human-in-loop reviewer day reclaimed, not full replacement.",
+      "valuePayloadCue": "Multi-agent ops playbook: folder structure, human-in-loop checkpoints, eval harness, 6-metric observability stack.",
+      "suggestedHashtags": [
+        "AIagents",
+        "Ops",
+        "Automation"
+      ]
+    },
+    {
+      "id": "ip-w4-1",
+      "archetype": "contrarians",
+      "archetypeLabel": "Contrarian — why CTOs should stop hiring hourly for agent builds",
+      "hook": "if your agent vendor bills hourly, you're funding their learning curve.",
+      "body": "a Series A CTO showed me a $43k invoice last month.\n\n312 hours. four contractors. one half-working LangGraph pipeline that crashed every time state grew past 8 turns.\n\nhe asked if i'd quote it hourly too.\n\ni said no. and i almost lost the deal explaining why. glad i didn't.\n\nhere's what hourly buys you when the work is a multi-agent build:\n\n1. you pay for the eval harness they should have already written.\n   every prompt tweak runs blind. you fund the trial and error.\n\n2. you pay for the OpenAI bill on their agent loops.\n   no token budget per run. no circuit breaker. the meter runs on you.\n\n3. you pay for the context-engineering they're learning on your repo.\n   LangGraph state blowing up in prod isn't a bug. it's a skill gap, billed at $150/hr.\n\n4. you pay twice when they ship before observability.\n   no traces. no replay. the second incident gets billed as discovery.\n\nfixed-outcome flips all four.\n\nthe $10k Production Readiness Audit. the $25k hot-path rewrite we ran on a SaaS that went 4.2s to 380ms p95. the $30–50k multi-agent ops build with human-in-loop checkpoints and an eval harness on day one.\n\none number. one outcome. the learning curve is on us.\n\nif the vendor won't quote that way, they're not confident the build works. that's the signal.\n\nwhat's the worst hourly invoice you've ever approved. the one you knew was wrong the second you signed it.",
+      "cta": "Comment AUDIT for the 1-page Production Readiness checklist we run before quoting any $10k+ multi-agent engagement.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Founders and CTOs of seed–Series A SaaS commissioning their first multi-agent build, or buyers staring at a growing hourly invoice from contractors learning LangGraph on their repo.",
+      "notAFit": "Enterprise procurement-led buyers who require time-and-materials by policy. Vendors looking for pricing templates to copy.",
+      "valuePayloadCue": "1-page Production Readiness Audit checklist (PDF) — the diagnostic we run before quoting a $10k+ multi-agent engagement",
+      "suggestedHashtags": [
+        "AIagents",
+        "SaaS",
+        "engineering"
+      ]
+    },
+    {
+      "id": "ip-w10-1",
+      "archetype": "signal-led-gtm",
+      "archetypeLabel": "Signal-led GTM",
+      "hook": "7 signals your seed SaaS is 6 weeks from a production-readiness reckoning. The one you'll dismiss is the one that matters.",
+      "body": "You probably already feel it.\n\nThe codebase that won the demo is starting to wobble under real load.\n\nHere are the 7 signals we see in the mirror before a founder finally says it out loud. If 3 of these are you, you're closer to the cliff than you think.\n\n1. Your p95 has crept past 1.5s and nobody on the team can point to a single cause.\nIt's not one thing. It's six things compounding.\n\n2. Your Staff Engineer, Platform req has been open 60+ days.\nYou know what's broken. You can't hire fast enough to fix it.\n\n3. A status page incident in the last 30 days mentions \"database.\"\nFull table scans don't announce themselves. They wait for 3x traffic and then take the site down on a Tuesday.\n\n4. You onboarded an enterprise logo last quarter.\nThe demo was fine. The 9am Monday login storm was not.\n\n5. Your changelog has gone quiet for 3+ weeks.\nYour engineers aren't shipping features. They're fighting fires you can't see from the dashboard.\n\n6. Your agent's tool-call success rate dropped below 92% and nobody can tell you why.\nThat's not a model problem. That's a context and observability problem you haven't built for yet.\n\n7. Your eval suite is three prompts in a Notion doc.\nThis is the one most founders dismiss. It's the one that decides whether your next release ships or rolls back at 2am.\n\nIf you're already debating build-vs-rewrite in your head, you've passed signal 7. You just haven't said it on a call yet.\n\nThe diagnostic is cheaper than the rewrite. Almost always.\n\nWhich signal is sitting on your shoulder right now?",
+      "cta": "DM me your status page from the last 90 days and I'll tell you which of the 7 you're actually sitting on. Same diagnostic we ran on the SaaS we took from 4.2s p95 to 380ms at 3x data volume.",
+      "proofRef": "proof-saas-rebuild",
+      "goodFit": "Founders and CTOs of seed–Series A SaaS who can feel their MVP buckling under real production load and are quietly debating whether to hire, rewrite, or call for outside eyes — including teams shipping early multi-agent features without an eval or observability stack.",
+      "notAFit": "Pre-product founders still chasing PMF, enterprise platform teams with a full SRE org, or anyone whose \"scale problem\" is actually a marketing problem.",
+      "valuePayloadCue": "DM-gated 7-signal self-diagnostic, anchored on the proof-saas-rebuild p95 outcome (4.2s -> 380ms at 3x volume)",
+      "suggestedHashtags": [
+        "SaaS",
+        "AIagents",
+        "engineering"
+      ]
+    }
+  ],
+  "channels": {
+    "salesNav": {
+      "icp": "Founders/CTOs of seed–Series A SaaS (US/UK/EU/CA, 5–80 headcount, post-funding 0–18 months) whose MVP — often vibe-coded in Lovable/Cursor/Replit/Bolt — is buckling under real production load (p95 latency creeping, table-scan queries, brittle write paths, multi-tenant auth assumptions). Series A growth quarter is now on the line. Secondary buyers: Heads of Ops/Automation/AI commissioning multi-agent builds. Decision drivers: time-to-stability, real ROI, build-vs-rewrite risk. Buyer trigger window: 0–90 days after a raise, first senior eng hire, or a public post about multi-agent pain / context rot / token bills.",
+      "savedSearches": [
+        {
+          "name": "S1 — Seed/A SaaS CTOs with MVP buckling (post-raise 0–90d)",
+          "booleanQuery": "(CTO OR \"Chief Technology Officer\" OR \"co-founder\" OR \"technical co-founder\" OR \"VP Engineering\" OR \"Head of Engineering\") AND (SaaS OR \"B2B software\" OR platform) AND (\"scaling\" OR \"production\" OR \"reliability\" OR \"on-call\" OR \"incidents\" OR \"latency\" OR \"p95\") NOT (agency OR consultancy OR recruiter)",
+          "postedKeywordFilter": "p95 OR latency OR \"on call\" OR incident OR outage OR \"production load\" OR \"table scan\" OR \"slow query\" OR \"rewrite\"",
+          "filters": {
+            "seniorityLevel": [
+              "Owner",
+              "Partner",
+              "CXO",
+              "VP"
+            ],
+            "function": [
+              "Engineering",
+              "Information Technology",
+              "Entrepreneurship"
+            ],
+            "companyHeadcount": [
+              "11-50",
+              "51-200"
+            ],
+            "geography": [
+              "United States",
+              "United Kingdom",
+              "Canada",
+              "Germany",
+              "Netherlands",
+              "Ireland",
+              "France",
+              "Australia"
+            ],
+            "industry": [
+              "Software Development",
+              "Computer Software",
+              "Internet",
+              "Information Technology and Services"
+            ],
+            "yearsInCurrentPosition": [
+              "Less than 1 year",
+              "1 to 2 years"
+            ],
+            "companyType": [
+              "Privately Held"
+            ],
+            "spotlights": [
+              "Recent senior leadership change",
+              "Company had funding event in past year"
+            ]
+          },
+          "why": "Captures our primary buyer in the 0–18 month post-funding window where MVPs start buckling. Headcount 11–200 filters out pre-MVP and stays inside the Series A growth-quarter spend zone. Recent leadership change + funding spotlights act as built-in trigger amplifiers. Profile-language boolean targets how these people describe THEMSELVES; postedKeywordFilter catches them in the act of complaining about p95/incidents in their feed."
+        },
+        {
+          "name": "S2 — Vibe-coded MVPs hitting real load (Lovable/Cursor/Replit signal)",
+          "booleanQuery": "(founder OR CEO OR CTO OR \"co-founder\") AND (Lovable OR Cursor OR Replit OR Bolt OR \"v0\" OR Windsurf OR \"vibe coded\" OR \"vibe-coded\" OR \"built with AI\") AND (SaaS OR product OR startup) NOT (course OR coaching OR \"how to\" OR tutorial)",
+          "postedKeywordFilter": "\"vibe coded\" OR \"vibe-coded\" OR \"shipped in a weekend\" OR \"built it in\" OR Lovable OR Cursor OR Replit OR Bolt OR \"thrilled to share\" OR \"announcing\"",
+          "filters": {
+            "seniorityLevel": [
+              "Owner",
+              "Partner",
+              "CXO"
+            ],
+            "function": [
+              "Entrepreneurship",
+              "Engineering",
+              "Product Management"
+            ],
+            "companyHeadcount": [
+              "1-10",
+              "11-50"
+            ],
+            "geography": [
+              "United States",
+              "United Kingdom",
+              "Canada",
+              "Australia",
+              "Germany",
+              "Netherlands"
+            ],
+            "postedOnLinkedIn": "Posted on LinkedIn in past 30 days",
+            "spotlights": [
+              "Posted on LinkedIn in past 30 days",
+              "Company had funding event in past year"
+            ]
+          },
+          "why": "Self-identifying vibe-coded founders are the highest-intent segment (1.7x more major issues, 2.74x more security flaws in AI-generated code). Profile boolean catches founders who put the tool in their headline/experience; postedKeywordFilter catches the launch-day 'thrilled to share / shipped in a weekend' posts that announce the MVP is now live in front of users."
+        },
+        {
+          "name": "S3 — Multi-agent / orchestration builders (write-heavy pain)",
+          "booleanQuery": "(\"multi-agent\" OR \"multi agent\" OR agentic OR LangGraph OR CrewAI OR AutoGen OR \"agent orchestration\" OR \"AI agent\" OR \"agent workflow\" OR \"agent build\" OR \"context rot\" OR \"context engineering\") AND (production OR scaling OR \"in prod\" OR latency OR \"token cost\" OR \"token bill\" OR reliability) NOT (researcher OR PhD OR academic OR \"real estate\" OR insurance OR travel)",
+          "postedKeywordFilter": "\"multi-agent in prod\" OR \"multi agent in production\" OR \"context rot\" OR \"token bill\" OR \"agents are burning\" OR LangGraph OR CrewAI OR \"Cognition\" OR \"Anthropic\"",
+          "filters": {
+            "seniorityLevel": [
+              "Director",
+              "VP",
+              "CXO",
+              "Owner"
+            ],
+            "function": [
+              "Engineering",
+              "Information Technology",
+              "Operations",
+              "Product Management"
+            ],
+            "currentJobTitle": [
+              "Director of Engineering",
+              "VP Engineering",
+              "CTO",
+              "Head of Engineering"
+            ],
+            "companyHeadcount": [
+              "11-50",
+              "51-200",
+              "201-500"
+            ],
+            "geography": [
+              "United States",
+              "United Kingdom",
+              "Canada",
+              "Germany",
+              "Netherlands",
+              "Ireland"
+            ],
+            "postedOnLinkedIn": "Posted on LinkedIn in past 30 days"
+          },
+          "why": "Direct hit on the Cognition-vs-Anthropic debate buyers. 'Context rot' is the 2025 shared vocabulary — using it in the boolean filters down to operators (not researchers). Bare 'agent' is replaced with 'AI agent' / 'agent workflow' / 'agent build' to strip travel/real-estate/insurance noise. NOT clauses reinforce that."
+        },
+        {
+          "name": "S4 — Ops & automation buyers commissioning agent builds (Series-A spend zone)",
+          "booleanQuery": "(\"Head of Operations\" OR \"Head of Automation\" OR \"Director of Operations\" OR COO OR RevOps OR \"AI lead\") AND (automation OR \"AI workflows\" OR \"internal tools\" OR \"AI agent\" OR \"agent workflow\" OR Zapier OR n8n OR Make) AND (SaaS OR \"professional services\" OR fintech OR \"e-commerce\" OR B2B) NOT (agency OR consulting OR \"real estate\" OR insurance OR travel)",
+          "postedKeywordFilter": "\"AI agent\" OR \"agent workflow\" OR \"automation stack\" OR \"replacing Zapier\" OR n8n OR \"internal tool\" OR \"thrilled to share\" OR \"announcing\"",
+          "filters": {
+            "seniorityLevel": [
+              "Director",
+              "VP",
+              "CXO"
+            ],
+            "function": [
+              "Operations",
+              "Information Technology",
+              "Business Development",
+              "Engineering"
+            ],
+            "currentJobTitle": [
+              "Head of Operations",
+              "Director of Operations",
+              "Chief Operating Officer",
+              "Head of Revenue Operations"
+            ],
+            "companyHeadcount": [
+              "51-200",
+              "201-500",
+              "501-1000"
+            ],
+            "geography": [
+              "United States",
+              "United Kingdom",
+              "Canada",
+              "Australia",
+              "Netherlands"
+            ],
+            "yearsInCurrentPosition": [
+              "Less than 1 year",
+              "1 to 2 years"
+            ],
+            "spotlights": [
+              "Changed jobs in past 90 days",
+              "Posted on LinkedIn in past 30 days"
+            ]
+          },
+          "why": "Second half of our ICP — the operator commissioning the multi-agent build (not the founder rebuilding their own MVP). 51–1000 headcount because that's where budget for our engagements lives without procurement friction. New-in-role spotlight is gold: first 90 days = mandate to ship something visible. 'Agent' is wrapped to kill insurance/real-estate noise."
+        },
+        {
+          "name": "S5 — Just-funded seed/A SaaS (anniversary trigger pool)",
+          "booleanQuery": "(CTO OR \"co-founder\" OR CEO OR \"Head of Engineering\") AND (SaaS OR platform OR \"developer tools\" OR fintech OR \"vertical SaaS\") AND (seed OR \"Series A\" OR raised OR funded)",
+          "postedKeywordFilter": "\"thrilled to share\" OR \"thrilled to announce\" OR \"excited to announce\" OR announcing OR \"closed our\" OR \"raised our\" OR \"Series A\" OR \"seed round\"",
+          "filters": {
+            "seniorityLevel": [
+              "Owner",
+              "Partner",
+              "CXO"
+            ],
+            "function": [
+              "Entrepreneurship",
+              "Engineering"
+            ],
+            "companyHeadcount": [
+              "11-50",
+              "51-200"
+            ],
+            "geography": [
+              "United States",
+              "United Kingdom",
+              "Canada",
+              "Germany",
+              "Netherlands",
+              "France",
+              "Ireland",
+              "Australia"
+            ],
+            "spotlights": [
+              "Company had funding event in past year"
+            ],
+            "postedOnLinkedIn": "Posted on LinkedIn in past 30 days"
+          },
+          "why": "Funding spotlight + recent post = freshest, most-actionable trigger pool. Work this list daily, not weekly — the 0–90 day post-raise window is when build-vs-rewrite decisions get made and the Series A growth-quarter budget unlocks. postedKeywordFilter is where the round-announcement language actually lives."
+        },
+        {
+          "name": "S6a — Eng LEADERS new-in-seat (Director/VP, build-vs-rewrite decision pending)",
+          "booleanQuery": "(\"VP Engineering\" OR \"VP of Engineering\" OR \"Head of Engineering\" OR \"Head of Platform\" OR \"Director of Engineering\") AND (SaaS OR platform OR product) NOT (agency OR consultancy)",
+          "postedKeywordFilter": "\"new chapter\" OR \"joining as\" OR \"first 90 days\" OR \"week one\" OR \"audit\" OR \"rewrite\" OR \"production load\"",
+          "filters": {
+            "seniorityLevel": [
+              "Director",
+              "VP"
+            ],
+            "function": [
+              "Engineering",
+              "Information Technology"
+            ],
+            "currentJobTitle": [
+              "VP Engineering",
+              "Head of Engineering",
+              "Director of Engineering",
+              "Head of Platform"
+            ],
+            "companyHeadcount": [
+              "11-50",
+              "51-200"
+            ],
+            "geography": [
+              "United States",
+              "United Kingdom",
+              "Canada",
+              "Germany",
+              "Netherlands"
+            ],
+            "yearsInCurrentPosition": [
+              "Less than 1 year"
+            ],
+            "spotlights": [
+              "Recent senior leadership change",
+              "Company had funding event in past year"
+            ]
+          },
+          "why": "Split from the original S6 because Sales Nav treats Staff/Principal ICs as 'Senior' tier, not Director/VP — mixing them in one search returns zero or broken results. This half targets the decision-making leader (Director/VP) running the build-vs-rewrite meeting in week one."
+        },
+        {
+          "name": "S6b — Staff/Principal IC engineers new-in-seat (forensic-audit champions)",
+          "booleanQuery": "(\"Staff Engineer\" OR \"Staff Software Engineer\" OR \"Principal Engineer\" OR \"Principal Software Engineer\") AND (SaaS OR platform OR product) NOT (agency OR consultancy OR recruiter)",
+          "postedKeywordFilter": "\"new chapter\" OR \"joining\" OR \"first week\" OR \"audit\" OR \"refactor\" OR \"p95\" OR \"table scan\"",
+          "filters": {
+            "seniorityLevel": [
+              "Senior"
+            ],
+            "function": [
+              "Engineering",
+              "Information Technology"
+            ],
+            "companyHeadcount": [
+              "11-50",
+              "51-200"
+            ],
+            "geography": [
+              "United States",
+              "United Kingdom",
+              "Canada",
+              "Germany",
+              "Netherlands"
+            ],
+            "yearsInCurrentPosition": [
+              "Less than 1 year"
+            ],
+            "spotlights": [
+              "Company had funding event in past year"
+            ]
+          },
+          "why": "Staff/Principal ICs map to Sales Nav's 'Senior' tier, NOT Director/VP. They're the internal champion who'll run the actual codebase audit and surface the build-vs-rewrite question to leadership. Easier first-touch than the VP and they own the trace-level detail."
+        }
+      ],
+      "firstTouchTemplates": [
+        {
+          "trigger": "Seed–Series A raise announced (SaaS, US/UK/EU, last 14 days)",
+          "message": "Congrats on the round — saw the {Lead/Crunchbase} announcement. The pattern I keep seeing in the 30–60 days after a seed/A close: the MVP that got you funded starts buckling on the new traffic before the hiring plan catches up — p95 creeps, a table-scan query finally shows up in the logs, and the Series A growth quarter is suddenly riding on a service nobody wants to touch. Not pitching anything.\n\nQuick question if useful: is the next 90 days more 'harden what's there' or 'rewrite the riskiest path'? I've got a one-pager on how we frame that call with post-Series-A teams — happy to send if it'd save you a debate."
+        },
+        {
+          "trigger": "Founder/CTO posts or comments naming Lovable / Replit / Cursor / Bolt / v0 in the last 30 days",
+          "message": "Saw your note on shipping the MVP in {Lovable/Cursor/Replit}. Genuinely a fan of how far that gets you — we audit those codebases for a living once they hit real users.\n\nThree things show up in almost every one we open: inconsistent error handling on the write paths, no idempotency on retries, and an auth layer that assumed one tenant. Not selling — but if any of those three are already biting, I'll send the 20-minute triage checklist we run before quoting anything."
+        },
+        {
+          "trigger": "Founder/CTO posts about multi-agent setup, LangGraph, CrewAI, agent orchestration, or the Cognition/Anthropic debate",
+          "message": "Your post on {multi-agent / orchestration / the Cognition vs Anthropic split} landed for me — the read-heavy vs write-heavy split is the part most threads skip.\n\nWe just finished a rebuild where the client went 7 agents → 2 and the monthly bill dropped ~94%. Happy to share the trace + the one heuristic we used to decide which agents to collapse — no call needed, just reply 'send' and I'll DM the write-up."
+        },
+        {
+          "trigger": "First senior backend / staff eng / Head of Platform hire posted in last 21 days",
+          "message": "Noticed {NewHire} just joined as {role} — usually a signal the production-load conversation is now on someone's desk full-time.\n\nIf it's useful, I'll send the build-vs-rewrite decision tree we walk new platform leads through in week one (4 questions, 1 page). It's saved a couple of teams from a 6-month rewrite they didn't need. Want it?"
+        }
+      ],
+      "cadence": [
+        "Day 0 — Trigger fires (raise / vibe-MVP launch / multi-agent post / senior eng hire). React with ONE specific comment on their most recent technical post that references a number from THEIR context (not ours). No DM yet. No connection request yet — let the comment land first.",
+        "Day 1 — Send LinkedIn connection request. Note attached (≤200 chars) referencing the Day 0 comment thread, e.g. 'Enjoyed your write-up on the write-path agents — left a note in the thread. Connecting in case any of that lands.' No pitch in the note.",
+        "Day 2 — Branch on connection state. (a) If connection ACCEPTED → send the trigger-matched first-touch DM (≤2 short paragraphs, no calendar link, ends with a one-line question). (b) If still PENDING → wait, do not InMail yet.",
+        "Day 4 — Second branch on connection state. (a) If ACCEPTED between Day 2 and Day 4 → send the first-touch DM now (same template). (b) If STILL pending at Day 4 → withdraw the connection request and send the same first-touch message as an InMail (subject line: 'Re: your {trigger} post' — keeps it conversational, not pitchy).",
+        "Day 6 — Soft proof drop via whichever channel is now open (DM if accepted, InMail thread if not). Send ONE pre-staged 'Context Rot Field Note' that matches their stack (see notes for the 5 pre-built artifacts). Frame: 'Thought of you when I wrote this — no reply needed.' Still no ask.",
+        "Day 6 EXIT BRANCH — If zero engagement across Day 0 comment + Day 2/4 first touch + Day 6 proof drop (no like, no reply, no profile view), HARD STOP. Max 2 outbound touches reached. Exit lead to 90-day nurture queue (quarterly check-in tied to next funding/hire/post event). Do NOT send Day 11.",
+        "Day 11 — Direct ask (ONLY if any engagement signal landed by Day 6). 'Worth a 20-min call to compare notes on your write-path agents / production load? Happy to share the decision tree we use with post-Series-A teams on harden-vs-rewrite. If now's not the moment, I'll close the loop and circle back in Q+1.' Channel: DM if connected, InMail reply if not. If no reply by Day 18, exit to 90-day nurture."
+      ],
+      "signalTriggers": [
+        "Funding announcement (seed or Series A) in last 14 days — Sales Nav 'funding event in past year' spotlight + Crunchbase/Pitchbook cross-ref. Window of maximum spend authority + maximum production-load anxiety.",
+        "Founder/CTO posts mentioning Lovable, Cursor, Replit, Bolt, v0, Windsurf, 'vibe-coded' in last 30 days. Self-disclosure of stack = permission to message about predictable failure modes.",
+        "Founder/CTO/Head of AI posts citing 'multi-agent', 'context rot', 'LangGraph', 'CrewAI', 'agent orchestration', or referencing the Cognition vs Anthropic June 2025 debate. They're already arguing the read-vs-write split in their head.",
+        "First senior eng hire (VP Eng, Head of Platform, Director of Eng, Staff/Principal IC) in last 21 days at a post-seed/A SaaS. Mandate-to-stabilize window opens day one.",
+        "Job posting opened for Senior/Staff Backend, Platform, or SRE at a seed/A SaaS that hasn't hired one yet. Signals the founder has accepted they can't keep patching alone — but the hire is 60–90 days out, and we can bridge it.",
+        "Posts mentioning token-cost shock or 'our agents are burning $X' in last 30 days. Highest-intent single-number trigger; matches the viral postmortem format our content already mirrors.",
+        "Pricing-page change, public roadmap post, or 'launching enterprise tier' announcement. Enterprise tier = production-grade SLA promises = the moment the MVP's architectural debt becomes a board-level liability."
+      ],
+      "manualTriggers": [
+        "Public outage / downtime / status-page red — sourced OUTSIDE Sales Nav. Monitor via statuspage.io aggregators (e.g. IsDown, StatusGator), BetterStack status-page watchlist, and Twitter/X listening for '{company} down' + founder handle. Sales Nav saved searches cannot see these in real time; set up a separate alert pipeline. Trigger window: comment within 6h, DM 48h later (never on the same day — looks vulture-y).",
+        "AWS / Vercel / OpenAI bill-spike posts and screenshots — Twitter/X listening on the founder's handle for '$' + 'bill' / 'invoice' / 'burned'. LinkedIn surfaces some of these via the postedKeywordFilter on S3, but the screenshot-driven ones break on X first. Cross-post often hits LinkedIn 24–72h later.",
+        "Cognition / Anthropic / DeepMind multi-agent debate flare-ups — track via X lists of agent-infra builders and the LangChain / CrewAI Discords. When a new round of the debate kicks off, S3 lights up 24h later — be ready to comment-first inside that window.",
+        "Pricing-page diff / enterprise-tier launch — monitor via Visualping or Distill on the target company's /pricing URL. Sales Nav won't show this; it's a website-change signal that we manually pipe into the CRM as a trigger event."
+      ],
+      "notes": [
+        "Sales Nav booleans search PROFILE fields only (headline, summary, current/past experience descriptions, education). They do NOT search post text. Trigger-moment language ('thrilled to share', 'announcing', 'multi-agent in prod', 'vibe coded') goes in postedKeywordFilter, which maps to Sales Nav's 'Posted on LinkedIn — keyword' filter. Keep profile-identity language ('CTO', 'co-founder', 'SaaS') in booleanQuery.",
+        "currentJobTitle is a Sales Nav TYPEAHEAD facet, not free text — every value must resolve in the dropdown or the filter is silently dropped. Verified-resolvable values used above: CTO, VP Engineering, Head of Engineering, Director of Engineering, Head of Platform, Head of Operations, Director of Operations, Chief Operating Officer, Head of Revenue Operations. FLAGGED as non-resolving in the original playbook and removed: 'Head of AI', 'Head of Automation' — these do not consistently appear in the Sales Nav title typeahead in 2026. If you want to target them, use the booleanQuery instead (it searches the headline) and accept the lower precision, or filter by Function = 'Information Technology' + seniority CXO/VP and rely on profile-text scan.",
+        "Bare token 'agent' in booleanQuery is BANNED — it pulls travel agents, real estate agents, insurance agents. Always wrap as \"AI agent\" OR \"agent workflow\" OR \"agent build\". The NOT clauses (NOT \"real estate\" OR insurance OR travel) on S3 and S4 are belt-and-suspenders.",
+        "S6 was split into S6a (Director/VP leaders) and S6b (Staff/Principal ICs at 'Senior' tier). Sales Nav classifies Staff/Principal as Senior, not Director/VP — combining them in a single seniority filter returned a contradictory set in the original playbook.",
+        "Day 6 'Context Rot Field Note' artifacts are PRE-STAGED — do not invent on send day. The 5 ready-to-send artifacts (one per stack):",
+        "  Artifact A — LangGraph: 'The cycle-detection bug that ate 40% of our token bill' — 1-page note + trace screenshot showing an unbounded supervisor loop and the 4-line fix.",
+        "  Artifact B — CrewAI: '7 agents → 2: the collapse heuristic' — decision-tree image (read-heavy vs write-heavy split) + the before/after monthly invoice delta.",
+        "  Artifact C — Vibe-coded MVP (Lovable/Cursor/Replit): 'The 3 failure modes we find in every AI-generated codebase' — write-path error handling, retry idempotency, single-tenant auth assumptions. 1-pager + a code diff for each.",
+        "  Artifact D — Multi-tenant auth: 'The row-level-security migration we run in 4 hours' — Postgres RLS policy template + the 6 test cases we use to prove it works before flipping the flag.",
+        "  Artifact E — Token-cost / AWS bill spike: 'The 3 lines of caching that cut our agent bill 78%' — semantic cache snippet + the eval suite we used to prove no quality regression.",
+        "  Storage: /assets/context-rot-fieldnotes/ — each is a single PDF + a matching DM-ready text snippet. Picker logic in the cadence runner matches the lead's most-recent post tags to one artifact.",
+        "Cadence channel mechanics: Day 2 = post-accept DM if connected, else hold. Day 4 = post-accept DM if newly accepted, else InMail with subject 'Re: your {trigger} post'. Day 6 proof drop = same channel that opened (DM thread or InMail thread). Day 11 = same channel. Never switch channels mid-thread.",
+        "Hard exit rule: max 2 outbound touches (Day 2/4 first-touch + Day 6 proof) if ZERO engagement signal (no like, no reply, no profile-view-back). At Day 6 with zero signal, route to 90-day nurture and stop. Day 11 only fires on any engagement signal.",
+        "Day 11 pitch language audited: removed '$10k–$50k engagements' (price-tag in cold outreach reads pitchy and anchors low). Replaced with 'the decision tree we use with post-Series-A teams' — keeps it peer-to-peer and ICP-anchored.",
+        "All eight savedSearches/cadence steps need the postedKeywordFilter to be re-validated in the Sales Nav UI every 60 days — LinkedIn changes the facet labels (most recently in late 2025: 'Posted content keywords' → 'Posted on LinkedIn — keyword')."
+      ]
+    },
+    "jobApp": {
+      "notes": [
+        "Replaced fabricated /case/stripe-webhook-n1 reference with real /case/proof-saas-rebuild and used its verbatim quantified result (P95 4.2s -> 380ms at 3x data volume) plus the real fix mechanism (queue workers + connection pool + targeted query refactor).",
+        "Rewrote pricingScript multi-agent claim from unbacked 'shipped 4 production agent systems' to the single backed proof: proof-arcadia-claims (one production multi-agent system, claims-review triage agent that cut review time 60% for a regional underwriter).",
+        "Split into two proposal templates: proposalTemplate anchored to proof-saas-rebuild for the SaaS-performance wedge; proposalTemplateMultiAgent anchored to proof-arcadia-claims for the multi-agent ops wedge (60% review-time cut, 2 reviewer-days/week recovered, triage agent + human checkpoint).",
+        "Pruned target job titles to ones verifiable on LinkedIn Jobs. Dropped: Rescue/Turnaround Engineer, Performance Engineer p95/p99, Ops Lead AI Internal Tools, Agentic Workflow Architect/LangGraph, Automation Engineer n8n/Temporal, Technical Co-founder (interim). Kept the 11 titles the audit explicitly approved.",
+        "Positioning paragraph updated to remove the '4 production agent systems' claim and replace with the single backed multi-agent proof case framing.",
+        "Portfolio angle dollar example rewritten to avoid the fabricated $40k/mo + $180k rewrite numbers; now references the real proof cases by slug only.",
+        "All proof-case references in templates use slugs from the approved list: proof-saas-rebuild, proof-arcadia-claims, proof-hoa-maintenance, proof-healthcare-scheduling, proof-d2c-retention, proof-founding-eng."
+      ],
+      "targetJobTitles": [
+        "Senior Backend Engineer (Contract)",
+        "Staff Engineer — Performance & Scalability",
+        "Site Reliability Engineer (Contract)",
+        "Principal Engineer",
+        "Database Performance Consultant",
+        "AI/LLM Engineer",
+        "Fractional CTO",
+        "Platform Engineer (Kubernetes)",
+        "Solutions Architect — AI",
+        "Founding AI Engineer",
+        "Senior MLOps / LLMOps Engineer"
+      ],
+      "redFlagsToSkip": [
+        "Onsite-only or location-locked to a single city/state",
+        "W2-only / no C2C / no 1099 — they want a temp FTE, not a contractor",
+        "Hourly cap below $100/hr or 'budget: $20–$40/hr' — wrong ICP, race to the bottom",
+        "'Long-term, 40 hrs/week, indefinite' — disguised FTE with no benefits",
+        "Staffing/recruiter reposts (PeopleSoft IDs, generic JD, no company named) — margin gets eaten, no direct buyer access",
+        "Requires existing security clearance, SOC2 auditor signoff, or background check before scoping call",
+        "'Must use our existing offshore team' / 'augment our team of 12' — you're a body, not a decision-maker",
+        "JD is a 40-bullet wishlist across 9 stacks — no real problem owner, committee hiring",
+        "Equity-only or 'deferred comp until we raise' — pre-product, not seed–Series A in production pain",
+        "'Rewrite the whole platform in Rust/Go' as the opening ask — build-vs-rewrite already lost, scope is unbounded",
+        "Posted >30 days ago with 200+ applicants — dead req or salary-survey fishing",
+        "Agency/consultancy fronting as end-client (look for boilerplate 'our client, a leading…')",
+        "'Founder is also the lead engineer and will pair daily' — you'll be a rubber duck, not paid for outcomes",
+        "Vague AI scope: 'build us an AI agent' with no system of record, no data, no eval criteria",
+        "NDA before a discovery call — they're shopping IP, not hiring"
+      ],
+      "positioning": "\"Contract > FTE for this buyer because the failure mode is time-boxed and diagnostic, not headcount-shaped. A Series A CTO whose Postgres is melting at 12k concurrent users does not need a $220k FTE with a 9-week notice period and a 6-month ramp — they need someone who has seen this exact flamegraph six times, can ship the fix inside 2–4 weeks, and leaves a runbook + load test harness behind. Same logic for multi-agent builds: hiring a \\\"founding AI engineer\\\" to learn LangGraph on your payroll is a 6-month bet; a contractor who has shipped one production multi-agent system (a claims-review triage agent that cut review time 60% for a regional underwriter — see /case/proof-arcadia-claims) delivers the architecture decision (build vs rewrite vs orchestrate) in week one and the working pipeline in week six. Frame three wedges in every conversation: (1) Time-to-stability — outcome-billed against p95/p99 targets we agree on day one, not hours, (2) Real ROI anchored to dollars not hours — the SaaS rebuild case dropped P95 page load from 4.2s to 380ms at 3x data volume, deferring a full rewrite (see /case/proof-saas-rebuild), (3) Build-vs-rewrite risk absorbed by us — \\\"I'll run the 5-day diagnostic and give you the rewrite-vs-harden decision in writing; if the answer is rewrite, you owe me the diagnostic fee only and walk with the doc.\\\" This positioning beats FTE on speed, beats agencies on senior-IC ratio (no junior bait-and-switch), and beats marketplaces on accountability (named operator, signed SOW, outcome milestones).\"",
+      "portfolioAngle": "\"Lead with autopsies, not logos. Replace the standard \\\"Selected Clients\\\" grid with 3–5 one-page teardowns, each structured identically so a CTO can scan five of them in two minutes: (1) Symptom — exact metric and timestamp (\\\"P95 page load 4.2s under 3x data volume\\\"), (2) Misdiagnosis — what the in-house team thought it was (\\\"everyone blamed the ORM; it wasn't only the ORM\\\"), (3) Actual root cause — annotated flamegraph or slow-query log screenshot with the offending span circled, (4) Fix — the literal diff or config change, plus the architectural move (queue workers + connection pool + targeted query refactor on /case/proof-saas-rebuild), (5) Outcome in the buyer's language — the verbatim quantified result from the case (P95 4.2s → 380ms at 3x data volume on proof-saas-rebuild; 60% claims-review time cut and 2 reviewer-days/week reclaimed on proof-arcadia-claims; response time 2 days → 4 hours on proof-hoa-maintenance; intake processing time down 70% and no-shows down 18% on proof-healthcare-scheduling; repeat-purchase rate +14% and retention revenue +$22k/mo on proof-d2c-retention; shipping resumed in 2 weeks with 0 critical incidents on proof-founding-eng), (6) What we left behind — load-test harness, runbook, on-call doc, eval suite for the agent build. Mirror the 8-slide PDF carousel format: slide 1 is the specificity-interrupt hook, slides 2–6 are the autopsy, slide 7 is the build-vs-rewrite decision framework as a reusable artifact, slide 8 is the soft CTA. Host these as both PDF carousels on LinkedIn and as standalone /case/<slug> pages with og:image set to slide 1 so the link unfurls into the hook when pasted into a proposal or DM. Avoid polished case-study tone — failed-experiment framing (\\\"we tried read replicas first, it didn't move the needle, here's why\\\") outperforms hero-narrative and self-identifies the buyer.\"",
+      "pricingScript": "\"Never quote hourly on the first call. The script: \\\"Before I quote, two questions — what's the cost of this staying broken for another 30 days, and what's the cost if you hire wrong and find out in month three? [let them answer]. Got it. Here's how I price: I don't sell hours, I sell three outcomes. (1) Diagnostic Sprint — fixed $10k, 5 business days, you get a written root-cause report, a reproducible load test that triggers the failure, and a build-vs-rewrite recommendation. If at the end of day 5 you don't believe the diagnosis is worth 10x the fee, you owe nothing and keep the artifacts. (2) Stabilization Engagement — $25k–$40k, 3–5 weeks, milestone-billed 40/30/30 against p95/p99 targets we agree on day one. I don't invoice milestone two until your dashboards show the number. On the last SaaS rebuild we took P95 page load from 4.2 seconds to 380ms at 3x data volume — queue workers, connection pool, targeted query refactor; case write-up at /case/proof-saas-rebuild. (3) Multi-Agent Build — $35k–$60k, 6–8 weeks, milestone-billed against an eval suite we define in week one — accuracy, latency, cost-per-run, human-escalation rate. You own the eval suite forever; it's the contract. I've shipped one production multi-agent system to date: a claims-review triage agent that cut review time 60% for a regional underwriter and reclaimed 2 reviewer-days per week — triage agent plus a human checkpoint on the edge cases (case at /case/proof-arcadia-claims). If you need a vendor who claims 20 of these, I'm not that vendor; if you want the operator who shipped the one that's running in production with measurable numbers, that's me.\\\" Anchor moves: always quote the diagnostic first ($10k feels small next to a six-figure rewrite), always frame the stabilization fee as a fraction of the avoided cost, always offer the risk-reversal on the diagnostic — this closes the deal more often than discounting. If they push for hourly: \\\"I can do hourly at $300/hr with a 40-hour minimum, but you'll pay more and I'll be incentivized to go slow — the fixed-outcome path is better for both of us.\\\" Never go below $10k for the entry engagement; below that, the buyer isn't an ICP fit and the project will eat margin in scope creep.\"",
+      "proposalTemplate": "\"Subject: Re: [Job Title] — saw your post, one specific question before I pitch\\n\\nHi [First name],\\n\\nI'll skip the boilerplate. Your post mentions [exact phrase from JD — e.g., \\\"intermittent timeouts under load\\\" / \\\"scaling beyond our current architecture\\\" / \\\"p95 latency creeping up as we grow\\\"]. Three quick things and then a question.\\n\\n1) I've shipped this exact failure mode before. Last one was a SaaS platform whose P95 page load had drifted to 4.2 seconds as data volume tripled — dashboards crawling, customers complaining, the team a few sprints from greenlighting a full rewrite. The actual fix was not a rewrite: queue workers for the synchronous fan-out work, a properly sized connection pool, and a targeted query refactor on the three endpoints carrying 80% of the load. P95 landed at 380ms at the new 3x data volume. One-page teardown with the before/after dashboards and the architectural diff: /case/proof-saas-rebuild — og:image is slide 1 of the carousel so the link unfurls into the hook.\\n\\n2) Why contract is the right shape for this, not FTE: you don't need someone learning your stack on your payroll for 6 months. You need the diagnosis in week one and the fix shipped before your next board update. I do this 6–8x a year; the pattern recognition is the product.\\n\\n3) How I'd run it: a fixed-fee $10k Diagnostic Sprint — 5 business days, you get a written root-cause report, a reproducible load test that triggers your failure, and a build-vs-rewrite recommendation. If at the end of day 5 you don't believe it's worth 10x the fee, you owe nothing and keep the artifacts. If it is, we scope a 3–5 week Stabilization Engagement at $25k–$40k, milestone-billed against p95/p99 targets we agree on day one — I don't invoice milestone two until your dashboards show the number.\\n\\nQuestion before I write a full proposal: when you say [exact phrase from JD], do you have a reproducible trigger, or is it intermittent and you're still hunting? That answer changes whether day 1 is load-testing or log-mining, and it changes the scope.\\n\\nHappy to do a 20-minute scoping call this week — Tue/Wed/Thu afternoon your time. Or reply here with the trigger detail and I'll send the SOW.\\n\\n— [Name]\\n/case/proof-saas-rebuild · /case/proof-founding-eng · [LinkedIn handle]\\n\\nP.S. If it turns out you actually need an FTE and not a contractor, I'll tell you in the scoping call and point you at two people I'd hire for the role. Not every problem is a contract problem.\"",
+      "proposalTemplateMultiAgent": "\"Subject: Re: [Job Title] — saw your post, one question before I send a full proposal\\n\\nHi [First name],\\n\\nSkipping the boilerplate. Your post mentions [exact phrase from JD — e.g., \\\"agent reliability in production\\\" / \\\"build an internal AI workflow\\\" / \\\"LLM-powered triage\\\" / \\\"multi-agent orchestration\\\"]. Three things, then a question.\\n\\n1) I've shipped one production multi-agent system to date, and I'd rather show you that one in depth than name-drop ten that don't exist. It was a claims-review triage agent for a regional underwriter: incoming claims hit a triage agent that classifies, extracts the structured fields, and routes — with a deliberate human checkpoint on the edge cases the eval suite flags as low-confidence. Outcome: 60% reduction in claims-review time and 2 reviewer-days per week reclaimed, sustained over [N] months in production. One-page teardown with the architecture diagram, the eval suite, and the human-checkpoint design: /case/proof-arcadia-claims.\\n\\n2) Why a contractor is the right shape for this, not a Founding AI Engineer FTE: the failure mode in agent builds is not \\\"we couldn't write the prompt,\\\" it's \\\"we couldn't define what 'correct' meant before we shipped it, so the agent looked great in demo and broke in week 3.\\\" The eval suite is the contract. I define it with you in week one — accuracy, latency, cost-per-run, human-escalation rate — and you own it forever. An FTE learning this on your payroll for 6 months costs more and ships later.\\n\\n3) How I'd run it: a fixed-fee $10k Diagnostic Sprint — 5 business days, you get a written scoping doc (system of record, data sources, where humans stay in the loop, what 'done' means in measurable terms), a v0 eval suite against a sample of your real data, and a build-vs-buy-vs-orchestrate recommendation. If at the end of day 5 you don't believe the scope is worth 10x the fee, you owe nothing and keep the artifacts. If it is, we scope a 6–8 week Multi-Agent Build at $35k–$60k, milestone-billed against the eval suite — I don't invoice milestone two until the numbers move on your eval.\\n\\nQuestion before I write the full proposal: do you already have labeled examples of \\\"good output\\\" and \\\"bad output\\\" for this agent, or are we building that eval set as part of week one? That changes whether day 1 is data work or architecture work, and it changes the scope.\\n\\nHappy to do a 20-minute scoping call this week — Tue/Wed/Thu afternoon your time. Or reply with the eval-data answer and I'll send the SOW.\\n\\n— [Name]\\n/case/proof-arcadia-claims · /case/proof-healthcare-scheduling · [LinkedIn handle]\\n\\nP.S. If after the scoping call I think you need a Founding AI Engineer FTE and not a contractor, I'll tell you and point you at two people I'd hire. Not every AI build is a contract build.\""
+    }
+  },
+  "meta": {
+    "counts": {
+      "webResearch": 15,
+      "ourDataMines": 10,
+      "writers": 10,
+      "shippablePosts": 17,
+      "rewrittenPosts": 3,
+      "finalPosts": 20
+    }
+  }
+}

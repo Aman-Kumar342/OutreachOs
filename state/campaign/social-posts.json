@@ -1,0 +1,546 @@
+{
+  "generatedAt": "2026-06-20",
+  "approvalGate": "DOUBLE-GATED. Every artifact is status:draft + needsApproval:true. Copy cites ProofCase numbers that are themselves draft/needs-approval, so the underlying public claim must be human-approved before anything posts or sends. Nothing auto-sends. Capacity/scarcity lines must be literally true on the live ops sheet at send time.",
+  "styleRules": "No em dashes. No hype words (10x, guaranteed, revolutionary, seamless, transformation, game-changer, cutting-edge, unlock, supercharge, effortless). Outcome-led, one idea per post, good-fit/not-a-fit framing. Only numbers from the proof library; T1 carries zero metrics (no proof case). Reddit discloses the agency and leads with help. No fake scarcity: capacity counts are real per system-state.json and must be re-verified true before any send.",
+  "note": "Heart-touching multi-channel content per ICP segment. Each set has LinkedIn + X + Reddit posts plus a 45-75s Loom/short script. All grounded in proof-library; verified by adversarial auditors and patched.",
+  "segments": [
+    {
+      "segment": "insurance-claims",
+      "tier": "T2",
+      "proofRef": "proof-arcadia-claims",
+      "posts": [
+        {
+          "id": "li-1",
+          "channel": "linkedin",
+          "format": "single post",
+          "angle": "Put the best person in the first line, then flip the staffing belief, then ground it in the proof fact and show the human checkpoint.",
+          "hook": "Your best CSR is spending half her day re-keying the same fields the system already knows.",
+          "body": "Your best CSR is spending half her day re-keying the same fields the system already knows.\n\nNot because she is slow. Because the claim comes in as a PDF, and someone has to hand-key the FNOL fields into AMS360 before a single file moves.\n\nMost ops teams read that backlog as a staffing problem. It is usually an intake problem.\n\nHere is what that costs in real terms. At one agency, manual claims review took 5+ days before anything got triaged. Their reviewers were drowning, and the fear underneath the backlog was the dropped claim landing on the VP's desk with a why-did-this-slip attached.\n\nWe built a multi-step intake and triage agent that reads the claim, writes the fields back to AMS360, and routes it. Then a human reviewer signs off before anything closes. The agent does the re-keying. The person still makes the call.\n\nReview time dropped 60 percent. The team got about 2 reviewer-days a week back. Same headcount, just pointed at the work that actually needs judgment.\n\nNothing slips silently, because the checkpoint is still a person.",
+          "goodFit": "An agency or TPA whose reviewers re-key the same FNOL fields out of PDFs all day, where a human still has to sign off before a claim closes.",
+          "notAFit": "Low claim volume where a simple checklist or a single intake coordinator already keeps up. You do not need an agent for that.",
+          "emotionalCore": "The private shame of watching skilled people drown in robot work, and the fear of a dropped claim surfacing in front of leadership.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "x-1",
+          "channel": "x",
+          "format": "thread",
+          "angle": "Open mid-pain with the 5+ day fact, reveal the build and the human checkpoint, land the two proof numbers, close with good fit / not a fit.",
+          "hook": "Manual claims review took 5+ days before a single file moved.",
+          "body": "Manual claims review took 5+ days before a single file moved. 🧵\n\nNot a staffing problem. The reviewers were skilled and fully booked. The bottleneck was intake: claims arrived as PDFs and someone had to hand-key the FNOL fields into AMS360 before anything could be triaged.\n\nThe fear under the backlog was not the queue. It was the dropped claim landing on the VP's desk asking why it slipped.\n\nWhat we built: a multi-step intake and triage agent that reads the claim, writes the fields back to AMS360, and routes it. Then a human reviewer signs off before anything closes. The agent removes the re-keying. The person still makes the call.\n\nResult: review time down 60 percent, about 2 reviewer-days a week back. Same team, pointed at the judgment work instead of the typing.\n\nGood fit: your reviewers re-key the same fields out of PDFs all day and a human still signs off.\n\nNot a fit: low volume where a checklist already keeps up.",
+          "goodFit": "Insurance agency or TPA reviewers re-keying FNOL fields out of PDFs daily, with a human sign-off still required before close.",
+          "notAFit": "Low claim volume where a checklist already keeps up.",
+          "emotionalCore": "The fear of looking one error away from a hard conversation upward, relieved by a checkpoint that catches what slips.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "rd-1",
+          "channel": "reddit",
+          "format": "r/insurance comment, help-first, agency disclosed",
+          "angle": "Disclose the agency early, lead with genuine help on the ACORD/AMS360 re-keying pain, then share what actually happened on one build with the human checkpoint and the real numbers.",
+          "hook": "I run an AI delivery agency, so take this with that grain of salt, but here is what actually happened on a real build.",
+          "body": "I run an AI delivery agency, so take this with that grain of salt, but here is what actually happened on a real build.\n\nThe thing I see most in agencies and TPAs is not a headcount gap. It is intake. Claims land as PDFs and ACORD forms, and your best reviewer spends half her day hand-keying the same fields into AMS360 before anything gets triaged. At one shop that meant manual review took 5+ days before a file even moved.\n\nHonest version first: most of what gets sold as an AI agent would break the first week it touched your real ACORD forms. If your volume is low, a checklist and one good coordinator already works and you do not need any of this.\n\nWhere it did help: we built a multi-step intake and triage agent that read the claim, wrote the fields back to AMS360, and routed it, with a human reviewer signing off before anything closed. The agent killed the re-keying. The person kept the judgment. Review time came down about 60 percent and the team got roughly 2 reviewer-days a week back.\n\nIf you want, happy to talk through how to map your intake even if you never hire anyone. No link, just reply or DM.",
+          "goodFit": "Agency or TPA whose reviewers hand-key ACORD/FNOL fields into AMS360 all day, with a human sign-off before any claim closes.",
+          "notAFit": "Low claim volume where one coordinator and a checklist already keep up.",
+          "emotionalCore": "The quiet relief of not looking like the one doing it wrong, with a human still owning the call.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        }
+      ],
+      "videoScript": {
+        "title": "The 5-day claims bottleneck nobody posts about",
+        "durationSec": 60,
+        "platform": "Loom / LinkedIn short",
+        "scenes": [
+          {
+            "beat": "Open on the pain, no setup",
+            "voiceover": "Manual claims review took five-plus days before a single file moved. Not because the reviewers were slow. They were skilled and fully booked.",
+            "onScreen": "Manual claims review: 5+ days before a file moved"
+          },
+          {
+            "beat": "Name the real bottleneck",
+            "voiceover": "The bottleneck was intake. Claims came in as PDFs, and someone had to hand-key the FNOL fields into AMS360 before anything got triaged.",
+            "onScreen": "It was never a staffing problem. It was an intake problem."
+          },
+          {
+            "beat": "Name the status fear",
+            "voiceover": "And the fear under the backlog was not the queue. It was the dropped claim landing on the VP's desk asking why it slipped.",
+            "onScreen": "The fear: the dropped claim that lands upward"
+          },
+          {
+            "beat": "Reveal the build and the checkpoint",
+            "voiceover": "So we built a multi-step intake and triage agent. It reads the claim, writes the fields back to AMS360, and routes it. Then a human reviewer signs off before anything closes. The agent does the re-keying. The person still makes the call.",
+            "onScreen": "Intake + triage agent. AMS360 write-back. Human checkpoint before close."
+          },
+          {
+            "beat": "Land the proof numbers",
+            "voiceover": "Review time dropped sixty percent. The team got about two reviewer-days a week back. Same headcount, pointed at the work that actually needs judgment.",
+            "onScreen": "Review time down 60%. ~2 reviewer-days/week back."
+          },
+          {
+            "beat": "Good fit / not a fit close",
+            "voiceover": "Good fit if your reviewers re-key the same fields out of PDFs all day and a human still signs off. Not a fit if a checklist already keeps up.",
+            "onScreen": "Good fit: PDF re-keying all day + human sign-off. Not a fit: low volume, a checklist works."
+          }
+        ]
+      },
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "segment": "healthcare-docproc",
+      "tier": "T2",
+      "proofRef": "proof-healthcare-scheduling",
+      "posts": [
+        {
+          "id": "li-1",
+          "channel": "linkedin",
+          "format": "single",
+          "angle": "Put the buyer's best person in the first line, then flip the surface belief (it is not a hiring problem, it is an intake problem), then ground in proof with the human checkpoint and EHR handoff shown. Framed humbly because the proof is medium confidence.",
+          "hook": "Your front desk is re-typing patient intake into the EHR by hand, one field at a time, while the phone keeps ringing.",
+          "body": "Your front desk is re-typing patient intake into the EHR by hand, one field at a time, while the phone keeps ringing.\n\nMost admin leads I talk to think this is a staffing problem. Hire one more person, get through the backlog. It is rarely a staffing problem. It is an intake problem. The same fields that already exist on a fax, a form, or a portal get hand-keyed again because nothing connects them to the chart.\n\nAnd the part nobody says out loud: the fear is not the pile of forms. It is the no-show that traces back to a scheduling slip, the chart that was half-entered when the patient walked in, the moment a provider asks why it fell through and it lands on your desk.\n\nWe worked with one practice on exactly this. Front desk buried in scheduling and intake. We built a doc-processing and scheduling agent that reads the intake, drafts the chart entry, and hands it to the EHR. A staff member still reviews and signs off before anything posts. A human makes the call on anything that matters.\n\nIntake processing time dropped about 70 percent. No-shows came down 18 percent. One practice, medium-sized sample, so I will not pretend this is a universal law. But the pattern held: the team stopped drowning in re-keying and got their day back.\n\nIf this sounds familiar, the fix is more boring than it sounds, and that is usually a good sign.",
+          "goodFit": "A multi-location practice where the front desk re-keys the same intake fields into the EHR all day, and a staff member still needs to review before anything posts to a chart.",
+          "notAFit": "A small single-location office with low intake volume where the current paper checklist already keeps up. You do not need an agent for a problem a binder solves.",
+          "emotionalCore": "The private fear of looking incompetent upward when a slip lands on your desk in front of a provider, paired with relief that a human still signs off.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "x-1",
+          "channel": "x",
+          "format": "thread",
+          "angle": "Short thread. Lead with the drowning task, flip the staffing belief, reveal the EHR handoff and human checkpoint, then the two proof numbers with a humble caveat. One thread emoji allowed.",
+          "hook": "Everyone wants the AI that answers patients. Meanwhile your front desk is re-typing intake into the EHR by hand. 🧵",
+          "body": "Everyone wants the AI that answers patients. Meanwhile your front desk is re-typing intake into the EHR by hand. 🧵\n\n1/ Most practices read this as a staffing problem. Add a person, clear the backlog. It is usually an intake problem. The fields already exist somewhere. Nothing carries them to the chart, so a human types them twice.\n\n2/ We built a doc-processing and scheduling agent for one practice. It reads the intake, drafts the entry, hands it to the EHR. A staff member reviews and signs off before anything posts. A person still makes the call.\n\n3/ Intake processing time down about 70 percent. No-shows down 18 percent. One practice, medium-sized sample, so read it as a signal and not a promise.\n\n4/ Good fit: front desk re-keying intake all day with a human sign-off step. Not a fit: low volume where a checklist already keeps up. The boring version is usually the one that holds.",
+          "goodFit": "Front desk re-keying the same intake fields into the EHR all day, with a human sign-off step still in the loop.",
+          "notAFit": "Low patient volume where a simple checklist already keeps the front desk on top of intake.",
+          "emotionalCore": "The relief of skilled staff escaping robot work while a human still owns the calls that matter.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "rd-1",
+          "channel": "reddit",
+          "format": "comment",
+          "angle": "Reddit-native help-first comment for a healthcare admin sub. Disclose the agency up front, lead with a concrete observation and genuine help, mention the proof only as a lightly-held data point, no link. Mirror admin words (no-shows, EHR, front desk).",
+          "hook": "I run a small AI build agency, so weigh that bias, but the front-desk re-keying thing is one I have actually sat in the room for, and here is what usually fixes it.",
+          "body": "I run a small AI build agency, so weigh that bias, but the front-desk re-keying thing is one I have actually sat in the room for, and here is what usually fixes it.\n\nBefore anyone sells you software: most of the time the win is not a bigger tool, it is killing the double entry. Your front desk is keying the same intake fields the fax or portal already has, just because nothing connects them to the EHR. If you map exactly where a field gets typed twice and cut even half of those, you free up real hours without buying anything.\n\nThe other quiet lever is no-shows. A lot of them are not patients flaking, they are scheduling and reminder gaps that nobody owns. Worth auditing who actually owns the reminder step before assuming it is a patient behavior problem.\n\nWhen we did build something for a practice on this, we had the agent draft the intake and chart entry and then a staff member reviewed and signed off before it posted. Keep a human on the sign-off no matter who builds it. Intake time came down around 70 percent and no-shows about 18 percent for that one practice, but it was a medium sample so I would treat it as encouraging, not gospel.\n\nHappy to talk through how to map the double-entry if that is useful. No pitch.",
+          "goodFit": "An admin lead at a practice where the front desk re-keys intake into the EHR and no-shows feel out of control, who wants to diagnose the workflow before buying anything.",
+          "notAFit": "Someone with low volume whose current process already keeps up, or anyone looking for a fully hands-off system with no human reviewing the chart.",
+          "emotionalCore": "The quiet reassurance of being told you are not doing it wrong, you just hit a workflow ceiling everyone hits.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        }
+      ],
+      "videoScript": {
+        "title": "The front desk is typing it twice (healthcare intake)",
+        "durationSec": 60,
+        "platform": "Loom / LinkedIn short",
+        "scenes": [
+          {
+            "beat": "Cold open on the pain",
+            "voiceover": "Your front desk is re-typing patient intake into the EHR by hand, one field at a time, while the phone keeps ringing.",
+            "onScreen": "Re-typing intake into the EHR. By hand."
+          },
+          {
+            "beat": "Flip the belief",
+            "voiceover": "Most admin leads read this as a staffing problem. Hire one more person, clear the backlog. It is almost never a staffing problem. It is an intake problem.",
+            "onScreen": "Not a staffing problem. An intake problem."
+          },
+          {
+            "beat": "Name the real fear",
+            "voiceover": "And the part nobody says out loud is the fear underneath. The no-show that traces back to a scheduling slip. The half-entered chart when the patient walks in. The moment a provider asks why, and it lands on your desk.",
+            "onScreen": "The fear is not the pile. It is the slip that lands on you."
+          },
+          {
+            "beat": "The how, with the human checkpoint",
+            "voiceover": "We built one practice a doc-processing and scheduling agent. It reads the intake, drafts the chart entry, and hands it to the EHR. A staff member still reviews and signs off before anything posts.",
+            "onScreen": "Reads. Drafts. Hands to the EHR. A human signs off."
+          },
+          {
+            "beat": "Proof, framed humbly",
+            "voiceover": "For that practice, intake processing time came down about 70 percent and no-shows about 18 percent. One practice, medium sample, so take it as a signal, not a promise.",
+            "onScreen": "Intake time down ~70%. No-shows down 18%. One practice."
+          },
+          {
+            "beat": "Good fit and close",
+            "voiceover": "Good fit if your front desk re-keys the same fields all day and a human still has to sign off. Not a fit if a checklist already keeps up. If it sounds familiar, the fix is more boring than you think.",
+            "onScreen": "Good fit: re-keying all day. Not a fit: a checklist already works."
+          }
+        ]
+      },
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "segment": "saas-rebuild",
+      "tier": "T3",
+      "proofRef": "proof-saas-rebuild",
+      "posts": [
+        {
+          "id": "li-1",
+          "channel": "linkedin",
+          "format": "single post",
+          "angle": "Open mid-mess with the post-raise fear, then quiet it with one real receipt. Production hardening, not a rewrite.",
+          "hook": "You raised the round on a demo. Now you are awake at 2am hoping it holds the week real users show up.",
+          "body": "You raised the round on a demo. Now you are awake at 2am hoping it holds the week real users show up.\n\nThat fear is not about slow code. It is about it breaking in public. In front of the investors who just wired the money, in front of the first real customers, where everyone can watch.\n\nHere is what I see again and again. The thing that won the round was built to win the round. It was never built to survive 3x the traffic. The page that loaded fine in the demo now takes 4.2 seconds because the queries pile up the moment real data shows up.\n\nWe took one of these in recently. Post-seed SaaS, MVP buckling under load, the classic N+1 queries quietly multiplying. We did not rewrite it. Rewrites are how you spend the runway and miss the window. We added a queue, fixed connection pooling, cleaned up the queries, and hardened what was already there.\n\nP95 page load went from 4.2 seconds to 380 milliseconds at 3x the data volume.\n\nThe point was not the number. The point was the founder stopped bracing. Shipping resumed. The panic went quiet.\n\nIf the thing that won your round is starting to wobble where people can see it, you do not need to start over. You need someone who has stabilized one of these in public before.",
+          "goodFit": "Post-seed SaaS founder whose MVP is straining under real load after the raise, with the codebase still mostly intact and worth hardening.",
+          "notAFit": "Pre-traffic teams where nothing is breaking yet, or a codebase so far gone that a rebuild really is the honest call. Hardening only helps if there is something worth keeping.",
+          "emotionalCore": "The private terror that the thing that won the round will fail in public, where investors and customers can both watch.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "x-1",
+          "channel": "x",
+          "format": "thread",
+          "angle": "Ask the exact 11pm question, then walk the real fix one beat per tweet. End on the human relief, not the metric.",
+          "hook": "Why does the MVP that won your seed round fall over the week real users show up?",
+          "body": "Why does the MVP that won your seed round fall over the week real users show up? 🧵\n\n1/ Because it was built to win the round, not to survive it. The demo handled demo data. Real users bring real volume, and the cracks show up exactly where everyone is now watching.\n\n2/ The fear underneath is not slow code. It is that it breaks in public. In front of the investors who just funded you. That is the part that keeps you up.\n\n3/ We took one in recently. Post-seed SaaS, buckling under load, N+1 queries multiplying with every new row of data. The page that flew in the demo now crawled.\n\n4/ We did not rewrite it. Rewrites burn the runway and miss the window. We added a queue, fixed pooling, cleaned the queries. Hardened what was there.\n\n5/ P95 page load: 4.2s to 380ms at 3x the data volume.\n\n6/ The number was not the win. The founder stopped bracing for the failure everyone would see. Shipping resumed. That is the relief we actually sell.\n\n7/ Good fit if your post-raise MVP is wobbling under real load and the code is worth keeping. Not a fit if nothing is breaking yet, or if it is truly past saving.",
+          "goodFit": "Post-seed founder whose live product is straining under real traffic and who needs it stabilized fast without burning runway on a rewrite.",
+          "notAFit": "Teams with no real load yet, or a codebase genuinely past the point where hardening makes sense.",
+          "emotionalCore": "The dread of failing publicly right after the raise, where investors and customers can both see it.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "rd-1",
+          "channel": "reddit",
+          "format": "r/SaaS comment reply to a founder asking why their app slows down under load post-launch",
+          "angle": "Disclose the agency up front, lead with genuinely useful diagnosis, mention the one number only as a real example, no link.",
+          "hook": "I run an AI delivery agency, so take this with that grain of salt, but here is what actually happened on a real build like yours.",
+          "body": "I run an AI delivery agency, so take this with that grain of salt, but here is what actually happened on a real build like yours.\n\nWhat you are describing almost always traces back to a few specific things, not the framework or the language. First place I would look is N+1 queries. The page feels fine in dev because the dataset is tiny. Then real users arrive, the row count multiplies, and every page render fires a query per row. That is usually the biggest single cause of a demo that flew and a launch that crawls.\n\nSecond, connection pooling. A lot of post-MVP apps open connections per request and choke once concurrency climbs. Third, no queue for the slow work, so heavy jobs block the request path.\n\nThe honest part: you almost certainly do not need a rewrite. Rewrites are tempting when you are scared and tired, but they burn the runway and you lose the window. On one post-seed build we took, fixing exactly these three things took P95 page load from 4.2s to 380ms at 3x the data volume. Same codebase, just hardened.\n\nIf you want, paste your slowest endpoint and your ORM, and I will tell you where I would look first. Happy to help here in the thread, no pitch.",
+          "goodFit": "Bootstrapped or post-seed founder who launched, hit load problems, and is trying to decide between hardening and rebuilding.",
+          "notAFit": "Someone who actually has a clean, well-indexed app and a different bottleneck, where this diagnosis would not apply.",
+          "emotionalCore": "The fear and exhaustion of watching the launch you worked toward start to crumble, mixed with the temptation to throw it all out.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        }
+      ],
+      "videoScript": {
+        "title": "The MVP that won your round, holding under real load",
+        "durationSec": 60,
+        "platform": "Loom / LinkedIn short",
+        "scenes": [
+          {
+            "beat": "Cold open, name the fear",
+            "voiceover": "You raised the round on a demo. And now you are quietly terrified it breaks the week real users show up.",
+            "onScreen": "You raised on a demo. Now you are scared it breaks in public."
+          },
+          {
+            "beat": "Reframe the real fear",
+            "voiceover": "It is not really about slow code. It is about it failing in public. In front of the investors who just wired the money.",
+            "onScreen": "The fear is not slow code. It is breaking where they can watch."
+          },
+          {
+            "beat": "Name the exact cause",
+            "voiceover": "Almost every time, it is the same story. Built to win the round, not to survive it. Real data shows up, the queries pile up, and the page that flew in the demo now takes over four seconds.",
+            "onScreen": "Built to win the round, not survive it. N+1 queries. 4.2s loads."
+          },
+          {
+            "beat": "The honest fix",
+            "voiceover": "We took one of these in recently. We did not rewrite it. Rewrites burn the runway. We added a queue, fixed pooling, cleaned up the queries. We hardened what was already there.",
+            "onScreen": "We did not rewrite it. We hardened it. Queue. Pooling. Queries."
+          },
+          {
+            "beat": "The receipt",
+            "voiceover": "P95 page load went from 4.2 seconds to 380 milliseconds, at 3x the data volume.",
+            "onScreen": "P95: 4.2s to 380ms at 3x data volume."
+          },
+          {
+            "beat": "The real relief, then the soft close",
+            "voiceover": "But the number was not the win. The founder stopped bracing. Shipping resumed. If the thing that won your round is starting to wobble where people can see it, you do not need to start over. You need someone who has stabilized one of these in public before.",
+            "onScreen": "You do not need to start over. You need someone who has done this in public."
+          }
+        ]
+      },
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "segment": "d2c-retention",
+      "tier": "T3",
+      "proofRef": "proof-d2c-retention",
+      "posts": [
+        {
+          "id": "li-d2c-retention-1",
+          "channel": "linkedin",
+          "format": "single post",
+          "angle": "Founder fear: paid harder to hide a leaky bucket, terrified the CAC math breaks in public where the board can see it. Lead with the result-adjacent pain, reveal the how after.",
+          "hook": "You raised on a growth story, and now every new customer costs more than the last one buys back.",
+          "body": "You raised on a growth story, and now every new customer costs more than the last one buys back.\n\nSo you push harder on paid. CAC creeps up. And the part nobody says out loud at the board meeting is that you are buying the same customer twice because the first purchase never turned into a second one.\n\nThat is the fear under the dashboard. Not the blended ROAS line. The quiet math that says if repeat purchase does not move, the next raise gets a lot harder to tell.\n\nWe worked with a D2C brand stuck exactly there. High CAC, repeat purchase flat. We built a Klaviyo retention and replenishment flow tied to Triple Whale attribution, so the right person got the right nudge at the right point in their reorder cycle, and the brand could actually see what each flow returned.\n\nRepeat-purchase rate went up 14 percent. Retention revenue went up 22,000 dollars a month. Same ad spend. The bucket just stopped leaking.\n\nNo magic. A human still owns the brand voice and signs off on the sends. We built the engine underneath it.",
+          "goodFit": "D2C brands where acquisition works but the second purchase does not, and you already have Klaviyo and order data sitting unused.",
+          "notAFit": "Pre-product-market-fit brands where the first purchase is still inconsistent. Retention flows cannot fix a product people do not come back for. Fix the offer first.",
+          "emotionalCore": "The private fear that the growth story they raised on is quietly breaking, where investors can see it.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "x-d2c-retention-1",
+          "channel": "x",
+          "format": "thread",
+          "angle": "Open mid-mess with the leaky-bucket realization, then one receipt. T3 founder voice, conversational, one outcome.",
+          "hook": "Your CAC isn't the problem. Your second purchase is. 🧵",
+          "body": "Your CAC isn't the problem. Your second purchase is. 🧵\n\n1/ Every D2C founder I talk to is trying to fix retention by spending more on acquisition. You are paying full price to re-buy customers you already had.\n\n2/ The scary version: if repeat purchase stays flat, the unit economics that won your raise only get worse as you scale. You feel it every time the CAC line ticks up.\n\n3/ A brand we worked with was stuck there. High CAC, repeat purchase flat, a pile of Klaviyo and order data nobody had time to wire up properly.\n\n4/ We built a retention and replenishment flow in Klaviyo, tied to Triple Whale so they could actually see what each flow returned. Right nudge, right point in the reorder cycle.\n\n5/ Repeat-purchase rate up 14 percent. Retention revenue up 22k a month. Same ad spend.\n\n6/ A human still owns the brand voice and approves the sends. We just built the engine. Good fit if acquisition works and the second purchase doesn't. Not a fit if people don't come back for the product yet.",
+          "goodFit": "Scaling D2C founders whose paid works but repeat purchase is flat, with Klaviyo and order data already in place.",
+          "notAFit": "Brands still finding product-market fit where the first purchase is shaky. Retention automation cannot manufacture loyalty that is not there.",
+          "emotionalCore": "The dread of watching unit economics quietly erode while scaling in public.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "reddit-d2c-retention-1",
+          "channel": "reddit",
+          "format": "r/ecommerce comment, help-first",
+          "angle": "Reply to a founder lamenting rising CAC. Disclose agency, lead with genuine help, name the leaky bucket, only then a single honest receipt.",
+          "hook": "Before you spend more on ads, pull your repeat-purchase rate by cohort. That number usually explains the CAC pain better than the ad account does.",
+          "body": "Before you spend more on ads, pull your repeat-purchase rate by cohort. That number usually explains the CAC pain better than the ad account does.\n\nFull disclosure, I run an AI delivery agency, so take this with that grain of salt. But the pattern is so common it is worth saying out loud: when CAC climbs, the instinct is to fix acquisition. Often the real leak is that the first order never becomes a second one, so you are paying to re-acquire people you already had.\n\nA few things that are free to check first. Is your post-purchase flow actually segmented by what they bought, or is everyone getting the same email. Do you have a replenishment trigger tied to the real reorder window for each product. Can you see what each retention flow returns, or is it all buried in blended numbers. Most brands are missing two of those three and a checklist fixes it without any vendor.\n\nWhere it stops being a checklist is when you have a lot of SKUs, different reorder cycles, and attribution you cannot trust. On one build, we wired Klaviyo retention and replenishment to Triple Whale attribution so the brand could see what worked. Repeat-purchase rate went up 14 percent and retention revenue went up 22k a month on the same ad spend. Not magic, just the data finally connected, with a human still owning the sends.\n\nHappy to look at your flow structure if you want to paste it. No pitch.",
+          "goodFit": "Multi-SKU D2C brands with varied reorder cycles and attribution they do not trust, already on Klaviyo.",
+          "notAFit": "Single-product brands at low order volume where a simple segmented flow and a checklist already do the job. No need for a build.",
+          "emotionalCore": "The relief of learning the problem is fixable data plumbing, not a failing business.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        }
+      ],
+      "videoScript": {
+        "title": "Your CAC is not the problem. Your second purchase is.",
+        "durationSec": 60,
+        "platform": "Loom / LinkedIn short",
+        "scenes": [
+          {
+            "beat": "Cold open, name the fear",
+            "voiceover": "You raised on a growth story. And right now every new customer costs more than the last one buys back.",
+            "onScreen": "Every new customer costs more than the last one buys back."
+          },
+          {
+            "beat": "The leaky bucket",
+            "voiceover": "So you push harder on paid. But the real leak is not acquisition. It is that the first order never becomes a second one. You are paying to re-buy customers you already had.",
+            "onScreen": "You are buying the same customer twice."
+          },
+          {
+            "beat": "The deeper status fear",
+            "voiceover": "And the quiet math is this. If repeat purchase does not move, the unit economics that won your raise only get worse as you scale. In public.",
+            "onScreen": "Flat repeat purchase = a harder story at the next raise."
+          },
+          {
+            "beat": "The build, revealed after the pain",
+            "voiceover": "A brand we worked with was stuck exactly there. We built a Klaviyo retention and replenishment flow tied to Triple Whale attribution. Right nudge, right point in the reorder cycle, and they could finally see what each flow returned.",
+            "onScreen": "Klaviyo retention + replenishment, Triple Whale attribution."
+          },
+          {
+            "beat": "The receipt",
+            "voiceover": "Repeat-purchase rate up 14 percent. Retention revenue up 22 thousand dollars a month. Same ad spend. A human still owns the brand voice and signs off on every send.",
+            "onScreen": "+14% repeat purchase. +$22k/mo retention revenue. Same spend."
+          },
+          {
+            "beat": "Good fit and close",
+            "voiceover": "Good fit if acquisition works and the second purchase does not. Not a fit if people do not come back for the product yet. If that is you, the bucket can stop leaking.",
+            "onScreen": "Good fit: paid works, repeat purchase is flat."
+          }
+        ]
+      },
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "posts": [
+        {
+          "id": "li-founding-eng-01",
+          "channel": "linkedin",
+          "format": "single post",
+          "angle": "Open mid-mess with the lost developer, name the founder's real fear (it breaks in public where investors watch), then quiet the panic with one receipt: shipping resumed in 2 weeks, 0 critical incidents.",
+          "hook": "A team lost their only developer and inherited a codebase nobody understood.",
+          "body": "A team lost their only developer and inherited a codebase nobody understood.\n\nThe founder did not call me about code quality. He called because the product that won his seed round was now one bad deploy away from failing in front of the people who funded it. The fear was never the backlog. It was the demo breaking in public, with customers and investors both watching, and no one left who knew which thread to pull.\n\nThere was real grief in it too. He had trusted one person, that person left, and now he was blaming himself for letting the whole thing live in one head.\n\nWe did not rewrite it. A rewrite is the move that feels productive and quietly burns the runway he had left. We mapped what existed, stabilized the parts that were load-bearing, and wrote the handoff so the knowledge stopped living in one person.\n\nShipping resumed in 2 weeks. 0 critical incidents after.\n\nNot because the code was suddenly beautiful. Because someone who had stood in this exact mess before knew what to leave alone.",
+          "goodFit": "Good fit if you are post-seed, your only builder left, and the product that won the round is still in production with real users on it.",
+          "notAFit": "Not a fit if the codebase is still well understood by your current team, or if you genuinely need a ground-up rebuild rather than stabilization and a handoff.",
+          "emotionalCore": "The founder's fear that the thing he raised on will break in public, tangled with self-blame for having trusted one fragile point of failure.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "x-founding-eng-01",
+          "channel": "x",
+          "format": "thread",
+          "angle": "Ask the 11pm question, open the mess, show the human judgment (what to leave alone, the handoff), close on the single receipt. One number, one outcome.",
+          "hook": "Your only developer just quit and you inherited a codebase nobody understands. Here is the part nobody tells you.",
+          "body": "Your only developer just quit and you inherited a codebase nobody understands. Here is the part nobody tells you. 🪡\n\n1/ The fear is not the messy code. It is that the product that won your seed round breaks in public, in front of customers and investors, and no one left can tell you why.\n\n2/ The instinct is to rewrite. It feels like progress. It is usually the fastest way to burn the runway you have left and ship nothing for months.\n\n3/ On a recent build, a team had exactly this. Lost the only developer, inherited code nobody could read. We did not rewrite it. We mapped it, stabilized the load-bearing parts, and wrote the handoff so the knowledge stopped living in one head.\n\n4/ Shipping resumed in 2 weeks. 0 critical incidents after. Not because the code got beautiful. Because someone who had been in this exact mess knew what to leave alone.\n\n5/ Good fit if you are post-seed, lost your builder, and real users are still on the product. Not a fit if your team still understands the code or you truly need a clean rebuild. I run an AI delivery agency, so weigh that accordingly.",
+          "goodFit": "Good fit if you are post-seed, lost your only builder, and real users are still live on the product.",
+          "notAFit": "Not a fit if your remaining team still understands the code, or if you genuinely need a clean rebuild rather than stabilization.",
+          "emotionalCore": "The founder's late-night fear that the product that won the round will fail in public before anyone left can fix it.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "rd-founding-eng-01",
+          "channel": "reddit",
+          "format": "comment reply to a founder whose dev quit",
+          "angle": "Disclose the agency up front, lead with genuine practical help (the order of operations), only mention the one proof outcome as a single honest data point, no link.",
+          "hook": "Been in this exact spot from the delivery side. The first move matters more than people think.",
+          "body": "Worth saying up front: I run an AI delivery agency, so take this with that grain of salt. But this is the situation I get called into most, so here is what actually helps before you spend any money.\n\nThe panic move is to rewrite. Resist it. A rewrite when your only person already left means months of no shipping while you relearn decisions you cannot even see yet. That is how post-seed runway disappears.\n\nDo this order instead:\n\n1. Map before you touch. Write down what runs, what calls what, where the data lives. Half the fear is just that it is undocumented, not that it is bad.\n\n2. Stabilize only the load-bearing paths. The thing real users hit. Leave the ugly-but-working corners alone for now.\n\n3. Write the handoff as you go, so the knowledge stops living in one head ever again. That single point of failure is the actual thing that just hurt you.\n\nOn a recent build with these exact facts, lost the only dev, codebase nobody understood, that approach got shipping resumed in about 2 weeks with no critical incidents after. Not magic, just not rewriting.\n\nHonest read on fit: if your current team still understands the code, you probably do not need outside help, you need documentation discipline. If nobody can read it and users are live, that is the case where bringing someone in pays for itself.",
+          "goodFit": "Good fit if the codebase is now unreadable to everyone left and live users depend on it.",
+          "notAFit": "Not a fit if your remaining team still understands the system and just needs to write things down.",
+          "emotionalCore": "Relief that there is a calm, ordered way through the panic, and that the single-point-of-failure that just burned them does not have to happen again.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        }
+      ],
+      "videoScript": {
+        "title": "Your only developer quit. Read this before you rewrite anything.",
+        "durationSec": 60,
+        "platform": "Loom / LinkedIn short",
+        "scenes": [
+          {
+            "beat": "Hook, name the mess",
+            "voiceover": "A team lost their only developer and inherited a codebase nobody understood. If that is you right now, the next decision is the one that matters.",
+            "onScreen": "Your only developer just quit."
+          },
+          {
+            "beat": "Name the real fear",
+            "voiceover": "The fear is not the messy code. It is that the product that won your seed round breaks in public, in front of customers and investors, and nobody left can tell you why.",
+            "onScreen": "The fear: it breaks where everyone can see."
+          },
+          {
+            "beat": "Name the wrong move",
+            "voiceover": "So the instinct is to rewrite it. It feels like progress. It is usually the fastest way to burn the runway you have left and ship nothing for months.",
+            "onScreen": "Do not rewrite it. Not yet."
+          },
+          {
+            "beat": "The actual approach, human in frame",
+            "voiceover": "On a recent build with these exact facts, we did not rewrite. We mapped what existed, stabilized the parts real users depend on, and wrote the handoff so the knowledge stopped living in one head.",
+            "onScreen": "Map. Stabilize. Hand off."
+          },
+          {
+            "beat": "The receipt",
+            "voiceover": "Shipping resumed in two weeks. Zero critical incidents after. Not because the code got beautiful. Because someone who had been in this exact mess knew what to leave alone.",
+            "onScreen": "Shipping resumed in 2 weeks. 0 critical incidents."
+          },
+          {
+            "beat": "Honest fit and close",
+            "voiceover": "If your team still understands the code, you need documentation, not me. If nobody can read it and users are live, that is the case I get called into. I run an AI delivery agency, so weigh that accordingly.",
+            "onScreen": "Good fit: code unreadable, users live."
+          }
+        ]
+      },
+      "segment": "founding-eng-left",
+      "tier": "T3",
+      "proofRef": "proof-founding-eng",
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "segment": "local-owner-operator",
+      "tier": "T1",
+      "proofRef": "NONE",
+      "posts": [
+        {
+          "id": "li-1",
+          "channel": "linkedin",
+          "format": "single post",
+          "angle": "Open mid-moment with the exact 6pm missed call, name the private fear, then the plain fix. Empathy and pattern only, zero numbers.",
+          "hook": "A call comes in at 6pm while you are up a ladder. Right now it goes nowhere, and that customer books with the next guy.",
+          "body": "A call comes in at 6pm while you are up a ladder. Right now it goes nowhere, and that customer books with the next guy.\n\nYou see the missed call later, in the truck, between jobs. You mean to call back. Then dinner, then the next morning is already full. By the time you get to it, they have someone else coming Tuesday.\n\nThat is the part that stings. It is not a lead in a spreadsheet. It is a real person who needed help today, and you built this whole business to be the one who shows up. You did not lose them because you are bad at the work. You lost them because you were doing the work.\n\nAnd the quiet fear underneath it: the missed ones you never even hear about, the ones who just leave a one-star and a sentence with your name on it.\n\nThe fix is not complicated. A simple flow that catches the call you cannot answer, texts the person back in your voice right away, asks what they need, and holds the lead warm until you are off the job and can call them yourself. You still close it. You still do the work. The phone just stops being the thing that drops people while your hands are full.\n\nGood fit if you are running the jobs and the phone at the same time and you know calls are slipping. Not a fit if you already have a front desk that answers every call and follows up same day. If that is working, keep it.\n\nI run a small AI delivery agency. If this is the thing keeping you up, I am happy to just talk through how a flow like this would look for your shop, no pitch.",
+          "goodFit": "Owner-operators running jobs and the phone at once who know calls are slipping after hours.",
+          "notAFit": "Shops that already have a front desk answering every call and following up same day. If a checklist already works, keep it.",
+          "emotionalCore": "The personal sting of losing a real customer you would have helped, simply because your hands were full doing the work.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "x-1",
+          "channel": "x",
+          "format": "thread",
+          "angle": "Same mid-moment scene, broken into short beats. T1 so zero numbers, emotion carries it. Single thread emoji allowed.",
+          "hook": "A call comes in at 6pm while you are on a job. It goes nowhere. That customer just booked with the next guy. 🧵",
+          "body": "A call comes in at 6pm while you are on a job. It goes nowhere. That customer just booked with the next guy. 🧵\n\n1/ You catch the missed call later, in the truck. You mean to ring back. Dinner happens. The next morning is already booked solid. By the time you call, they have someone coming Tuesday.\n\n2/ Here is the part nobody says out loud. It does not feel like a missed lead. It feels personal. You built this to be the one who shows up, and you just were not able to pick up.\n\n3/ Worse are the ones you never hear about. The missed call that turns into a one-star review with your name on it. You did not get a shot to make it right.\n\n4/ You did not lose them because you are bad at the work. You lost them because you were busy doing the work. Those are different problems.\n\n5/ The fix is plain. A flow that catches the call you cannot answer, texts them back in your voice right away, asks what they need, and keeps them warm until you are off the job and can call. You still close it.\n\n6/ Good fit: you run the jobs and the phone yourself and calls are slipping. Not a fit: you already have a front desk catching every call. If that works, leave it alone.\n\n7/ I run a small AI delivery agency, so take that for what it is. If after-hours calls are the leak, happy to walk through what a setup like this looks like for your shop. No pitch.",
+          "goodFit": "Solo and small owner-operators who answer their own phone and know after-hours calls are slipping.",
+          "notAFit": "Shops with a front desk already catching every call. Leave a working system alone.",
+          "emotionalCore": "Losing a real person who needed you today, not because of the work, but because you were busy doing the work.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        },
+        {
+          "id": "rd-1",
+          "channel": "reddit",
+          "format": "native comment in a trades/small-business sub responding to an owner venting about missed calls",
+          "angle": "Disclose agency up front, lead with genuine help, mirror trades language, zero numbers, no link.",
+          "hook": "Fair warning, I run a small AI delivery agency, so filter this through that. But the missed-call-at-6pm thing is the most common gut-punch I hear from owners and it is fixable without much.",
+          "body": "Fair warning, I run a small AI delivery agency, so filter this through that. But the missed-call-at-6pm thing is the most common gut-punch I hear from owners, and it is fixable without much.\n\nThe pattern is always the same. Phone rings while you are mid-job, hands full, on a ladder, under a sink, whatever. You see it an hour later. You mean to call back. Life happens. By the time you do, they booked the next guy who picked up. And the ones that really hurt are the silent ones that just turn into a bad review.\n\nWhat actually moves the needle is not a fancy system. It is one simple flow: when a call comes in that you cannot pick up, it auto-texts the caller back in your voice right away. Something like \"this is Mike, sorry I missed you, I am on a job. What do you need and what is your address?\" That one text stops most people from dialing the next number, because now they feel handled. Then you call them back when you are off the truck and you close it yourself.\n\nYou can rig a basic version of this yourself with a Google Voice or a missed-call-text-back feature your phone provider might already have. Start there before you pay anyone, honestly. The reason owners eventually outgrow the DIY version is the back-and-forth: the auto-text gets a reply, then it sits, and you are back to manual follow-up. That is the point where a real intake flow earns its keep.\n\nWhere it is not worth it: if you have someone at a desk catching every call already, this is solved, do not overthink it.\n\nHappy to answer questions in the thread if it helps. Not going to drop a link, just here because this one is close to home for a lot of people.",
+          "goodFit": "Owners venting that they answer their own phone and lose after-hours callers to whoever picks up first.",
+          "notAFit": "Owners who already have reliable desk coverage answering and following up. DIY missed-call-text-back is enough at low volume.",
+          "emotionalCore": "The gut-punch of a real caller booking the next guy because you physically could not pick up.",
+          "selfCheckPassed": true,
+          "status": "draft",
+          "needsApproval": true
+        }
+      ],
+      "videoScript": {
+        "title": "The 6pm Call You Could Not Answer",
+        "durationSec": 60,
+        "platform": "Loom / vertical short",
+        "scenes": [
+          {
+            "beat": "Cold open, name the scene",
+            "voiceover": "A call comes in at 6pm. You are on a job, hands full, and you cannot pick up.",
+            "onScreen": "6:04 PM. Missed call."
+          },
+          {
+            "beat": "The delay",
+            "voiceover": "You see it later, in the truck. You mean to call back. Then dinner, then the next morning is already full.",
+            "onScreen": "You meant to call back."
+          },
+          {
+            "beat": "The loss",
+            "voiceover": "By the time you reach them, they already have someone coming Tuesday. They booked the next guy who picked up.",
+            "onScreen": "They booked the next guy."
+          },
+          {
+            "beat": "Name the real feeling",
+            "voiceover": "And it does not feel like a missed lead. It feels personal. You built this whole thing to be the one who shows up.",
+            "onScreen": "It feels personal."
+          },
+          {
+            "beat": "The quiet fear",
+            "voiceover": "The ones that hurt most are the ones you never hear about. The missed call that turns into a one-star with your name on it.",
+            "onScreen": "The ones you never hear about."
+          },
+          {
+            "beat": "Reframe, not your fault",
+            "voiceover": "You did not lose them because you are bad at the work. You lost them because you were busy doing the work.",
+            "onScreen": "You were doing the work."
+          },
+          {
+            "beat": "The plain fix",
+            "voiceover": "So here is the simple version. A flow that catches the call you cannot answer, texts them back in your voice right away, asks what they need, and holds the lead warm until you can call. You still close it yourself.",
+            "onScreen": "Catch the call. Text back. Stay warm."
+          },
+          {
+            "beat": "Good fit / not a fit, honest close",
+            "voiceover": "Good fit if you run the jobs and the phone at the same time. Not a fit if a front desk already catches every call. I run a small AI delivery agency. If this is your leak, happy to just talk it through. No pitch.",
+            "onScreen": "Good fit: you answer your own phone. Draft, needs approval."
+          }
+        ]
+      },
+      "status": "draft",
+      "needsApproval": true
+    }
+  ]
+}

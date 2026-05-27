@@ -1,0 +1,36 @@
+{
+  "id": "report_ai_gtm_war_room",
+  "title": "THE AI GTM WAR ROOM",
+  "subtitle": "Autonomous Revenue Intelligence for Multi-Agent Agencies",
+  "sourcePrompt": "docs/prompts/ultimate-ai-gtm-war-room-pdf-mega-prompt.md",
+  "outputPath": "output/reports/ai-gtm-war-room.pdf",
+  "pageCount": 51,
+  "minimumPages": 40,
+  "createdAt": "2026-06-13T00:00:00.000Z",
+  "updatedAt": "2026-06-12T22:08:07.338104+00:00",
+  "lastBuiltAt": "2026-06-12T22:08:07.338104+00:00",
+  "sourceAgent": "codex",
+  "confidence": "medium",
+  "sectionsCompleted": [
+    "The Moat Map",
+    "AI GTM Engine Architecture",
+    "Meta Ads Intelligence System",
+    "Offer Intelligence System",
+    "Signal-to-Revenue Pipeline",
+    "Learning Flywheel & Data Architecture",
+    "12-Month Build Roadmap",
+    "Mind Maps",
+    "Quick-Reference Cheat Sheets"
+  ],
+  "validation": {
+    "minimumPageCount": true,
+    "allSectionsPresent": true,
+    "visualsEveryPage": true,
+    "darkPalette": true,
+    "generatedPdfExists": true
+  },
+  "knownLimitations": [
+    "Initial generated report uses vector diagrams and structured layouts. It is production-draft quality, not a hand-polished design pass."
+  ],
+  "needsHumanApproval": false
+}

@@ -1,0 +1,12 @@
+{
+  "agents": [
+    { "id": "ag-market", "name": "Market Signal Agent", "tier": "External", "cadence": "Daily", "status": "live", "job": "Scan LinkedIn, Reddit, Product Hunt, G2, job boards, Crunchbase.", "output": "Topic clusters, direction, magnitude, freshness.", "lastRun": "09:38", "runsToday": 4 },
+    { "id": "ag-comp", "name": "Competitor Pricing Agent", "tier": "External", "cadence": "Daily", "status": "live", "job": "Track offers, guarantees, case studies, outreach hooks, pricing.", "output": "Price bands, saturated hooks, positioning gaps.", "lastRun": "09:40", "runsToday": 3 },
+    { "id": "ag-opp", "name": "Opportunity Ranking Agent", "tier": "Internal", "cadence": "Continuous", "status": "live", "job": "Score offer × segment on demand, competition, margin, capacity.", "output": "Ranked pushes and threats.", "lastRun": "09:41", "runsToday": 12 },
+    { "id": "ag-buy", "name": "Buying Signal Agent", "tier": "Internal", "cadence": "Hourly", "status": "queued", "job": "Detect funding, hiring, CRM changes, reviews at lead level.", "output": "Hot triggers and payable budget bands.", "lastRun": "09:00", "runsToday": 9 },
+    { "id": "ag-out", "name": "Outreach Composer Agent", "tier": "Execution", "cadence": "On trigger", "status": "review", "job": "Compose pain + offer + proof + ROI + trend into messaging.", "output": "Human-reviewed sequences and Loom briefs.", "lastRun": "08:52", "runsToday": 2 },
+    { "id": "ag-sales", "name": "Sales Coach Agent", "tier": "Execution", "cadence": "Per deal", "status": "draft", "job": "Prep objections, angles, close strategy, pricing guardrails.", "output": "Call plan, proposal outline, close probability.", "lastRun": "Yesterday", "runsToday": 0 },
+    { "id": "ag-deliv", "name": "Delivery Plan Agent", "tier": "Execution", "cadence": "On win", "status": "draft", "job": "Generate plan, milestones, architecture, risks, slot usage.", "output": "Delivery workspace and case-study record.", "lastRun": "Yesterday", "runsToday": 0 },
+    { "id": "ag-learn", "name": "Learning Loop Agent", "tier": "Learning", "cadence": "Weekly", "status": "queued", "job": "Compare predictions vs closes; grade sources.", "output": "Source weights, ICP updates, offer reranks.", "lastRun": "Mon", "runsToday": 0 }
+  ]
+}

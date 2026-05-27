@@ -1,0 +1,10 @@
+{
+  "signals": [
+    { "id": "ms-1", "source": "Job boards", "topic": "Insurance claims automation", "segment": "Insurance", "direction": "up", "magnitude": 27, "freshnessDays": 2, "predictedImpact": "Higher demand for Claims Automation builds", "confidence": "high", "sourceAgent": "market-signal", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "ms-2", "source": "Competitor pricing", "topic": "Voice agent price erosion", "segment": "Local services", "direction": "down", "magnitude": 40, "freshnessDays": 1, "predictedImpact": "Margin compression; demote voice offers", "confidence": "high", "sourceAgent": "market-signal", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "ms-3", "source": "Crunchbase", "topic": "Healthcare admin funding", "segment": "Healthcare", "direction": "up", "magnitude": 14, "freshnessDays": 3, "predictedImpact": "Fresh budget for document processing", "confidence": "medium", "sourceAgent": "market-signal", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "ms-4", "source": "Reddit", "topic": "SaaS support backlog complaints", "segment": "B2B SaaS", "direction": "up", "magnitude": 9, "freshnessDays": 4, "predictedImpact": "Selective support-agent demand", "confidence": "medium", "sourceAgent": "market-signal", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "ms-5", "source": "Product Hunt", "topic": "Real-estate voice tools", "segment": "Real estate", "direction": "down", "magnitude": 12, "freshnessDays": 5, "predictedImpact": "Cooling category", "confidence": "low", "sourceAgent": "market-signal", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "ms-6", "source": "G2", "topic": "AI SDR category reviews", "segment": "B2B SaaS", "direction": "flat", "magnitude": 3, "freshnessDays": 2, "predictedImpact": "Saturating — lower priority", "confidence": "medium", "sourceAgent": "market-signal", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" }
+  ]
+}

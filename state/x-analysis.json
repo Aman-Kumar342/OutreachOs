@@ -1,0 +1,1792 @@
+{
+  "generatedAt": "2026-06-17",
+  "source": "REPRESENTATIVE SAMPLE (x_seed_sample.mjs). Replace via apify x-scrape.",
+  "totalPosts": 42,
+  "creatorCount": 6,
+  "costUsd": 0,
+  "isSampleData": true,
+  "note": "Sample data for the AI-GTM/outreach niche. Outlier = original post beating 2.5x that creator's own median engagement (likes+replies+reposts+bookmarks). Run the live scrape to replace with real tweets.",
+  "skipped": [],
+  "topicMix": [
+    {
+      "topic": "Cold Outreach",
+      "posts": 10,
+      "pct": 24,
+      "avgEngagement": 1057,
+      "color": "var(--blue)"
+    },
+    {
+      "topic": "AI Agents & Automation",
+      "posts": 10,
+      "pct": 24,
+      "avgEngagement": 1362,
+      "color": "var(--accent-strong)"
+    },
+    {
+      "topic": "Agency Growth & Ops",
+      "posts": 7,
+      "pct": 17,
+      "avgEngagement": 708,
+      "color": "var(--positive)"
+    },
+    {
+      "topic": "Sales & Closing",
+      "posts": 7,
+      "pct": 17,
+      "avgEngagement": 801,
+      "color": "var(--red)"
+    },
+    {
+      "topic": "Offers & Positioning",
+      "posts": 5,
+      "pct": 12,
+      "avgEngagement": 515,
+      "color": "var(--amber)"
+    },
+    {
+      "topic": "Personal Brand & Content",
+      "posts": 3,
+      "pct": 7,
+      "avgEngagement": 318,
+      "color": "var(--text-faint, #888)"
+    }
+  ],
+  "creators": [
+    {
+      "slug": "sales_sasha",
+      "handle": "@sales_sasha",
+      "name": "Sasha Lindqvist",
+      "bio": "Outbound that books meetings. RevOps for agencies & SaaS. I send the emails I tweet about.",
+      "profileUrl": "https://x.com/sales_sasha",
+      "followers": 41100,
+      "verified": true,
+      "postsCollected": 7,
+      "originalCount": 7,
+      "repostCount": 0,
+      "engagement": {
+        "median": 668,
+        "mean": 1044,
+        "max": 3130
+      },
+      "outlierThreshold": 1670,
+      "outlierCount": 1,
+      "growth": {
+        "oldAvg": 515,
+        "newAvg": 2122,
+        "trendMultiple": 4.12,
+        "rising": true
+      },
+      "cadencePerWeek": 3.3,
+      "dateRange": {
+        "from": "2026-06-01",
+        "to": "2026-06-16"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "last",
+          2
+        ],
+        [
+          "line",
+          2
+        ],
+        [
+          "email",
+          2
+        ],
+        [
+          "hope",
+          2
+        ],
+        [
+          "question",
+          2
+        ],
+        [
+          "cold",
+          2
+        ],
+        [
+          "best",
+          2
+        ],
+        [
+          "handling",
+          2
+        ],
+        [
+          "let",
+          2
+        ],
+        [
+          "offer",
+          2
+        ],
+        [
+          "booked",
+          1
+        ],
+        [
+          "meetings",
+          1
+        ],
+        [
+          "week",
+          1
+        ],
+        [
+          "finds",
+          1
+        ],
+        [
+          "well",
+          1
+        ],
+        [
+          "quick",
+          1
+        ],
+        [
+          "trigger",
+          1
+        ],
+        [
+          "problem",
+          1
+        ],
+        [
+          "proof",
+          1
+        ],
+        [
+          "ask",
+          1
+        ],
+        [
+          "that's",
+          1
+        ],
+        [
+          "reply",
+          1
+        ]
+      ],
+      "topicMix": [
+        {
+          "topic": "Cold Outreach",
+          "posts": 2,
+          "pct": 29,
+          "avgEngagement": 971,
+          "color": "var(--blue)"
+        },
+        {
+          "topic": "Sales & Closing",
+          "posts": 2,
+          "pct": 29,
+          "avgEngagement": 1899,
+          "color": "var(--red)"
+        },
+        {
+          "topic": "AI Agents & Automation",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 536,
+          "color": "var(--accent-strong)"
+        },
+        {
+          "topic": "Agency Growth & Ops",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 568,
+          "color": "var(--positive)"
+        },
+        {
+          "topic": "Offers & Positioning",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 461,
+          "color": "var(--amber)"
+        }
+      ],
+      "hooks": [
+        {
+          "hook": "Booked 14 meetings last week with a 4-line email.",
+          "total": 3130,
+          "isOutlier": true
+        },
+        {
+          "hook": "Your reply rate is low because every line is about you.",
+          "total": 1114,
+          "isOutlier": false
+        },
+        {
+          "hook": "The best cold opener I've ever sent was 9 words long and ended in a question they couldn't not answer.",
+          "total": 828,
+          "isOutlier": false
+        },
+        {
+          "hook": "Objection handling is a myth. If you're handling objections, you mis-qualified upstream.",
+          "total": 668,
+          "isOutlier": false
+        },
+        {
+          "hook": "Agencies stall at $30k MRR for one reason: the founder is still the best closer and won't let go of the inbox.",
+          "total": 568,
+          "isOutlier": false
+        },
+        {
+          "hook": "I let an agent draft my follow-ups and I approve them in 30 seconds each.",
+          "total": 536,
+          "isOutlier": false
+        },
+        {
+          "hook": "If your offer needs a 20-slide deck to explain, it's not an offer. It's a hope.",
+          "total": 461,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "id": "sales_sasha-1",
+          "url": "https://x.com/sales_sasha/status/190000000000000011",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-16",
+          "ts": 1781611200000,
+          "content": "Booked 14 meetings last week with a 4-line email.\n\nNo 'hope this finds you well.'\nNo 'quick question.'\n\nJust: trigger → problem → proof → ask. That's it.",
+          "likes": 1900,
+          "replies": 210,
+          "reposts": 280,
+          "bookmarks": 740,
+          "views": 120000,
+          "total": 3130,
+          "topic": "Sales & Closing",
+          "isOutlier": true
+        },
+        {
+          "id": "sales_sasha-2",
+          "url": "https://x.com/sales_sasha/status/190000000000000018",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-14",
+          "ts": 1781438400000,
+          "content": "Your reply rate is low because every line is about you.\n\nCount the 'we' and 'our' in your last cold email. Now cut it in half.",
+          "likes": 720,
+          "replies": 64,
+          "reposts": 90,
+          "bookmarks": 240,
+          "views": 52000,
+          "total": 1114,
+          "topic": "Cold Outreach",
+          "isOutlier": false
+        },
+        {
+          "id": "sales_sasha-3",
+          "url": "https://x.com/sales_sasha/status/190000000000000025",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-12",
+          "ts": 1781265600000,
+          "content": "The best cold opener I've ever sent was 9 words long and ended in a question they couldn't not answer.",
+          "likes": 560,
+          "replies": 48,
+          "reposts": 60,
+          "bookmarks": 160,
+          "views": 39000,
+          "total": 828,
+          "topic": "Cold Outreach",
+          "isOutlier": false
+        },
+        {
+          "id": "sales_sasha-4",
+          "url": "https://x.com/sales_sasha/status/190000000000000032",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-09",
+          "ts": 1781006400000,
+          "content": "Objection handling is a myth. If you're handling objections, you mis-qualified upstream.",
+          "likes": 480,
+          "replies": 40,
+          "reposts": 38,
+          "bookmarks": 110,
+          "views": 32000,
+          "total": 668,
+          "topic": "Sales & Closing",
+          "isOutlier": false
+        },
+        {
+          "id": "sales_sasha-7",
+          "url": "https://x.com/sales_sasha/status/190000000000000053",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-01",
+          "ts": 1780315200000,
+          "content": "Agencies stall at $30k MRR for one reason: the founder is still the best closer and won't let go of the inbox.",
+          "likes": 410,
+          "replies": 36,
+          "reposts": 30,
+          "bookmarks": 92,
+          "views": 28000,
+          "total": 568,
+          "topic": "Agency Growth & Ops",
+          "isOutlier": false
+        }
+      ]
+    },
+    {
+      "slug": "gtm_jordan",
+      "handle": "@gtm_jordan",
+      "name": "Jordan Mehta",
+      "bio": "Cold outreach systems for B2B agencies. 9-figure pipeline built on email. Sharing the plays.",
+      "profileUrl": "https://x.com/gtm_jordan",
+      "followers": 28400,
+      "verified": true,
+      "postsCollected": 7,
+      "originalCount": 7,
+      "repostCount": 0,
+      "engagement": {
+        "median": 603,
+        "mean": 1265,
+        "max": 3540
+      },
+      "outlierThreshold": 1898,
+      "outlierCount": 2,
+      "growth": {
+        "oldAvg": 614,
+        "newAvg": 3048,
+        "trendMultiple": 4.96,
+        "rising": true
+      },
+      "cadencePerWeek": 2.9,
+      "dateRange": {
+        "from": "2026-05-29",
+        "to": "2026-06-15"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "line",
+          2
+        ],
+        [
+          "cold",
+          2
+        ],
+        [
+          "email",
+          2
+        ],
+        [
+          "domain",
+          2
+        ],
+        [
+          "spam",
+          2
+        ],
+        [
+          "rate",
+          2
+        ],
+        [
+          "lead",
+          2
+        ],
+        [
+          "right",
+          2
+        ],
+        [
+          "dead",
+          2
+        ],
+        [
+          "problem",
+          2
+        ],
+        [
+          "everyone",
+          1
+        ],
+        [
+          "obsesses",
+          1
+        ],
+        [
+          "subject",
+          1
+        ],
+        [
+          "meanwhile",
+          1
+        ],
+        [
+          "actual",
+          1
+        ],
+        [
+          "reason",
+          1
+        ],
+        [
+          "dies",
+          1
+        ],
+        [
+          "sent",
+          1
+        ],
+        [
+          "warmup",
+          1
+        ],
+        [
+          "fix",
+          1
+        ],
+        [
+          "deliverability",
+          1
+        ],
+        [
+          "first",
+          1
+        ]
+      ],
+      "topicMix": [
+        {
+          "topic": "Cold Outreach",
+          "posts": 3,
+          "pct": 43,
+          "avgEngagement": 1534,
+          "color": "var(--blue)"
+        },
+        {
+          "topic": "AI Agents & Automation",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 2555,
+          "color": "var(--accent-strong)"
+        },
+        {
+          "topic": "Agency Growth & Ops",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 767,
+          "color": "var(--positive)"
+        },
+        {
+          "topic": "Offers & Positioning",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 541,
+          "color": "var(--amber)"
+        },
+        {
+          "topic": "Sales & Closing",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 389,
+          "color": "var(--red)"
+        }
+      ],
+      "hooks": [
+        {
+          "hook": "Everyone obsesses over the subject line.",
+          "total": 3540,
+          "isOutlier": true
+        },
+        {
+          "hook": "Built an AI SDR that researches a lead, finds a real trigger, and drafts a 3-line opener.",
+          "total": 2555,
+          "isOutlier": true
+        },
+        {
+          "hook": "Hot take: most agencies don't have a lead problem.",
+          "total": 767,
+          "isOutlier": false
+        },
+        {
+          "hook": "Cold email is not dead.",
+          "total": 603,
+          "isOutlier": false
+        },
+        {
+          "hook": "A niche offer outsells a clever one.",
+          "total": 541,
+          "isOutlier": false
+        },
+        {
+          "hook": "3 inboxes per domain. Warm for 3 weeks. Cap at 30 sends/inbox/day.",
+          "total": 460,
+          "isOutlier": false
+        },
+        {
+          "hook": "The fastest way to kill a deal on a discovery call: pitch before you diagnose.",
+          "total": 389,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "id": "gtm_jordan-1",
+          "url": "https://x.com/gtm_jordan/status/190000000000000010",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-15",
+          "ts": 1781524800000,
+          "content": "Everyone obsesses over the subject line.\n\nMeanwhile the actual reason your cold email dies: you sent it from a domain with no warmup and a 14% spam rate.\n\nFix deliverability first. Copy is the last 10%.",
+          "likes": 2100,
+          "replies": 180,
+          "reposts": 340,
+          "bookmarks": 920,
+          "views": 142000,
+          "total": 3540,
+          "topic": "Cold Outreach",
+          "isOutlier": true
+        },
+        {
+          "id": "gtm_jordan-2",
+          "url": "https://x.com/gtm_jordan/status/190000000000000017",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-12",
+          "ts": 1781265600000,
+          "content": "Built an AI SDR that researches a lead, finds a real trigger, and drafts a 3-line opener.\n\nReply rate went from 4% to 11%.\n\nThe unlock wasn't the model. It was feeding it the right signal.",
+          "likes": 1640,
+          "replies": 95,
+          "reposts": 210,
+          "bookmarks": 610,
+          "views": 98000,
+          "total": 2555,
+          "topic": "AI Agents & Automation",
+          "isOutlier": true
+        },
+        {
+          "id": "gtm_jordan-6",
+          "url": "https://x.com/gtm_jordan/status/190000000000000045",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-02",
+          "ts": 1780401600000,
+          "content": "Hot take: most agencies don't have a lead problem.\n\nThey have a follow-up problem. 80% of your pipeline is sitting in 'no response' right now.",
+          "likes": 520,
+          "replies": 60,
+          "reposts": 47,
+          "bookmarks": 140,
+          "views": 38000,
+          "total": 767,
+          "topic": "Agency Growth & Ops",
+          "isOutlier": false
+        },
+        {
+          "id": "gtm_jordan-3",
+          "url": "https://x.com/gtm_jordan/status/190000000000000024",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-10",
+          "ts": 1781092800000,
+          "content": "Cold email is not dead.\n\nYour 9-step sequence with zero personalization is dead.",
+          "likes": 410,
+          "replies": 32,
+          "reposts": 41,
+          "bookmarks": 120,
+          "views": 31000,
+          "total": 603,
+          "topic": "Cold Outreach",
+          "isOutlier": false
+        },
+        {
+          "id": "gtm_jordan-4",
+          "url": "https://x.com/gtm_jordan/status/190000000000000031",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-08",
+          "ts": 1780920000000,
+          "content": "A niche offer outsells a clever one.\n\n'We help X do Y' beats 'full-service growth partner' every single time.",
+          "likes": 380,
+          "replies": 44,
+          "reposts": 29,
+          "bookmarks": 88,
+          "views": 27000,
+          "total": 541,
+          "topic": "Offers & Positioning",
+          "isOutlier": false
+        }
+      ]
+    },
+    {
+      "slug": "aarav_builds",
+      "handle": "@aarav_builds",
+      "name": "Aarav Shah",
+      "bio": "Building AI agents for sales teams. In public. Ex-RevOps. Threads on what actually ships.",
+      "profileUrl": "https://x.com/aarav_builds",
+      "followers": 19200,
+      "verified": true,
+      "postsCollected": 7,
+      "originalCount": 7,
+      "repostCount": 0,
+      "engagement": {
+        "median": 594,
+        "mean": 1366,
+        "max": 5460
+      },
+      "outlierThreshold": 2049,
+      "outlierCount": 1,
+      "growth": {
+        "oldAvg": 377,
+        "newAvg": 3420,
+        "trendMultiple": 9.07,
+        "rising": true
+      },
+      "cadencePerWeek": 2.9,
+      "dateRange": {
+        "from": "2026-05-30",
+        "to": "2026-06-16"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "step",
+          2
+        ],
+        [
+          "ship",
+          2
+        ],
+        [
+          "every",
+          2
+        ],
+        [
+          "need",
+          2
+        ],
+        [
+          "deals",
+          2
+        ],
+        [
+          "replaced",
+          1
+        ],
+        [
+          "entire",
+          1
+        ],
+        [
+          "lead-enrichment",
+          1
+        ],
+        [
+          "stack",
+          1
+        ],
+        [
+          "claude",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "apis",
+          1
+        ],
+        [
+          "tools",
+          1
+        ],
+        [
+          "here's",
+          1
+        ],
+        [
+          "exact",
+          1
+        ],
+        [
+          "architecture",
+          1
+        ],
+        [
+          "trap",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "build",
+          1
+        ],
+        [
+          "autonomous",
+          1
+        ],
+        [
+          "flow",
+          1
+        ],
+        [
+          "breaks",
+          1
+        ]
+      ],
+      "topicMix": [
+        {
+          "topic": "AI Agents & Automation",
+          "posts": 3,
+          "pct": 43,
+          "avgEngagement": 2478,
+          "color": "var(--accent-strong)"
+        },
+        {
+          "topic": "Cold Outreach",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 483,
+          "color": "var(--blue)"
+        },
+        {
+          "topic": "Agency Growth & Ops",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 893,
+          "color": "var(--positive)"
+        },
+        {
+          "topic": "Sales & Closing",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 407,
+          "color": "var(--red)"
+        },
+        {
+          "topic": "Personal Brand & Content",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 346,
+          "color": "var(--text-faint, #888)"
+        }
+      ],
+      "hooks": [
+        {
+          "hook": "I replaced our entire lead-enrichment stack with one Claude agent + 3 APIs.",
+          "total": 5460,
+          "isOutlier": true
+        },
+        {
+          "hook": "The trap with AI agents: you build a 12-step autonomous flow that breaks silently.",
+          "total": 1380,
+          "isOutlier": false
+        },
+        {
+          "hook": "Productizing a service = picking the 3 things you do every time and refusing to do the 4th.",
+          "total": 893,
+          "isOutlier": false
+        },
+        {
+          "hook": "Stop fine-tuning. 90% of 'we need a custom model' is actually 'we need better retrieval and a tighter prompt.'",
+          "total": 594,
+          "isOutlier": false
+        },
+        {
+          "hook": "Signal > volume.",
+          "total": 483,
+          "isOutlier": false
+        },
+        {
+          "hook": "Demos don't close deals. The 20-minute async Loom you send after the demo closes deals.",
+          "total": 407,
+          "isOutlier": false
+        },
+        {
+          "hook": "Building in public works because it forces you to ship something worth talking about every week.",
+          "total": 346,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "id": "aarav_builds-1",
+          "url": "https://x.com/aarav_builds/status/190000000000000012",
+          "type": "thread",
+          "isOriginal": true,
+          "isThread": true,
+          "date": "2026-06-16",
+          "ts": 1781611200000,
+          "content": "I replaced our entire lead-enrichment stack with one Claude agent + 3 APIs.\n\n$1,900/mo of tools → $140/mo.\n\nHere's the exact architecture 🧵",
+          "likes": 3200,
+          "replies": 240,
+          "reposts": 540,
+          "bookmarks": 1480,
+          "views": 210000,
+          "total": 5460,
+          "topic": "AI Agents & Automation",
+          "isOutlier": true
+        },
+        {
+          "id": "aarav_builds-2",
+          "url": "https://x.com/aarav_builds/status/190000000000000019",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-13",
+          "ts": 1781352000000,
+          "content": "The trap with AI agents: you build a 12-step autonomous flow that breaks silently.\n\nShip the 3-step one with a human checkpoint. It survives contact with reality.",
+          "likes": 880,
+          "replies": 70,
+          "reposts": 110,
+          "bookmarks": 320,
+          "views": 64000,
+          "total": 1380,
+          "topic": "AI Agents & Automation",
+          "isOutlier": false
+        },
+        {
+          "id": "aarav_builds-3",
+          "url": "https://x.com/aarav_builds/status/190000000000000026",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-11",
+          "ts": 1781179200000,
+          "content": "Productizing a service = picking the 3 things you do every time and refusing to do the 4th.\n\nThe 'no' is the product.",
+          "likes": 610,
+          "replies": 55,
+          "reposts": 48,
+          "bookmarks": 180,
+          "views": 41000,
+          "total": 893,
+          "topic": "Agency Growth & Ops",
+          "isOutlier": false
+        },
+        {
+          "id": "aarav_builds-4",
+          "url": "https://x.com/aarav_builds/status/190000000000000033",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-09",
+          "ts": 1781006400000,
+          "content": "Stop fine-tuning. 90% of 'we need a custom model' is actually 'we need better retrieval and a tighter prompt.'",
+          "likes": 430,
+          "replies": 38,
+          "reposts": 31,
+          "bookmarks": 95,
+          "views": 28000,
+          "total": 594,
+          "topic": "AI Agents & Automation",
+          "isOutlier": false
+        },
+        {
+          "id": "aarav_builds-5",
+          "url": "https://x.com/aarav_builds/status/190000000000000040",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-06",
+          "ts": 1780747200000,
+          "content": "Signal > volume.\n\nOne email to someone who just raised a round beats 500 to a cold list.",
+          "likes": 350,
+          "replies": 30,
+          "reposts": 25,
+          "bookmarks": 78,
+          "views": 24000,
+          "total": 483,
+          "topic": "Cold Outreach",
+          "isOutlier": false
+        }
+      ]
+    },
+    {
+      "slug": "maya_signals",
+      "handle": "@maya_signals",
+      "name": "Maya Okonkwo",
+      "bio": "Demand gen + signal-based outreach. I find buyers before they fill out a form.",
+      "profileUrl": "https://x.com/maya_signals",
+      "followers": 33800,
+      "verified": true,
+      "postsCollected": 7,
+      "originalCount": 7,
+      "repostCount": 0,
+      "engagement": {
+        "median": 519,
+        "mean": 813,
+        "max": 2300
+      },
+      "outlierThreshold": 1298,
+      "outlierCount": 1,
+      "growth": {
+        "oldAvg": 359,
+        "newAvg": 1680,
+        "trendMultiple": 4.68,
+        "rising": true
+      },
+      "cadencePerWeek": 3.1,
+      "dateRange": {
+        "from": "2026-05-31",
+        "to": "2026-06-16"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "icp",
+          3
+        ],
+        [
+          "that's",
+          3
+        ],
+        [
+          "hiring",
+          2
+        ],
+        [
+          "need",
+          2
+        ],
+        [
+          "buying",
+          1
+        ],
+        [
+          "signals",
+          1
+        ],
+        [
+          "actually",
+          1
+        ],
+        [
+          "convert",
+          1
+        ],
+        [
+          "ranked",
+          1
+        ],
+        [
+          "new",
+          1
+        ],
+        [
+          "exec",
+          1
+        ],
+        [
+          "relevant",
+          1
+        ],
+        [
+          "role",
+          1
+        ],
+        [
+          "pain",
+          1
+        ],
+        [
+          "solve",
+          1
+        ],
+        [
+          "raised",
+          1
+        ],
+        [
+          "funding",
+          1
+        ],
+        [
+          "competitor",
+          1
+        ],
+        [
+          "switch",
+          1
+        ],
+        [
+          "volume",
+          1
+        ],
+        [
+          "dead",
+          1
+        ],
+        [
+          "timing",
+          1
+        ]
+      ],
+      "topicMix": [
+        {
+          "topic": "Cold Outreach",
+          "posts": 2,
+          "pct": 29,
+          "avgEngagement": 1410,
+          "color": "var(--blue)"
+        },
+        {
+          "topic": "AI Agents & Automation",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 1060,
+          "color": "var(--accent-strong)"
+        },
+        {
+          "topic": "Agency Growth & Ops",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 445,
+          "color": "var(--positive)"
+        },
+        {
+          "topic": "Offers & Positioning",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 652,
+          "color": "var(--amber)"
+        },
+        {
+          "topic": "Sales & Closing",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 401,
+          "color": "var(--red)"
+        },
+        {
+          "topic": "Personal Brand & Content",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 317,
+          "color": "var(--text-faint, #888)"
+        }
+      ],
+      "hooks": [
+        {
+          "hook": "Buying signals that actually convert, ranked:",
+          "total": 2300,
+          "isOutlier": true
+        },
+        {
+          "hook": "I built a watcher that pings me when a target account posts a job req matching our ICP.",
+          "total": 1060,
+          "isOutlier": false
+        },
+        {
+          "hook": "Your ICP is not 'B2B companies.' That's a TAM. Your ICP is the 200 accounts where your offer is a painkiller, not a vitamin.",
+          "total": 652,
+          "isOutlier": false
+        },
+        {
+          "hook": "Personalization isn't '{first_name}.' It's referencing the exact thing they shipped last week.",
+          "total": 519,
+          "isOutlier": false
+        },
+        {
+          "hook": "Demand gen for agencies: you don't need more channels. You need to go deeper on the one that's already working.",
+          "total": 445,
+          "isOutlier": false
+        },
+        {
+          "hook": "The follow-up that books the meeting: 'Saw you're hiring 3 SDRs — is the goal more pipeline or faster ramp?' Specific beats polite.",
+          "total": 401,
+          "isOutlier": false
+        },
+        {
+          "hook": "Write the post you wish someone had sent you when you were stuck. That's the whole content strategy.",
+          "total": 317,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "id": "maya_signals-1",
+          "url": "https://x.com/maya_signals/status/190000000000000012",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-16",
+          "ts": 1781611200000,
+          "content": "Buying signals that actually convert, ranked:\n\n1. New exec in a relevant role (30d)\n2. Hiring for the pain you solve\n3. Just raised funding\n4. Competitor switch\n\nVolume is dead. Timing is everything.",
+          "likes": 1450,
+          "replies": 130,
+          "reposts": 200,
+          "bookmarks": 520,
+          "views": 95000,
+          "total": 2300,
+          "topic": "Cold Outreach",
+          "isOutlier": true
+        },
+        {
+          "id": "maya_signals-2",
+          "url": "https://x.com/maya_signals/status/190000000000000019",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-13",
+          "ts": 1781352000000,
+          "content": "I built a watcher that pings me when a target account posts a job req matching our ICP.\n\nThat single trigger is now 40% of booked revenue.",
+          "likes": 690,
+          "replies": 58,
+          "reposts": 82,
+          "bookmarks": 230,
+          "views": 49000,
+          "total": 1060,
+          "topic": "AI Agents & Automation",
+          "isOutlier": false
+        },
+        {
+          "id": "maya_signals-3",
+          "url": "https://x.com/maya_signals/status/190000000000000026",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-11",
+          "ts": 1781179200000,
+          "content": "Your ICP is not 'B2B companies.' That's a TAM. Your ICP is the 200 accounts where your offer is a painkiller, not a vitamin.",
+          "likes": 470,
+          "replies": 41,
+          "reposts": 36,
+          "bookmarks": 105,
+          "views": 31000,
+          "total": 652,
+          "topic": "Offers & Positioning",
+          "isOutlier": false
+        },
+        {
+          "id": "maya_signals-4",
+          "url": "https://x.com/maya_signals/status/190000000000000033",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-08",
+          "ts": 1780920000000,
+          "content": "Personalization isn't '{first_name}.' It's referencing the exact thing they shipped last week.",
+          "likes": 380,
+          "replies": 32,
+          "reposts": 27,
+          "bookmarks": 80,
+          "views": 25000,
+          "total": 519,
+          "topic": "Cold Outreach",
+          "isOutlier": false
+        },
+        {
+          "id": "maya_signals-5",
+          "url": "https://x.com/maya_signals/status/190000000000000040",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-06",
+          "ts": 1780747200000,
+          "content": "Demand gen for agencies: you don't need more channels. You need to go deeper on the one that's already working.",
+          "likes": 330,
+          "replies": 28,
+          "reposts": 21,
+          "bookmarks": 66,
+          "views": 22000,
+          "total": 445,
+          "topic": "Agency Growth & Ops",
+          "isOutlier": false
+        }
+      ]
+    },
+    {
+      "slug": "leo_pipelines",
+      "handle": "@leo_pipelines",
+      "name": "Leo Castellano",
+      "bio": "Agency owner. Went $0→$40k MRR with AI-assisted outbound. Documenting the system, no fluff.",
+      "profileUrl": "https://x.com/leo_pipelines",
+      "followers": 12700,
+      "verified": false,
+      "postsCollected": 7,
+      "originalCount": 7,
+      "repostCount": 0,
+      "engagement": {
+        "median": 422,
+        "mean": 581,
+        "max": 1558
+      },
+      "outlierThreshold": 1055,
+      "outlierCount": 1,
+      "growth": {
+        "oldAvg": 312,
+        "newAvg": 1079,
+        "trendMultiple": 3.46,
+        "rising": true
+      },
+      "cadencePerWeek": 2.7,
+      "dateRange": {
+        "from": "2026-05-28",
+        "to": "2026-06-15"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "cold",
+          2
+        ],
+        [
+          "clients",
+          2
+        ],
+        [
+          "time",
+          2
+        ],
+        [
+          "sell",
+          2
+        ],
+        [
+          "months",
+          1
+        ],
+        [
+          "ago",
+          1
+        ],
+        [
+          "dming",
+          1
+        ],
+        [
+          "strangers",
+          1
+        ],
+        [
+          "today",
+          1
+        ],
+        [
+          "mrr",
+          1
+        ],
+        [
+          "contractors",
+          1
+        ],
+        [
+          "single",
+          1
+        ],
+        [
+          "biggest",
+          1
+        ],
+        [
+          "lever",
+          1
+        ],
+        [
+          "saying",
+          1
+        ],
+        [
+          "anyone",
+          1
+        ],
+        [
+          "outside",
+          1
+        ],
+        [
+          "niche",
+          1
+        ],
+        [
+          "here's",
+          1
+        ],
+        [
+          "breakdown",
+          1
+        ],
+        [
+          "raised",
+          1
+        ],
+        [
+          "prices",
+          1
+        ]
+      ],
+      "topicMix": [
+        {
+          "topic": "Agency Growth & Ops",
+          "posts": 2,
+          "pct": 29,
+          "avgEngagement": 990,
+          "color": "var(--positive)"
+        },
+        {
+          "topic": "Cold Outreach",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 376,
+          "color": "var(--blue)"
+        },
+        {
+          "topic": "AI Agents & Automation",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 489,
+          "color": "var(--accent-strong)"
+        },
+        {
+          "topic": "Offers & Positioning",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 599,
+          "color": "var(--amber)"
+        },
+        {
+          "topic": "Sales & Closing",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 334,
+          "color": "var(--red)"
+        },
+        {
+          "topic": "Personal Brand & Content",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 290,
+          "color": "var(--text-faint, #888)"
+        }
+      ],
+      "hooks": [
+        {
+          "hook": "18 months ago: cold DMing strangers, $0.",
+          "total": 1558,
+          "isOutlier": true
+        },
+        {
+          "hook": "I raised prices 3x in a year and closed MORE deals.",
+          "total": 599,
+          "isOutlier": false
+        },
+        {
+          "hook": "I don't sell 'AI automation.' I sell '2 reviewer-days a week back.' Nobody buys the tech. They buy the time.",
+          "total": 489,
+          "isOutlier": false
+        },
+        {
+          "hook": "Your first hire shouldn't be a salesperson. It should be whoever frees up YOUR selling time.",
+          "total": 422,
+          "isOutlier": false
+        },
+        {
+          "hook": "Cold outreach that works in 2026 looks like a research report with an ask at the end, not a pitch.",
+          "total": 376,
+          "isOutlier": false
+        },
+        {
+          "hook": "Stop discounting to close. Add a deadline instead. Scarcity closes; desperation repels.",
+          "total": 334,
+          "isOutlier": false
+        },
+        {
+          "hook": "Posting my numbers publicly got me 3 inbound clients. Transparency is a distribution strategy.",
+          "total": 290,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "id": "leo_pipelines-1",
+          "url": "https://x.com/leo_pipelines/status/190000000000000013",
+          "type": "thread",
+          "isOriginal": true,
+          "isThread": true,
+          "date": "2026-06-15",
+          "ts": 1781524800000,
+          "content": "18 months ago: cold DMing strangers, $0.\nToday: $40k MRR, 6 clients, 2 contractors.\n\nThe single biggest lever? Saying no to anyone outside my niche. Here's the breakdown 🧵",
+          "likes": 980,
+          "replies": 88,
+          "reposts": 130,
+          "bookmarks": 360,
+          "views": 71000,
+          "total": 1558,
+          "topic": "Agency Growth & Ops",
+          "isOutlier": true
+        },
+        {
+          "id": "leo_pipelines-2",
+          "url": "https://x.com/leo_pipelines/status/190000000000000020",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-12",
+          "ts": 1781265600000,
+          "content": "I raised prices 3x in a year and closed MORE deals.\n\nCheap signals 'risky' to a serious buyer. Price is positioning.",
+          "likes": 430,
+          "replies": 40,
+          "reposts": 33,
+          "bookmarks": 96,
+          "views": 29000,
+          "total": 599,
+          "topic": "Offers & Positioning",
+          "isOutlier": false
+        },
+        {
+          "id": "leo_pipelines-4",
+          "url": "https://x.com/leo_pipelines/status/190000000000000034",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-08",
+          "ts": 1780920000000,
+          "content": "I don't sell 'AI automation.' I sell '2 reviewer-days a week back.' Nobody buys the tech. They buy the time.",
+          "likes": 360,
+          "replies": 31,
+          "reposts": 26,
+          "bookmarks": 72,
+          "views": 24000,
+          "total": 489,
+          "topic": "AI Agents & Automation",
+          "isOutlier": false
+        },
+        {
+          "id": "leo_pipelines-3",
+          "url": "https://x.com/leo_pipelines/status/190000000000000027",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-10",
+          "ts": 1781092800000,
+          "content": "Your first hire shouldn't be a salesperson. It should be whoever frees up YOUR selling time.",
+          "likes": 310,
+          "replies": 28,
+          "reposts": 20,
+          "bookmarks": 64,
+          "views": 21000,
+          "total": 422,
+          "topic": "Agency Growth & Ops",
+          "isOutlier": false
+        },
+        {
+          "id": "leo_pipelines-5",
+          "url": "https://x.com/leo_pipelines/status/190000000000000041",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-05",
+          "ts": 1780660800000,
+          "content": "Cold outreach that works in 2026 looks like a research report with an ask at the end, not a pitch.",
+          "likes": 280,
+          "replies": 24,
+          "reposts": 17,
+          "bookmarks": 55,
+          "views": 18000,
+          "total": 376,
+          "topic": "Cold Outreach",
+          "isOutlier": false
+        }
+      ]
+    },
+    {
+      "slug": "deepwork_dan",
+      "handle": "@deepwork_dan",
+      "name": "Dan Whitfield",
+      "bio": "Automating the boring parts of sales so humans do the human parts. Practical AI, no hype.",
+      "profileUrl": "https://x.com/deepwork_dan",
+      "followers": 9800,
+      "verified": false,
+      "postsCollected": 7,
+      "originalCount": 7,
+      "repostCount": 0,
+      "engagement": {
+        "median": 320,
+        "mean": 399,
+        "max": 850
+      },
+      "outlierThreshold": 800,
+      "outlierCount": 1,
+      "growth": {
+        "oldAvg": 291,
+        "newAvg": 642,
+        "trendMultiple": 2.21,
+        "rising": true
+      },
+      "cadencePerWeek": 3.1,
+      "dateRange": {
+        "from": "2026-05-29",
+        "to": "2026-06-14"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "every",
+          2
+        ],
+        [
+          "reply",
+          2
+        ],
+        [
+          "client",
+          2
+        ],
+        [
+          "you'll",
+          2
+        ],
+        [
+          "boring",
+          1
+        ],
+        [
+          "win",
+          1
+        ],
+        [
+          "nobody",
+          1
+        ],
+        [
+          "tweets",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "reads",
+          1
+        ],
+        [
+          "routes",
+          1
+        ],
+        [
+          "interested",
+          1
+        ],
+        [
+          "now",
+          1
+        ],
+        [
+          "accuracy",
+          1
+        ],
+        [
+          "saved",
+          1
+        ],
+        [
+          "hours",
+          1
+        ],
+        [
+          "week",
+          1
+        ],
+        [
+          "unsexy",
+          1
+        ],
+        [
+          "huge",
+          1
+        ],
+        [
+          "automate",
+          1
+        ],
+        [
+          "broken",
+          1
+        ],
+        [
+          "process",
+          1
+        ]
+      ],
+      "topicMix": [
+        {
+          "topic": "AI Agents & Automation",
+          "posts": 3,
+          "pct": 43,
+          "avgEngagement": 515,
+          "color": "var(--accent-strong)"
+        },
+        {
+          "topic": "Cold Outreach",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 348,
+          "color": "var(--blue)"
+        },
+        {
+          "topic": "Agency Growth & Ops",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 304,
+          "color": "var(--positive)"
+        },
+        {
+          "topic": "Offers & Positioning",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 320,
+          "color": "var(--amber)"
+        },
+        {
+          "topic": "Sales & Closing",
+          "posts": 1,
+          "pct": 14,
+          "avgEngagement": 276,
+          "color": "var(--red)"
+        }
+      ],
+      "hooks": [
+        {
+          "hook": "The boring AI win nobody tweets about: an agent that reads every reply and routes it (interested / not now / not me) with 96% accuracy.",
+          "total": 850,
+          "isOutlier": true
+        },
+        {
+          "hook": "Don't automate a broken process. You'll just get to the wrong answer faster.",
+          "total": 434,
+          "isOutlier": false
+        },
+        {
+          "hook": "If you can't measure reply rate by sequence step, you're not running outbound. You're guessing in public.",
+          "total": 348,
+          "isOutlier": false
+        },
+        {
+          "hook": "Productized offer test: can a new client buy it without a call? If not, you have a service, not a product.",
+          "total": 320,
+          "isOutlier": false
+        },
+        {
+          "hook": "Capacity is the silent killer. Sign 2 clients you can't deliver for and you'll lose 4 to churn.",
+          "total": 304,
+          "isOutlier": false
+        },
+        {
+          "hook": "A 'maybe' is a 'no' with better manners. Chase the fast no; it's a gift.",
+          "total": 276,
+          "isOutlier": false
+        },
+        {
+          "hook": "Every 'autonomous agent' demo hides a human fixing it off-camera. Build for the checkpoint, not the magic.",
+          "total": 262,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "id": "deepwork_dan-1",
+          "url": "https://x.com/deepwork_dan/status/190000000000000012",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-14",
+          "ts": 1781438400000,
+          "content": "The boring AI win nobody tweets about: an agent that reads every reply and routes it (interested / not now / not me) with 96% accuracy.\n\nSaved my client 6 hours a week. Unsexy. Huge.",
+          "likes": 540,
+          "replies": 50,
+          "reposts": 70,
+          "bookmarks": 190,
+          "views": 38000,
+          "total": 850,
+          "topic": "AI Agents & Automation",
+          "isOutlier": true
+        },
+        {
+          "id": "deepwork_dan-2",
+          "url": "https://x.com/deepwork_dan/status/190000000000000019",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-11",
+          "ts": 1781179200000,
+          "content": "Don't automate a broken process. You'll just get to the wrong answer faster.",
+          "likes": 320,
+          "replies": 28,
+          "reposts": 22,
+          "bookmarks": 64,
+          "views": 21000,
+          "total": 434,
+          "topic": "AI Agents & Automation",
+          "isOutlier": false
+        },
+        {
+          "id": "deepwork_dan-3",
+          "url": "https://x.com/deepwork_dan/status/190000000000000026",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-09",
+          "ts": 1781006400000,
+          "content": "If you can't measure reply rate by sequence step, you're not running outbound. You're guessing in public.",
+          "likes": 260,
+          "replies": 22,
+          "reposts": 16,
+          "bookmarks": 50,
+          "views": 17000,
+          "total": 348,
+          "topic": "Cold Outreach",
+          "isOutlier": false
+        },
+        {
+          "id": "deepwork_dan-6",
+          "url": "https://x.com/deepwork_dan/status/190000000000000047",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-01",
+          "ts": 1780315200000,
+          "content": "Productized offer test: can a new client buy it without a call? If not, you have a service, not a product.",
+          "likes": 240,
+          "replies": 20,
+          "reposts": 14,
+          "bookmarks": 46,
+          "views": 16000,
+          "total": 320,
+          "topic": "Offers & Positioning",
+          "isOutlier": false
+        },
+        {
+          "id": "deepwork_dan-4",
+          "url": "https://x.com/deepwork_dan/status/190000000000000033",
+          "type": "tweet",
+          "isOriginal": true,
+          "isThread": false,
+          "date": "2026-06-07",
+          "ts": 1780833600000,
+          "content": "Capacity is the silent killer. Sign 2 clients you can't deliver for and you'll lose 4 to churn.",
+          "likes": 230,
+          "replies": 19,
+          "reposts": 13,
+          "bookmarks": 42,
+          "views": 15000,
+          "total": 304,
+          "topic": "Agency Growth & Ops",
+          "isOutlier": false
+        }
+      ]
+    }
+  ]
+}

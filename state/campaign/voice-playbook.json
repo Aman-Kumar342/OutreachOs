@@ -1,0 +1,341 @@
+{
+  "generatedAt": "2026-06-20",
+  "sourceAgent": "outreachos-heart-campaign (20-agent workflow)",
+  "note": "Emotional-resonance foundation mined from real LinkedIn/X/Reddit swipe + analysis data, then synthesized into a pain-to-emotion map per ICP tier. Internal strategy asset, not buyer-facing.",
+  "platformMining": [
+    {
+      "platform": "linkedin",
+      "emotionalTriggers": [
+        {
+          "trigger": "Relief: my best people stop drowning in robot work",
+          "whyItWorks": "The top contrarian posts all hit the same nerve: a small team or one person outproducing a bloated one (#22 'best marketing teams in 2026 are 3 people. Not 12.'; #24 'replaced a $14,500/month content team'). For T2 ops buyers the real ache is watching skilled staff burn hours on intake, CRM cleanup, and claims review. Naming that drowning and the relief of getting people back lands harder than any feature.",
+          "evidence": "swipe #22 'Not 12. Not an agency. Not a content factory.' and #24 'Most founders hire four people to keep content moving.' Maps to proof-arcadia-claims (~2 reviewer-days/week recovered, review time down 60%)."
+        },
+        {
+          "trigger": "Fear of looking incompetent to leadership when things slip",
+          "whyItWorks": "Contrarian 'most companies do X wrong' framing (archetype guidance: 'sets up the writer as the corrective') works because it taps the buyer's private fear that they are the one doing it wrong. For an ops manager, the deeper fear is a dropped claim or a missed renewal landing on their desk in front of the VP. Mirror the specific failure, not a generic 'inefficiency.'",
+          "evidence": "swipe #4 'Most companies do not have an image generation problem. They have a brand memory problem' reframes the real failure. byArchetype shows contrarian = 15 of 57 outliers, the second-largest pattern."
+        },
+        {
+          "trigger": "Founder fear that the thing that won the round breaks in public",
+          "whyItWorks": "T3 emotional core is raising money then watching the demo fail under real users. Proof-number posts dominate (16 of 57) because a concrete before/after number quiets that panic better than reassurance. A real P95 number reads as 'someone has actually stabilized this before.'",
+          "evidence": "swipe proof-number is the highest-credibility archetype ('closest to our outcome-led position'). Maps to proof-saas-rebuild (P95 4.2s to 380ms at 3x data volume) and proof-founding-eng (shipping resumed in 2 weeks, 0 critical incidents)."
+        },
+        {
+          "trigger": "Pride in the business plus fear of dropped customers (T1)",
+          "whyItWorks": "Local owners do not respond to ROI math, they respond to the sting of a missed call that was a real customer who booked with someone else. Personal-story and command archetypes ('grabs the right reader by the collar') work here. Since T1 has no proof number, the emotion has to carry the post: name the exact 6pm missed call, not a stat.",
+          "evidence": "archetype 'command' guidance: 'Stop doing X / If you... grabs the right reader by the collar.' T1 note in brief: empathy/pattern-led, zero invented metrics."
+        },
+        {
+          "trigger": "Trust through admitted mess (the rescue story)",
+          "whyItWorks": "Personal-story 'builds trust and dwell time.' Outlier #1 leads with 'I started from absolute zero... making every mistake.' Buyers trust someone who describes the ugly middle (the N+1 queries, the codebase nobody understood) more than someone who only shows the win. The mess is the proof you have actually been in the room.",
+          "evidence": "swipe #1 '3 years ago Complete beginner... making every mistake.' Maps to proof-founding-eng 'codebase nobody understood' and proof-saas-rebuild 'MVP buckling under load, N+1 queries.'"
+        }
+      ],
+      "hookFormulas": [
+        {
+          "name": "Real-Number Before/After",
+          "template": "[Painful starting metric] -> [shipped result]. [One line on what we did, not a rewrite].",
+          "example": "Manual claims review took 5+ days. After we built the intake and triage agent, review time dropped 60% and the team got back about 2 reviewer-days a week. Not a rip-and-replace. We added a human checkpoint and an AMS360 write-back, and left the reviewers in charge of the calls that matter."
+        },
+        {
+          "name": "Diagnosed-Mistake Contrarian",
+          "template": "Most [ICP] think they have a [surface] problem. They have a [real] problem. Here is the part we fixed.",
+          "example": "Most insurance ops teams think they have a staffing problem. They have an intake problem. The good people are fine. They are just hand-keying the same FNOL fields the system already knows. That is the part we automate, with a checkpoint so a human still signs off."
+        },
+        {
+          "name": "Drowning-Team Relief",
+          "template": "Your best [role] is spending [hours] on [robot work]. That is the thing to take off their plate first.",
+          "example": "Your best front-desk person is spending most of the morning re-typing intake forms and chasing schedules. On one healthcare build, moving that to a doc-processing and scheduling agent cut intake processing time 70% and pulled no-shows down 18%. They got their mornings back. You stopped losing slots."
+        },
+        {
+          "name": "Stuck-Founder Question",
+          "template": "Why does [the exact thing a founder is Googling] right after [trigger event]? Here is the production fix.",
+          "example": "Why does the MVP that won your seed round fall over the week real users show up? Usually it is not the idea. It is N+1 queries and no connection pooling. On one post-seed rebuild we took P95 page load from 4.2s to 380ms at 3x the data, without a rewrite."
+        },
+        {
+          "name": "Quiet-Command (T1, no metric)",
+          "template": "If you [own a local biz] and [specific painful moment], read this. [The fix, plainly].",
+          "example": "If you run a service business and a call comes in at 6pm while you are on a job, right now that call goes nowhere and that customer books with the next guy. That is the gap to close first. A simple intake-and-follow-up flow that catches the call, texts them back, and keeps the lead warm until you can call."
+        },
+        {
+          "name": "Rescue Story (mess to shipped)",
+          "template": "[Honest mess]. [What we found]. [What shipped]. [The quiet result].",
+          "example": "A team lost their only developer and inherited a codebase nobody understood. We did not rewrite it. We mapped it, stabilized it, and wrote the handoff docs. Shipping resumed in 2 weeks, and there were 0 critical incidents after. Sometimes the job is just making it legible again."
+        }
+      ],
+      "openers": [
+        "Lead with the painful number from a real build: 'Manual claims review took 5+ days.'",
+        "Name the surface belief, then flip it: 'Most ops teams think this is a staffing problem.'",
+        "Put the buyer's best person in the first line: 'Your best front-desk hire is re-typing intake forms.'",
+        "Ask the exact question they are Googling at 11pm: 'Why does our MVP fall over after launch?'",
+        "Open mid-mess for T1, no metric: 'A call comes in at 6pm while you are on a job. Right now it goes nowhere.'",
+        "Admit the ugly start of a rescue: 'They lost their only developer and nobody understood the code.'",
+        "State the cost of the status quo in their words: 'A dropped renewal lands on your desk, in front of the VP.'"
+      ],
+      "doNots": [
+        "No fake 'I replaced a $500K team with $1,100/month' flexes. Our numbers are real and specific to one client; never inflate or round up for reach (swipe #5, #12 read as guru theater).",
+        "No banned hype words anywhere: 10x, guaranteed, guaranteed ROI, revolutionary, seamless, transformation, game-changer, cutting-edge, unlock, supercharge, effortless.",
+        "No 'NEVER worry about X again' / 'EXPOSED' / 'gurus don't want you to know' framing (swipe #12, #16). It signals info-product, not delivery.",
+        "No 'death-of / RIP / bye bye office jobs' takes (swipe #20) unless a workflow was literally retired for a client. Reads as hype and ages in weeks.",
+        "No em dashes. Use periods or commas.",
+        "No invented metrics. If a segment (T1 local owner) has no proof number, go empathy and pattern only. Never borrow a T2/T3 number to dress up a T1 post.",
+        "No fake scarcity. Our real scarcity is honest (8-client cap, 2 onboarding slots a month, 1 used this month). State it plainly or not at all.",
+        "No emojis, no thread emoji, no bold-unicode gimmick fonts (swipe #5, #24 lean on these). They read as engagement-bait on a delivery brand.",
+        "No stacking five metrics in one post (swipe #1 'Bobby... Celia... Sebo...'). One idea, one outcome per post.",
+        "No naming-and-shaming a tool or competitor for reach. Frame around the problem we removed, not a hot take."
+      ]
+    },
+    {
+      "platform": "x",
+      "emotionalTriggers": [
+        {
+          "trigger": "Relief from a specific drowning task (your best person stops doing robot work)",
+          "whyItWorks": "Buyers do not feel abstract efficiency. They feel the dread of one named, repetitive task eating their week. Naming the exact task and the hours it returns lets them exhale. The data shows 'boring win' framing outperforms flashy claims because it mirrors real pain instead of selling magic.",
+          "evidence": "x-swipe-file rank 7 @deepwork_dan: 'The boring AI win nobody tweets about... routes every reply... Saved my client 6 hours a week. Unsexy. Huge.' (2.7x median). Twitter swipe @searchbrat 'People don't understand how broken Ireland's health service is' (66.8x) lands on lived, specific pain not stats."
+        },
+        {
+          "trigger": "Fear of looking incompetent to leadership when something slips",
+          "whyItWorks": "For T2 ops managers, the real fear is not the backlog itself. It is the moment a claim or intake falls through and their VP asks why. Content that names the dropped customer or the slipped renewal hits the status fear under the workflow fear. Honest, non-hype framing reads as someone who actually sat in their chair.",
+          "evidence": "x-swipe contrarian @gtm_jordan: 'the actual reason your cold email dies... 14% spam rate. Fix deliverability first.' (5.9x) works by naming the embarrassing real cause behind a visible failure, the same shape as 'looking incompetent.'"
+        },
+        {
+          "trigger": "Pride in the business they built (T1 owner)",
+          "whyItWorks": "Local owners do not buy software. They protect a thing they are proud of. The fear that powers them is a missed call becoming a lost regular and a bad review. Speak to the pride and the dropped customer, never to a fake metric, because T1 has no defensible number and any invented one breaks trust instantly.",
+          "evidence": "Twitter swipe @levelsio personal posts ('My first real investment exit', post office story, 13x median) show owner-voice pride and small human truths outperform polished pitches. Confirms human specificity beats hype for owner buyers."
+        },
+        {
+          "trigger": "Terror that the thing that won the round breaks in public (T3 founder)",
+          "whyItWorks": "Post-raise founders carry a private fear: the demo that closed investors cannot survive real users, and it will fail where everyone can see. Naming that exact moment (P95 crawling at 3x volume, the lost-only-developer codebase) makes them feel understood, not sold to.",
+          "evidence": "x-swipe teardown @aarav_builds (9.2x, top entry): 'I replaced our entire lead-enrichment stack... $1,900/mo -> $140/mo. Here's the exact architecture.' Builders reward the honest before/after of a system under real load, the same anxiety T3 feels about scale breaking publicly."
+        },
+        {
+          "trigger": "Validation of a belief they already hold but rarely hear stated",
+          "whyItWorks": "Contrarian flips feel like relief because they say the quiet thing out loud (volume is dead, timing wins). The audience feels seen and smart for already suspecting it. This earns the read without manipulation when the counter-claim is backed by a defensible mechanism.",
+          "evidence": "x-swipe @maya_signals (4.4x): 'Volume is dead. Timing is everything.' and @gtm_jordan 'Everyone obsesses over the subject line' (5.9x). Both flip a held belief and outperform creator median."
+        },
+        {
+          "trigger": "Curiosity gap from a concrete, almost-too-specific number",
+          "whyItWorks": "A precise number (60% review-time cut, 2 reviewer-days/week back, 4.2s to 380ms) reads as a receipt, not a brag. Round hype numbers feel fake. Oddly specific real numbers stop the scroll because they imply a true story behind them.",
+          "evidence": "x-swipe @sales_sasha 'Booked 14 meetings last week with a 4-line email' (4.7x) and @gtm_jordan 'Reply rate went from 4% to 11%' (4.2x). Specific non-round numbers consistently rank as proof-drops."
+        }
+      ],
+      "hookFormulas": [
+        {
+          "name": "The Boring Win",
+          "template": "The unsexy [function] win nobody posts about: [agent/system] that [specific repetitive task]. [Real outcome in hours or days]. [Honest two-word verdict].",
+          "example": "The unsexy insurance win nobody posts about: an intake agent that triages claims and writes back to AMS360, with a human checkpoint before anything closes. Cut review time 60 percent. Gave one carrier back about two reviewer-days a week. Quiet. Real."
+        },
+        {
+          "name": "Old Stack to New Number",
+          "template": "[What the old way cost in time or money]. [What it costs now]. Here's the exact setup, including where a human still signs off. 🧵",
+          "example": "Manual claims review took 5-plus days. After we built the triage agent it runs in a fraction of that, with a reviewer approving every close. Here's the architecture, checkpoint by checkpoint. 🧵"
+        },
+        {
+          "name": "Belief Flip",
+          "template": "Everyone obsesses over [shiny thing]. The actual reason [bad outcome happens]: [unglamorous root cause]. Fix [root cause] first. [Shiny thing] is the last 10 percent.",
+          "example": "Everyone wants the AI that answers customers. The actual reason your front desk is drowning: intake and scheduling get retyped by hand into the EHR. Fix the handoff first. The chatbot is the last 10 percent."
+        },
+        {
+          "name": "Receipt Hook",
+          "template": "[Specific real outcome with a non-round number] for a [tier of client]. No [vanity thing]. Just [the simple mechanism]. That's it.",
+          "example": "Front-desk intake processing time down 70 percent for a multi-location clinic. No rip-and-replace. Just a doc-processing agent that hands clean records to the EHR. That's it."
+        },
+        {
+          "name": "Two-Week Resume",
+          "template": "[Client] lost [the person/thing they depended on]. [The quiet panic]. We [mapped, stabilized, documented]. [What resumed and by when], [what did not break].",
+          "example": "A post-seed team lost their only developer and nobody understood the codebase. We mapped it, stabilized it, and wrote the handoff. Shipping resumed in 2 weeks. Zero critical incidents after."
+        },
+        {
+          "name": "Ranked Signals",
+          "template": "[Things that actually matter for outcome X], ranked: 1) [...] 2) [...] 3) [...]. [One-line contrarian close].",
+          "example": "Where AI actually pays back for a 20-to-50 person SMB, ranked: 1) claims and FNOL intake 2) document abstraction 3) renewal nudges 4) CRM hygiene. Start where your best people are doing robot work."
+        }
+      ],
+      "openers": [
+        "The unsexy [industry] win nobody posts about:",
+        "Manual [task] took [real timeframe].",
+        "Everyone obsesses over [shiny thing]. Meanwhile the real reason [bad outcome]:",
+        "[Client type] lost [the person/system they depended on].",
+        "[Non-round real number] for a [client tier]. No [vanity thing].",
+        "Your best [role] spends their week on work a system should do.",
+        "Here's the part of the [process] we kept a human in:",
+        "Not every [industry] is a fit for this. Here's who is.",
+        "[Old number] to [new number] at [real condition]. One change.",
+        "Where AI actually pays back for [buyer], ranked:"
+      ],
+      "doNots": [
+        "No round hype numbers or banned words (10x, guaranteed, revolutionary, seamless, transformation, game-changer, unlock, supercharge, effortless). Round brag numbers read as fake; the swipe winners used oddly specific ones like 14 meetings, 4% to 11%, 60%.",
+        "No 'I replaced my $400K team with AI' theatrics. Those posts (aryanxmahajan, 43.9x) trade on shock and read as engagement-bait to a skeptical ops buyer. Use real client numbers from proof facts only.",
+        "No comment-gated DMs ('comment GTM and I'll send it', rom1trs/gtmskool style). It reads as growth-hack cringe and breaks our no-link-drop, genuine-help posture.",
+        "Never invent a metric. T1 local-owner content must be pure empathy and pattern, zero numbers, because there is no defensible T1 proof number.",
+        "No em dashes anywhere. Use periods or commas.",
+        "No 'hope this finds you well' or 'quick question' filler openers. The swipe file explicitly mocks these (sales_sasha).",
+        "No fake scarcity. Our real scarcity (8-client cap, 2 onboarding slots a month, 1 used) is usable only stated honestly, never inflated.",
+        "No emojis except a single thread emoji on an actual X thread.",
+        "Do not hide the human checkpoint. Builders reward the honest 'a reviewer signs off' line; pretending it is fully autonomous reads as overselling.",
+        "No vague 'AI for business' abstraction. Name one task, one buyer, one outcome per post. Multi-claim posts dilute the feel."
+      ]
+    },
+    {
+      "platform": "reddit",
+      "emotionalTriggers": [
+        {
+          "trigger": "Quiet competence anxiety: their best people are drowning in robot work and it makes them look incompetent upward",
+          "whyItWorks": "Reddit upvotes posts that name a private shame people feel but rarely say out loud. The pain phrases in the data are not feature requests, they are confessions of overwhelm. Naming the exact drowning feeling earns trust before any pitch, which is the only thing that survives on Reddit.",
+          "evidence": "Verbatim demand signals: r/insurance 'CSRs spend half the day on manual data entry', r/sales 'spending 3 hours a day logging activity', r/Accounting '10-person firm drowning in manual entry', r/smallbusiness 'drowning in manual data entry'. Maps to T2 emotional core."
+        },
+        {
+          "trigger": "Post-raise terror: the demo that won the money cannot survive real users in public",
+          "whyItWorks": "Founders attach identity and reputation to the thing they shipped. The fear is public failure in front of investors and customers at the same moment. Posts that mirror that exact dread get high comment counts because founders pile on with their own war stories.",
+          "evidence": "r/SaaS 'our MVP was built to validate and now collapses under load' and 'need to rebuild before we raise'; r/startups 'we raised seed but the codebase can't scale'; r/ycombinator 'funded and need to ship but engineering is bottlenecked'. Maps to T3 / proof-saas-rebuild."
+        },
+        {
+          "trigger": "Abandonment and being stuck with a mess someone else made",
+          "whyItWorks": "There is real grief and panic when the one person who understood the system leaves, or an outsourced build arrives broken. It is fear plus self-blame for having trusted the wrong help. Mirroring it without judgement is disarming.",
+          "evidence": "r/Entrepreneur 'my dev quit and I'm stuck' and 'hired a Fiverr dev now it's a mess'; r/SaaS 'lost our only developer'; r/startups 'our CTO just left'; r/vibecoding 'looking for a dev to take over what Claude built'. Maps to proof-founding-eng."
+        },
+        {
+          "trigger": "Pride in the business plus fear of dropped customers (owner-operator)",
+          "whyItWorks": "Local owners do not see themselves as a 'pain point', they see a business they built. The fear that lands is a missed call becoming a lost customer and a bad review, which feels personal, not operational. Empathy beats metrics here because there is no number that quantifies the pride.",
+          "evidence": "r/smallbusiness outlier 'What's the best site to buy Google reviews?' (x9.7 median, 10k upvotes) shows owners' raw anxiety about reputation; r/marketing 'Two small businesses and two ways of asking reviews' (x2.7). Maps to T1, which has no proof number, so this stays empathy-led."
+        },
+        {
+          "trigger": "Tried-the-easy-thing-and-it-broke frustration",
+          "whyItWorks": "People reach for Zapier, Bubble, a no-code app first. When it breaks at volume they feel both relief that the problem is real and embarrassment that the cheap fix failed. A post that validates 'the duct tape was the right first move, it just hit its ceiling' respects their intelligence instead of mocking it.",
+          "evidence": "r/automation 'our Zaps keep breaking and we lost data'; r/smallbusiness 'tried Zapier but couldn't get it working'; r/nocode 'Bubble is too slow at scale'; r/SaaS 'everything is held together with duct tape'."
+        },
+        {
+          "trigger": "Honesty as relief: someone finally admitting the hype is fake",
+          "whyItWorks": "The single highest-trust move on these subs is a practitioner saying the demos lie and the real work is ugly. It signals you have actually shipped, not just sold. Reddit rewards the person willing to break the sales-pitch spell.",
+          "evidence": "Outlier r/AI_Agents 'I build AI agents for a living. It's a mess out there.' (x3.2, 2479 up) body: 'what you're reading online about this stuff is mostly fantasy... Then you actually try to build one. And it gets ugly, fast.' Also r/LLMDevs 'Everything is a wrapper' (x3.4)."
+        },
+        {
+          "trigger": "The small specific number that makes a result feel real, not bragged",
+          "whyItWorks": "Concrete, oddly-specific outcomes read as true; round hype reads as fake. The winning result posts lead with a believable before/after, not a superlative. This is why our proof facts must be used exactly and never rounded up.",
+          "evidence": "Outlier r/automation 'Accidentally killed 90% of a finance team's manual work with a weekend AI hack' (x3.6, demand signal) body: 'from spending half a day every day on manual entry to like 20 minutes a week'. Specific and self-deprecating, not boastful."
+        }
+      ],
+      "hookFormulas": [
+        {
+          "name": "The Ugly Truth",
+          "template": "I [do X] for a living. [Blunt admission that the common belief is wrong].",
+          "example": "I build AI agents for insurance and healthcare teams for a living. Most of what gets sold as 'AI' would fall over the first week it touched a real ACORD form. The boring part is where it actually works."
+        },
+        {
+          "name": "Drowning Mirror",
+          "template": "[Specific role] spends [specific chunk of their day] on [manual task]. Here is what we did about it.",
+          "example": "A claims team was spending five-plus days on manual review before anything moved. We added a triage step with a human checkpoint and review time dropped about 60 percent. That gave them back roughly two reviewer-days a week."
+        },
+        {
+          "name": "It Survived Real Users",
+          "template": "The [build] that [won the moment] could not handle [real load]. What we changed.",
+          "example": "The MVP that helped a team raise their seed started buckling under real traffic. N plus one queries everywhere. We hardened it instead of rewriting it. P95 page load went from 4.2 seconds to 380 milliseconds at three times the data."
+        },
+        {
+          "name": "Stuck With The Mess",
+          "template": "[The person who understood it] left. [The state you are now in]. Here is how we got unstuck.",
+          "example": "A founder lost their only developer and inherited a codebase nobody could read. We mapped it, stabilized it, and documented a clean handoff. Shipping resumed in two weeks with zero critical incidents after."
+        },
+        {
+          "name": "The Honest Before/After",
+          "template": "[Team] went from [specific painful old state] to [specific new state]. No magic, here is the boring how.",
+          "example": "A front desk went from buried in scheduling and intake to processing it 70 percent faster, with no-shows down 18 percent. The how was a document-processing and scheduling agent that hands clean data to the EHR. Not glamorous, just less typing."
+        },
+        {
+          "name": "Good Fit / Not A Fit",
+          "template": "This helps if [honest qualifier]. It does not help if [honest disqualifier]. Saying so up front.",
+          "example": "This is a good fit if your team is re-keying the same fields out of PDFs all day and a human still needs to sign off. It is not a fit if your volume is low enough that a checklist already works. I run an AI delivery agency, so I will tell you which one you are before you spend anything."
+        },
+        {
+          "name": "The Duct Tape Ceiling",
+          "template": "[Cheap tool] was the right first move. Here is the exact point it stops working.",
+          "example": "Zapier was the right call when you had ten of these a day. The moment volume spikes and a silent failure loses data, you have outgrown it. That is usually when a small custom build pays for itself, not before."
+        }
+      ],
+      "openers": [
+        "I run an AI delivery agency, so take this with that grain of salt, but here is what actually happened.",
+        "A claims team was losing five-plus days before a single review moved.",
+        "The MVP that won the round started falling over the week real users showed up.",
+        "Their best CSR was spending half her day re-keying data out of PDFs.",
+        "Honest version: most of what gets sold as an 'AI agent' would break the first week it touched your real systems.",
+        "Their dev quit and left a codebase nobody could read. Sound familiar?",
+        "This is the part nobody puts in the demo video.",
+        "Tried Zapier, it broke at volume, lost some data. You are not doing it wrong, you just hit the ceiling.",
+        "Not a flex, the result was kind of boring: they went from half a day of manual entry to about twenty minutes a week.",
+        "Quick gut check before you spend a dollar: here is who this actually helps and who it does not."
+      ],
+      "doNots": [
+        "No em dashes anywhere. Use periods or commas only.",
+        "Do not use banned hype words: 10x, guaranteed, revolutionary, seamless, transformation, game-changer, cutting-edge, unlock, supercharge, effortless. Reddit treats these as instant spam tells.",
+        "Never invent a metric. Only the six proof facts may be cited, and never rounded up or dramatized. For T1 owner-operators use zero numbers, stay empathy-led.",
+        "Do not link-drop or pitch in the first lines. Disclose you run an agency early and lead with genuine help, or the thread will bury you.",
+        "No emojis on Reddit. The winning posts that used them were owners venting, not agencies selling. It reads as try-hard from a vendor.",
+        "Do not round results into superlatives. The data shows oddly-specific numbers (380ms, 18 percent, two reviewer-days) outperform big bragged claims. Keep them exact.",
+        "Do not talk down to people who tried no-code first. Validate the duct tape as the right first move, then explain the ceiling. Mocking it kills trust.",
+        "Do not lead with the technology or 'we use AI agents'. Lead with the problem or the result and reveal the how after. One idea per post.",
+        "Do not fake scarcity. If you mention slots, use the real numbers: 8 active-client cap, 2 onboarding slots a month, 1 already used this month. Never inflate them.",
+        "Do not write a wall of confident sales copy. The trust-winning posts admit the work is messy and ugly. Sounding too polished reads as fake on these subs.",
+        "Do not paste the same post across subreddits. The buyer language differs by vertical (ACORD and renewals in r/insurance, N plus one and load in r/SaaS). Match their exact words."
+      ]
+    }
+  ],
+  "playbook": {
+    "resonancePrinciples": [
+      "Lead with the buyer's drowning task or the shipped result, never with 'we use AI agents.' One idea, one outcome per post. Reveal the how (the human checkpoint, the queue, the EHR handoff) only after the pain or result has landed.",
+      "Mirror the buyer's exact words from where they actually talk. Say 'hand-keying the same FNOL fields' not 'inefficiency,' 're-typing intake forms' not 'manual processes,' 'the codebase nobody understood' not 'tech debt.' Specific language is the proof you have sat in their chair.",
+      "Name the status fear under the workflow fear. The ops manager is not afraid of the backlog, they are afraid of the dropped claim landing on their desk in front of the VP. The founder is not afraid of slow code, they are afraid it breaks in public where investors watch. Write to the second fear.",
+      "Only cite the six proof facts, and never round or dramatize. Oddly specific numbers (60%, 4.2s to 380ms, ~2 reviewer-days a week, no-shows down 18%) read as receipts. Round hype numbers read as fake. If a number is not in proof facts, it does not go in the post.",
+      "For T1 owner-operators, write with zero numbers. There is no defensible T1 metric, so the emotion carries the post: name the exact 6pm missed call that booked with the next guy, not a borrowed T2 stat. Empathy and pattern only.",
+      "Keep the human in frame. Always show the reviewer who signs off, the checkpoint before anything closes. Builders and ops buyers reward the honest 'a human still makes the call' line. Pretending it is fully autonomous reads as overselling.",
+      "Admit the ugly middle. The rescue stories that build trust open mid-mess (lost their only developer, MVP buckling under load, held together with duct tape). The mess is the proof you have actually been in the room, not just selling the win.",
+      "Validate the cheap first attempt before naming its ceiling. Zapier, Bubble, and a no-code app were the right first move at low volume. Respect that, then explain the exact point it broke. Mocking the duct tape kills trust.",
+      "Use 'good fit / not a fit' framing to earn the read. Telling someone honestly who this does not help (low volume where a checklist already works) makes the 'who it does help' believable. Disqualifying yourself is the most credible thing you can do.",
+      "On Reddit, disclose you run an AI delivery agency early and lead with genuine help, never a link-drop. Match the vertical's exact words per sub (ACORD and renewals in r/insurance, N+1 and load in r/SaaS). Never paste one post across subs.",
+      "Strip every banned tell: no em dashes, no hype words (10x, guaranteed, revolutionary, seamless, transformation, game-changer, unlock, supercharge, effortless), no 'NEVER worry again' or 'gurus don't want you to know,' no fake scarcity. Our real scarcity (8-client cap, 2 onboarding slots a month, 1 used) is stated plainly or not at all.",
+      "One outcome, one buyer, one task per post. Stacking five metrics or 'AI for business' abstraction dilutes the feeling. The thing that touches the heart is the single named task their best person should stop doing."
+    ],
+    "painToEmotion": [
+      {
+        "tier": "T1",
+        "icp": "Local owner-operator (1-20 person dental, HVAC, home services, salon). Buyer is the owner.",
+        "surfacePain": "Missed calls, no follow-up, bad reviews. A call comes in at 6pm while the owner is on a job and it goes nowhere.",
+        "deeperFeeling": "Pride in the business they built colliding with the private fear that a missed call was a real customer who just booked with the next guy, and the next thing is a bad review with their name on it. It feels personal, not operational. Plus the grind of having no time to fix it.",
+        "reliefWeSell": "The quiet relief that no real customer slips away unseen. The call gets caught, the lead stays warm, and the owner can stay on the job knowing the business has their back. They protect the thing they are proud of.",
+        "messageAngle": "Open mid-moment with the exact painful scene, zero numbers: 'A call comes in at 6pm while you are on a job. Right now it goes nowhere, and that customer books with the next guy.' Then the plain fix: a simple intake-and-follow-up flow that catches the call, texts them back, and keeps the lead warm until you can call. Empathy and pattern only, never a borrowed metric."
+      },
+      {
+        "tier": "T2",
+        "icp": "Mid-market multi-location SMB (insurance, healthcare, legal, brokerage), 20-50 person. Buyer is ops manager or VP.",
+        "surfacePain": "CRM hygiene, document abstraction, claims/FNOL intake, renewals. Their best people spend hours hand-keying fields the system already knows.",
+        "deeperFeeling": "Watching skilled staff drown in robot work, plus the sharper fear of looking incompetent upward: a dropped claim or a missed renewal landing on their desk while the VP asks why. The shame is private. They suspect they are the one doing it wrong.",
+        "reliefWeSell": "Their best people get their week back and stop drowning in re-keying. Nothing slips silently because a human still signs off on the calls that matter. They look on top of it to leadership instead of one error away from a hard conversation.",
+        "messageAngle": "Either put their best person in the first line ('Your best CSR is spending half her day re-keying data out of PDFs') or flip the surface belief ('Most ops teams think this is a staffing problem. They have an intake problem'). Then ground it in a real proof fact: manual claims review took 5+ days, we built intake and triage with an AMS360 write-back and a human checkpoint, review time dropped 60% and the team got back about 2 reviewer-days a week. Show the checkpoint."
+      },
+      {
+        "tier": "T3",
+        "icp": "D2C $1M-$50M or post-seed scaling SaaS. Buyer is founder or head of growth.",
+        "surfacePain": "MVP straining post-raise, support deflection, weak post-purchase retention, lost the only builder who understood the codebase.",
+        "deeperFeeling": "Raised the money and now terrified it breaks in public. The demo that won the round cannot survive real users, and it will fail where investors and customers can both see. With the lost builder there is real grief and self-blame for having trusted the wrong help or one fragile person.",
+        "reliefWeSell": "The thing that won the round actually holds under real load, in public, where it counts. Someone has stabilized this before and it shows in a real P95 number. Shipping resumes, the panic quiets, and they stop bracing for the failure that everyone would see.",
+        "messageAngle": "Ask the exact question they are Googling at 11pm ('Why does the MVP that won your seed round fall over the week real users show up?') or open mid-mess ('A team lost their only developer and inherited a codebase nobody understood'). Quiet the panic with a real receipt: P95 page load 4.2s to 380ms at 3x data volume, hardened not rewritten; or shipping resumed in 2 weeks with 0 critical incidents after. One number, one outcome."
+      }
+    ],
+    "universalHookKit": [
+      "Manual claims review took 5+ days before a single file moved.",
+      "Your best CSR is spending half her day re-keying the same fields the system already knows.",
+      "Most ops teams think this is a staffing problem. They have an intake problem.",
+      "The MVP that won your seed round starts falling over the week real users show up.",
+      "A team lost their only developer and inherited a codebase nobody could read. Sound familiar?",
+      "A call comes in at 6pm while you are on a job. Right now it goes nowhere, and that customer books with the next guy.",
+      "The unsexy insurance win nobody posts about: an intake agent that triages claims, with a human checkpoint before anything closes.",
+      "Everyone wants the AI that answers customers. Meanwhile your front desk is re-typing intake into the EHR by hand.",
+      "Tried Zapier, it broke at volume, lost some data. You are not doing it wrong, you just hit the ceiling.",
+      "Honest version: most of what gets sold as an 'AI agent' would break the first week it touched your real ACORD forms.",
+      "Maintenance requests keep getting lost in an email thread until something becomes an emergency.",
+      "I run an AI delivery agency, so take this with that grain of salt, but here is what actually happened on a real build.",
+      "This is a good fit if your team re-keys the same fields out of PDFs all day and a human still has to sign off. It is not a fit if a checklist already works.",
+      "We did not rewrite it. We mapped it, stabilized it, and wrote the handoff."
+    ]
+  }
+}

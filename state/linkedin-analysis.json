@@ -1,0 +1,3613 @@
+{
+  "generatedAt": "2026-06-15",
+  "source": "apify harvestapi~linkedin-profile-posts",
+  "totalPosts": 450,
+  "creatorCount": 14,
+  "costUsd": 0.84,
+  "note": "Verbatim posts. Outlier = original post beating 2.5x that creator's own median engagement. Engagement = likes+comments+shares.",
+  "skipped": [
+    {
+      "slug": "lasse-flagstad",
+      "reason": "reshare-only feed, no original posts captured in window",
+      "postsCollected": 30
+    }
+  ],
+  "creators": [
+    {
+      "slug": "gisenberg",
+      "name": "Greg Isenberg",
+      "headline": "CEO of Late Checkout, a portfolio of AI native companies",
+      "profileUrl": "https://www.linkedin.com/in/gisenberg/",
+      "website": "http://gregisenberg.com/30startupideas",
+      "postsCollected": 30,
+      "originalCount": 28,
+      "repostCount": 2,
+      "engagement": {
+        "median": 598,
+        "mean": 690,
+        "max": 2027
+      },
+      "outlierThreshold": 1495,
+      "outlierCount": 1,
+      "growth": {
+        "oldAvg": 671,
+        "newAvg": 801,
+        "trendMultiple": 1.19,
+        "rising": false
+      },
+      "cadencePerWeek": 1.8,
+      "dateRange": {
+        "from": "2026-02-26T22:34:16.522Z",
+        "to": "2026-06-13T12:33:36.498Z"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "agent",
+          60
+        ],
+        [
+          "build",
+          44
+        ],
+        [
+          "agents",
+          42
+        ],
+        [
+          "biggest",
+          41
+        ],
+        [
+          "now",
+          38
+        ],
+        [
+          "people",
+          34
+        ],
+        [
+          "every",
+          29
+        ],
+        [
+          "right",
+          24
+        ],
+        [
+          "startup",
+          23
+        ],
+        [
+          "ideas",
+          20
+        ],
+        [
+          "model",
+          19
+        ],
+        [
+          "new",
+          19
+        ],
+        [
+          "company",
+          17
+        ],
+        [
+          "use",
+          17
+        ],
+        [
+          "that's",
+          16
+        ],
+        [
+          "next",
+          16
+        ],
+        [
+          "saas",
+          16
+        ],
+        [
+          "companies",
+          15
+        ],
+        [
+          "models",
+          14
+        ],
+        [
+          "actually",
+          14
+        ],
+        [
+          "years",
+          13
+        ],
+        [
+          "product",
+          13
+        ],
+        [
+          "per",
+          13
+        ],
+        [
+          "still",
+          12
+        ],
+        [
+          "runs",
+          12
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "reminder",
+          "total": 2027,
+          "isOutlier": true
+        },
+        {
+          "hook": "i found a github repo that lets you spin up an ai agency with ai employees",
+          "total": 1274,
+          "isOutlier": false
+        },
+        {
+          "hook": "4000 people laid off today at Block (almost half the company) and the reason is AI",
+          "total": 1221,
+          "isOutlier": false
+        },
+        {
+          "hook": "I just got back from SF and I FEEL INSPIRED. I spent 5 days with frontier AI model teams and 3 billionaires. My takeaways:",
+          "total": 1123,
+          "isOutlier": false
+        },
+        {
+          "hook": "The takeaway from Fable 5 being BANNED by the government: GET GOOD AT LOCAL MODELS SO YOU HAVE 100% CONTROL.",
+          "total": 1116,
+          "isOutlier": false
+        },
+        {
+          "hook": "There’s $1T up for grabs for agent-first startups and this window is WIDE open. Probably 10,000+ niches.",
+          "total": 1047,
+          "isOutlier": false
+        },
+        {
+          "hook": "I don't know why more people aren't buying dead SaaS companies and turning them into AI agent companies.",
+          "total": 871,
+          "isOutlier": false
+        },
+        {
+          "hook": "You know what fires me up?",
+          "total": 811,
+          "isOutlier": false
+        },
+        {
+          "hook": "build startups for agents because over the next 10 years, you'll have a market of billions of customers (agents) with millions of wallets that want to use your ",
+          "total": 748,
+          "isOutlier": false
+        },
+        {
+          "hook": "POV: April 2026",
+          "total": 708,
+          "isOutlier": false
+        },
+        {
+          "hook": "My 10+ observations on the greatest opportunities in AI agents right now:",
+          "total": 675,
+          "isOutlier": false
+        },
+        {
+          "hook": "The 36 BIGGEST startup opportunities right now",
+          "total": 674,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/gisenberg_reminder-activity-7462869692035092480-9_zO",
+          "date": "2026-05-20T14:19:47.995Z",
+          "likes": 1841,
+          "comments": 113,
+          "shares": 73,
+          "total": 2027,
+          "isOutlier": true,
+          "content": "reminder"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/gisenberg_i-found-a-github-repo-that-lets-you-spin-activity-7436773518337269760-SABV",
+          "date": "2026-03-09T14:02:55.342Z",
+          "likes": 1003,
+          "comments": 203,
+          "shares": 68,
+          "total": 1274,
+          "isOutlier": false,
+          "content": "i found a github repo that lets you spin up an ai agency with ai employees\n\nengineers, designers, growth marketers, product managers\n\neach role runs as its own agent and they coordinate to ship ideas\n\n10k+ stars in under 7 days\n\n1. engineering (7 agents)\nfrontend, backend, mobile, ai, devops, prototyping, senior development\n\n2. design (7)\nui/ux, research, architecture, branding, visual storytelling, image generation\n\n3. marketing (8)\ngrowth hacking, content, twitter, tiktok, instagram, reddit, app store\n\n4. product (3)\nsprint prioritization, trend research, feedback synthesis\n\n5. project management (5)\nproduction, coordination, operations, experimentation\n\n6. testing (7)\nqa, performance analysis, api testing, quality verification\n\n7. support (6)\ncustomer service, analytics, finance, legal, executive reporting\n\n8. spatial computing (6)\nxr, visionos, webxr, metal, vision pro\n\n9. specialized (6)\nmulti agent orchestration, data analytics, sales, distribution\n\nwhat i like about this approach is the framing\n\ninstead of one big ai agent trying to do everything, you structure it more like a company. specialized agents, clear responsibilities, workflows between them\n\nim curious to see what this actually feels like in practice and if its any good (do your own research)\n\nbut as always will share what i learn in public on LI, X, IG and my pod the startup ideas podcast\n\none thing is for certain and it reminds me\n\nthe future belongs to those who tinker with software like this"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/gisenberg_4000-people-laid-off-today-at-block-almost-activity-7432915938011885568-vRcp",
+          "date": "2026-02-26T22:34:16.522Z",
+          "likes": 838,
+          "comments": 299,
+          "shares": 84,
+          "total": 1221,
+          "isOutlier": false,
+          "content": "4000 people laid off today at Block (almost half the company) and the reason is AI\n\n“we're already seeing that the intelligence tools we’re creating and using, paired with smaller and flatter teams, are enabling a new way of working which fundamentally changes what it means to build and run a company. and that's accelerating rapidly” - jack dorsey\n\nthis is unfortunate yet just the beginning. hundreds of thousands if not millions will lose their jobs.\n\nNew jobs will be created and many will become entrepreneurs and build ai native businesses\n\nsend this to a friend\n\nnote: i've noticed in uptick on http://ideabrowser.com of people looking for startup, ideas trends who've been recently laid off"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/gisenberg_i-just-got-back-from-sf-and-i-feel-inspired-activity-7465065565976715264-NjGz",
+          "date": "2026-05-26T15:45:25.140Z",
+          "likes": 915,
+          "comments": 168,
+          "shares": 40,
+          "total": 1123,
+          "isOutlier": false,
+          "content": "I just got back from SF and I FEEL INSPIRED. I spent 5 days with frontier AI model teams and 3 billionaires. My takeaways:\n\n1. I had lunch with 3 billionaires. All of them are buying SaaS companies and rebuilding them agent-first. They were deeply inspired by Bending Spoons and Ryan Cohen's eBay deal. Buy the company, cut the headcount, rebuild the tech, add agents, add features, make more valuable experience, raise prices.\n\n2. The frontier model companies are hungry for usage data from the field. They can see API calls and token counts. They can't see the actual workflows. If you're deep in a niche using these models in ways the model companies haven't seen, that understanding is incredibly valuable.\n\n3. Consumer AI is massively underbuilt. Every billboard in SF is either B2B inference infrastructure or vertical agent companies. The entire city is optimized for enterprise. \n\n4. MCP came up in literally every conversation. The companies exposing their product as MCP endpoints are getting pulled into deals they never pitched for. The ones that aren't are becoming invisible to agents. This is the new SEO.\n\n5. Not uncommon for hot seed rounds to be $25-50  million valuations. I saw a Series A at $450 million\n\n6. If I had a dollar every time someone mentioned \"forward-deployed engineer\" this trip I could have funded a seed round. It's the hottest role in SF right now. The person who sits between the agent and the customer, making sure everything actually works.\n\n7. The mood around open source shifted. A year ago it felt like open source was chasing the frontier models. Now founders are telling me Gemma and DeepSeek are good enough for 80% of what they need at a fraction of the cost. \n\n8. Voice agents came up more than I expected. Multiple founders told me voice is the interface for the next billion users. The billion people who will never type a prompt will absolutely talk to one.\n\n9. The Obsidian community in SF is weirdly intense. Multiple founders showed me their vaults unprompted. Like showing someone your home gym. It's a flex now. \n\n10. I spoke to a lot of fast-growing startups, VCs and frontier models who are hiring content creators right now. \n\n11. The restaurant scene in SF is actually better than it's been in years. Founders are going out more. Alcohol is out, not surprisingly. \n\n12. The coworking spaces in SF are half empty but the coffee shops are packed. People want to be around people. I had a few startup ideas here....\n\n13. Walking around the Mission I noticed something: the street-level businesses, the taquerias, the barbershops, the laundromats, none of them use any AI at all. \n\n14. Met a few people who carry two phones now. One for personal. One that's basically an agent terminal running Telegram or iMessage connections to their agent fleet.\n\nWe're 12-18 months into a shift that will take 15 years to play out. \n\nWhat an incredible time to be building.\n\nNote: find ideas to build in this AI age on ideabrowser.com"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/gisenberg_the-takeaway-from-fable-5-being-banned-by-activity-7471540276814188544-kPqA",
+          "date": "2026-06-13T12:33:36.498Z",
+          "likes": 858,
+          "comments": 190,
+          "shares": 68,
+          "total": 1116,
+          "isOutlier": false,
+          "content": "The takeaway from Fable 5 being BANNED by the government: GET GOOD AT LOCAL MODELS SO YOU HAVE 100% CONTROL. \n\nMy entire weekend was going to be building my craziest ideas with Fable 5. That's now cancelled.\n\nSo instead of building with Fable this weekend, I've decided I'll go deep on local models:\n\n1. Start with the runtime. Download Ollama or LM Studio first. This is the thing that actually runs models on your machine. \n\n2. Match the model to your hardware. A model's size is measured in billions of parameters (7B, 32B, 70B). Bigger is smarter but needs more memory. Rule of thumb: a 7B model runs on almost any laptop, a 32B needs a good Mac with 32GB+ RAM, a 70B needs serious hardware like a DGX Spark or a maxed-out Mac Studio.\n\n3. Know which model for which job. Qwen 3 is the best all-around choice for most tasks. DeepSeek for reasoning and coding. Gemma 4 when you need something tiny that runs on a phone. Llama when you want the biggest community and the most fine-tunes.\n\n4. Quantization. You can shrink a model to run on weaker hardware with barely any quality loss. Look for versions labeled Q4 or Q5. This is how a model that \"needs\" a server runs on your laptop. Learning this one concept changes everything.\n\n5. Connect it to your agent. Point Hermes or your agent stack at a local model.\n\n6. Context window is your real constraint locally. Cloud models give you huge context for free. Local models make you pay for it in memory. A bigger context window eats RAM fast. Keep your sessions tight and your prompts lean or your machine chokes.\n\n7. Learn to give local models tools. A smaller local model with web search, file access, and code execution beats a giant model with none. The capability gap closes fast when you wire up the right tools. The model is the engine but the tools are the wheels.\n\n8. Fine-tuning is more accessible than you think. You don't need this on day one, but know it exists. You can take an open model and train it on your own data so it gets good at your specific domain. \n\nI'll do a breakdown today on the The Startup Ideas Podcast. Look out for that ep. \n\nThe lesson from this ban is basically don't build your entire workflow on something that can disappear with a single letter. Own part of your stack. Local models are insurance.\n\nIt reminds me when people realized they don't own social media accounts. And then you saw people build email lists etc. \n\nI remember running a startup and my biggest traffic source was organic FB. All of a sudden, algo changed, and I lost 99% of my traffic.\n\nSame sorta moment (but bigger) for AI.\n\nThis is a wake up call.\n\nNote: if you're looking for validated startup ideas to build with AI, ideabrowser.com"
+        }
+      ]
+    },
+    {
+      "slug": "nateherkelman",
+      "name": "Nate Herk",
+      "headline": "Scale Without Increasing Headcount | Founder & CEO @ Uppit AI",
+      "profileUrl": "https://www.linkedin.com/in/nateherkelman/",
+      "website": null,
+      "postsCollected": 30,
+      "originalCount": 26,
+      "repostCount": 4,
+      "engagement": {
+        "median": 333,
+        "mean": 393,
+        "max": 1930
+      },
+      "outlierThreshold": 833,
+      "outlierCount": 1,
+      "growth": {
+        "oldAvg": 369,
+        "newAvg": 539,
+        "trendMultiple": 1.46,
+        "rising": true
+      },
+      "cadencePerWeek": 7.6,
+      "dateRange": {
+        "from": "2026-05-22T16:40:54.277Z",
+        "to": "2026-06-15T12:54:57.111Z"
+      },
+      "topHashtags": [
+        [
+          "1",
+          1
+        ],
+        [
+          "6",
+          1
+        ]
+      ],
+      "topWords": [
+        [
+          "actually",
+          46
+        ],
+        [
+          "claude",
+          40
+        ],
+        [
+          "model",
+          39
+        ],
+        [
+          "every",
+          36
+        ],
+        [
+          "video",
+          35
+        ],
+        [
+          "people",
+          28
+        ],
+        [
+          "isn't",
+          26
+        ],
+        [
+          "full",
+          25
+        ],
+        [
+          "all",
+          24
+        ],
+        [
+          "that's",
+          24
+        ],
+        [
+          "through",
+          24
+        ],
+        [
+          "code",
+          24
+        ],
+        [
+          "back",
+          24
+        ],
+        [
+          "now",
+          23
+        ],
+        [
+          "day",
+          22
+        ],
+        [
+          "real",
+          21
+        ],
+        [
+          "dropped",
+          21
+        ],
+        [
+          "use",
+          21
+        ],
+        [
+          "think",
+          21
+        ],
+        [
+          "right",
+          21
+        ],
+        [
+          "business",
+          20
+        ],
+        [
+          "better",
+          20
+        ],
+        [
+          "context",
+          20
+        ],
+        [
+          "agent",
+          20
+        ],
+        [
+          "youtube",
+          20
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "Claude Fable 5 Made This Entire Video By Itself.",
+          "total": 1930,
+          "isOutlier": true
+        },
+        {
+          "hook": "I Turned Claude Fable Into The Ultimate Second Brain",
+          "total": 765,
+          "isOutlier": false
+        },
+        {
+          "hook": "The Skill That 10x’d My Claude Code Projects",
+          "total": 600,
+          "isOutlier": false
+        },
+        {
+          "hook": "I Turned Claude Opus 4.8 Into My Entire AI Operating System",
+          "total": 592,
+          "isOutlier": false
+        },
+        {
+          "hook": "Every single person following AI right now is overwhelmed. Including me.",
+          "total": 556,
+          "isOutlier": false
+        },
+        {
+          "hook": "The real problem with AI slop.",
+          "total": 456,
+          "isOutlier": false
+        },
+        {
+          "hook": "Opus 4.8 Just Dropped. Here's How To Actually Use It.",
+          "total": 424,
+          "isOutlier": false
+        },
+        {
+          "hook": "\"AI consultant\" is one of the hottest titles in business right now.",
+          "total": 410,
+          "isOutlier": false
+        },
+        {
+          "hook": "How to Build Claude Subagents Better Than 99% of People",
+          "total": 386,
+          "isOutlier": false
+        },
+        {
+          "hook": "AGI Is Already Here, And Anthropic Just Proved It",
+          "total": 381,
+          "isOutlier": false
+        },
+        {
+          "hook": "AI Automation Society just hit 400,000 members.",
+          "total": 376,
+          "isOutlier": false
+        },
+        {
+          "hook": "The AI Offer You Can Sell Tomorrow",
+          "total": 365,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/nateherkelman_claude-fable-5-made-this-entire-video-by-activity-7471296246926815232-_f3m",
+          "date": "2026-06-12T20:23:55.239Z",
+          "likes": 1605,
+          "comments": 224,
+          "shares": 101,
+          "total": 1930,
+          "isOutlier": true,
+          "content": "Claude Fable 5 Made This Entire Video By Itself.\n\nI opened Claude, gave it one goal, went to the gym, and came back to a finished video.\n\nThe video I came back to was not filmed.\n→ The avatar is AI (HeyGen Avatar 5)\n→ The voice is an ElevenLabs clone of mine\n→ The script was written by Claude\n\nI didn't see a single frame while it was being made.\n\nOne prompt in, a fully edited YouTube video out the other side. Even all the sound effects.\n\nThe whole thing took about an hour and roughly 380k tokens. It spun up a dynamic workflow of subagents to verify the frames, so it ate up almost half of my $200/mo max plan.\n\nI just dropped a short YouTube video showing you the finished result and breaking down exactly how it got made.\n\nTwo honest caveats.\n\nCopying my exact prompt won't give you the same result because I've got HyperFrames skills already built into my setup.\n\nAnd you don't actually need Fable for this. Now that I've built the style once, I could probably rebuild it with Sonnet.\n\nThe model matters less than the system you wrap around it.\n\nLink to the full video is in the comments 👇"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/nateherkelman_i-turned-claude-fable-into-the-ultimate-second-activity-7470336076985925632-NnwQ",
+          "date": "2026-06-10T04:48:32.886Z",
+          "likes": 662,
+          "comments": 61,
+          "shares": 42,
+          "total": 765,
+          "isOutlier": false,
+          "content": "I Turned Claude Fable Into The Ultimate Second Brain\n\nI've been building my AI operating system for months. It's a system I keep improving every single day.\n\nWhen Fable dropped, I spent the whole day seeing how it slots into what I already built.\n\nThe way I think about all of this comes down to four Cs, and you take them in order.\n\n1️⃣ Context\n→ Who you are, your business, your goals.\n→ This is your routing tree. Your Claude.md is the router that points the agent to your rules, references, skills, and projects.\n\n2️⃣ Connections\n→ Can your second brain reach live data, not just static notes?\n→ ClickUp, email, your P&L, your calendar. The stuff that changes constantly.\n\n3️⃣ Capabilities\n→ Now that it has context and connections, what can it actually do?\n→ Skills, agents, automations. A skill doesn't have to be a 10-step workflow. It can just be a prompt you keep reusing.\n\n4️⃣ Cadence\n→ Things running while you sleep.\n→ You earn this last, because you have to prove your skills are battle tested first.\n\nThe first two are your second brain. The last two are your AI OS.\n\nThe biggest unlock isn't the model. It's the mindset shift.\n\nAn OS doesn't start with architecture. It starts with a default.\n\nClose the tabs and default to doing the work inside your AI OS, and you start building up context, memory, and preferences that compound.\n\nOne more thing that took the pressure off me completely.\n\nAt the end of the day, all of this is just folders and files.\n\nSo who cares if you switch to Codex tomorrow, or back to Sonnet? Every coding agent can use it. You're not building a Claude Code AI OS, you're building your own personal operating system.\n\nI just dropped a YouTube video walking through exactly how mine is set up, how I keep improving it, and the usage tips I use to get more out of it.\n\nLink to the full video is in the comments 👇"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/nateherkelman_the-skill-that-10xd-my-claude-code-projects-activity-7468361496398528512-QmZ-",
+          "date": "2026-06-04T18:02:16.188Z",
+          "likes": 516,
+          "comments": 44,
+          "shares": 40,
+          "total": 600,
+          "isOutlier": false,
+          "content": "The Skill That 10x’d My Claude Code Projects\n\nEveryone using Claude Opus 4.8 has the same model.\n\nWhat actually makes your outputs sound like you is the context you add on top.\n\nThe problem is extraction.\n\nGetting everything from your brain into the system so your projects can actually use it.\n\nA 5-minute brain dump is never enough. It's never good enough.\n\nSo I started using a skill called grill-me. It was originally built by Matt Pocock, and the original was so simple:\n\n→ Interview me relentlessly until we reach a shared understanding.\n→ Walk down each branch of the design tree, resolving dependencies one by one.\n→ For each question, give your recommended answer.\n→ Ask one question at a time.\n\nThat's it. A reminder that a skill doesn't have to be complicated automation. Sometimes it's just a prompt you don't want to type every time.\n\nThen I made one change that I think makes it way better.\n\nI worked in checkpointing after every single question.\n\nHere's how my version works:\n1️⃣ It creates a brainstorms folder at the root of your project.\n2️⃣ It drops in a markdown doc and grills you, one question at a time.\n3️⃣ After every answer, it writes back to the doc. Key decisions, the full Q&A log, open flags to go chase down.\n4️⃣ It keeps looping until there are no gaps left.\n\nThe reason this matters comes down to iteration speed.\n\nThe old way: you brain dump, build a skill, land around 70% on the first try, then grind through 10 to 30 iterations to get to 95%.\n\nThe Grill Me way: you spend extra time up front, and you start at 90% on iteration one.\n\nStill not perfect. You'll keep refining as your business evolves. But you get there a lot faster.\n\n\"If I had six hours to chop down a tree, I'd spend the first four sharpening the axe.\"\n\nI just dropped a short YouTube video walking through the whole skill, including a live grill session on applying AI internally.\n\nYou can grab my version of the skill in my free Skool community too.\n\nLink to the full video is in the comments 👇"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/nateherkelman_i-turned-claude-opus-48-into-my-entire-ai-activity-7466137031941804032-ZRAS",
+          "date": "2026-05-29T14:43:02.533Z",
+          "likes": 521,
+          "comments": 42,
+          "shares": 29,
+          "total": 592,
+          "isOutlier": false,
+          "content": "I Turned Claude Opus 4.8 Into My Entire AI Operating System\n\nEveryone has access to the same models.\n\nSo the model isn't the moat. Your context is.\n\nI turned Opus 4.8 into a full AI Operating System that runs my businesses, holds every transcript, post, and meeting note, and replaces the constant tab switching between tools.\n\nHere's the framework I built it on. Four C's:\n\n1️⃣ Context\n→ Your AIOS should know your business cold\n→ Open a fresh session, ask \"what does this business do and who works here,\" and it should answer\n\n2️⃣ Connections\n→ What can it actually touch\n→ ClickUp, Gmail, Slack, YouTube, Drive, QuickBooks, your local files\n→ Stop copy-pasting context in\n\n3️⃣ Capabilities\n→ How you actually do the work\n→ Skills, instruction files, your frameworks baked in\n→ This is where it stops feeling generic\n\n4️⃣ Cadence\n→ Things that happen while your laptop is closed\n→ Each layer only works if the one above it is solid\n\nI just dropped a 28 minute YouTube walkthrough showing how I organize all of this, the skills I use daily, and the GitHub repo you can clone as a starter AIOS.\n\nOne thing I want to flag in here:\n\n→ Instructions are not the same as capabilities.\n\nTelling an agent \"never send emails\" is not the same as not putting the email key on its keyring. One of those is a wish. The other is a guardrail.\n\nSo treat agent autonomy like teaching a kid to ride a bike. You walk alongside it first. You hold the handle. You take your hands off slowly. Trust gets earned phase by phase.\n\nLink to the full video is in the comments 👇"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/nateherkelman_every-single-person-following-ai-right-now-activity-7465481388687958017-AyVA",
+          "date": "2026-05-27T19:17:45.000Z",
+          "likes": 452,
+          "comments": 75,
+          "shares": 29,
+          "total": 556,
+          "isOutlier": false,
+          "content": "Every single person following AI right now is overwhelmed. Including me.\n\nI make videos about this stuff for a living and I still feel the pressure.\n\nNew model drops. New framework. New feature update. It feels like every single day.\n\nBut after hearing my community members bringing up \"AI overwhelm\" week after week, I realized this:\n\n→ There's a HUGE difference between knowing the \"what\" and knowing the \"how.\"\n\nStaying aware does not mean testing everything.\n\nMost new tools and features only need the \"what.\" You see the title. You understand what it does. You move on.\n\nThe \"how\" is reserved for the stuff that solves a problem you actually have right now.\n\nSo when something new drops, I ask myself one question:\n\nDoes this solve a specific pain point I'm currently dealing with?\n\nIf yes, I test it in a real scenario. I test it against something that actually matters to me. \n\nIf no, I save the link. I mentally file it away. And I keep walking.\n\nBecause here's the thing. Your north star is probably very different from mine.\n\nPart of my job is to experiment, form opinions, and share what I think is useful. So naturally I test a lot of stuff.\n\nBut if your north star is building a business or getting better at your craft, then every shiny new tool might just be a distraction.\n\nThe number one mistake I see people make is they try to learn everything. They watch every video. They test every tool. They jump to the next thing before the last thing even had a chance to work.\n\nAnd if I've contributed to your overwhelm with my daily uploads, I apologize. hehe.\n\nBut a lot of people think that this ties directly into how you measure your day.\n\nProductivity is not how many hours you worked. It's how many meaningful outputs you created that actually moved the needle towards your north star.\n\nSomeone can work 12 hours one day and feel insanely productive, but they were just watching tutorials and playing around with new tools.\n\nMeanwhile someone else sits down for 5 hours, ships the one thing that actually matters, and makes more progress.\n\nThe difference is the filter. One person is reacting to everything. The other person knows their north star and only reaches for what moves them closer to it.\n\nSo the next time you feel overwhelmed by all the new stuff, ask yourself:\n\nDoes this solve a problem I have today? If not, it's good to know about. Not good to go learn right now.\n\nNot everything needs the \"how.\" Most things just need the \"what.\""
+        }
+      ]
+    },
+    {
+      "slug": "ericlay-virio",
+      "name": "Eric Lay",
+      "headline": "CEO @ Virio | Content that Drives Pipeline | AI GTM",
+      "profileUrl": "https://www.linkedin.com/in/ericlay-virio/",
+      "website": "https://www.virio.ai/contact",
+      "postsCollected": 30,
+      "originalCount": 23,
+      "repostCount": 7,
+      "engagement": {
+        "median": 218,
+        "mean": 259,
+        "max": 853
+      },
+      "outlierThreshold": 545,
+      "outlierCount": 2,
+      "growth": {
+        "oldAvg": 381,
+        "newAvg": 218,
+        "trendMultiple": 0.57,
+        "rising": false
+      },
+      "cadencePerWeek": 2.8,
+      "dateRange": {
+        "from": "2026-04-14T23:43:02.871Z",
+        "to": "2026-06-11T14:57:30.920Z"
+      },
+      "topHashtags": [
+        [
+          "1",
+          1
+        ]
+      ],
+      "topWords": [
+        [
+          "gtm",
+          42
+        ],
+        [
+          "content",
+          39
+        ],
+        [
+          "team",
+          38
+        ],
+        [
+          "every",
+          27
+        ],
+        [
+          "company",
+          25
+        ],
+        [
+          "companies",
+          24
+        ],
+        [
+          "people",
+          21
+        ],
+        [
+          "now",
+          18
+        ],
+        [
+          "virio",
+          18
+        ],
+        [
+          "data",
+          18
+        ],
+        [
+          "outbound",
+          17
+        ],
+        [
+          "pipeline",
+          16
+        ],
+        [
+          "linkedin",
+          16
+        ],
+        [
+          "revenue",
+          16
+        ],
+        [
+          "building",
+          16
+        ],
+        [
+          "valley",
+          16
+        ],
+        [
+          "founder",
+          15
+        ],
+        [
+          "icp",
+          14
+        ],
+        [
+          "clay",
+          14
+        ],
+        [
+          "month",
+          13
+        ],
+        [
+          "through",
+          13
+        ],
+        [
+          "first",
+          12
+        ],
+        [
+          "former",
+          12
+        ],
+        [
+          "strategy",
+          12
+        ],
+        [
+          "months",
+          12
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "Silicon Valley is cool. But have you seen what's happening in London?",
+          "total": 853,
+          "isOutlier": true
+        },
+        {
+          "hook": "Anthropic just posted a $310K/year GTM Strategy & Operations role. The company building what many call the best AI available right now. Searching for a human to",
+          "total": 636,
+          "isOutlier": true
+        },
+        {
+          "hook": "BREAKING: A 4-month-old AI company just raised $500M at a $4B valuation.",
+          "total": 533,
+          "isOutlier": false
+        },
+        {
+          "hook": "BREAKING: A 4-month-old AI company just raised $500M at a $4B valuation.",
+          "total": 533,
+          "isOutlier": false
+        },
+        {
+          "hook": "My LinkedIn tells you I'm the CEO of Virio (a company adding >$1M ARR/month) and a former top 30 League of Legends player.",
+          "total": 344,
+          "isOutlier": false
+        },
+        {
+          "hook": "A one-person team at Valley generates $1M in pipeline every month.     Here's how ↓",
+          "total": 313,
+          "isOutlier": false
+        },
+        {
+          "hook": "I've spent 150+ hours building outbound systems inside Claude Code.",
+          "total": 270,
+          "isOutlier": false
+        },
+        {
+          "hook": "HUGE shoutout to the team for a record-breaking March! 🖤🎉",
+          "total": 266,
+          "isOutlier": false
+        },
+        {
+          "hook": "i never thought I'd write this post...",
+          "total": 252,
+          "isOutlier": false
+        },
+        {
+          "hook": "i never thought I'd write this post...",
+          "total": 252,
+          "isOutlier": false
+        },
+        {
+          "hook": "We're adding $1M ARR per month. Here's the exact GTM strategy I used to get here, and what I'd do again if I was starting from zero:",
+          "total": 224,
+          "isOutlier": false
+        },
+        {
+          "hook": "How you raise $100M at a $3.1B valuation is missed by 99% of GTM teams.",
+          "total": 218,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/ericlay-virio_silicon-valley-is-cool-but-have-you-seen-activity-7452017580736774144-wawm",
+          "date": "2026-04-20T15:37:23.039Z",
+          "likes": 757,
+          "comments": 62,
+          "shares": 34,
+          "total": 853,
+          "isOutlier": true,
+          "content": "Silicon Valley is cool. But have you seen what's happening in London?\n\nThe UK just announced £500m behind 7 AI startups.\n\nAnd it's not just a government grant program.\nThis is Sovereign AI, and it moves like a VC.\n\nBacked founders are getting:\n\n→ Up to 1 million GPU hours on UK national supercomputers\n→ Visa decisions in a working day + 10 free R&D visas\n→ Early government procurement contracts\n→ Right of first refusal on their next round\n\nAnd the secret weapon? \n\nThe UK is counting on keeping its founders around. \nPeople are building businesses there and choosing to stay.\nThat’s how genuine ecosystems come to life.\n\nThe first cohort:\n\n1. Callosum – Danyal Akarca & Jascha Achterberg\n2. Doubleword – Meryem Arik, Jamie Dborin (PhD) & Fergus Finn\n3. Odyssey – Oliver Cameron & Jeff Hawke\n4. twig – James Allen, Satnam Surae, PhD & Russ Tucker\n5. Prima Mente – Hannah Madan, Ravi Solanki & Jonathan Wan\n6. Cosine – Yang Li, Alistair Pullen & Sam Stenner\n7. Cursive – Olivier Henaff, Oliver Vikbladh, & Talfan Evans\n\nChaired by James Wise, headed by Joséphine Kant, and launched by Liz Kendall at Wayve's London HQ.\n\nHats off to the amazing team behind this initiative:\n\nMatthew Nairne, Joseph Supple, Pierre Nouailhetas-Baneth, Madeleine Steggall, Ivor Chipman, Thomas Wright, Monica Dahiya, William Bushby & Rob Reynolds.\n\nIf you're thinking about where to build your next AI company, look harder at London."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/ericlay-virio_anthropic-just-posted-a-310kyear-gtm-strategy-activity-7454903093604810752-pJTK",
+          "date": "2026-04-28T14:43:22.917Z",
+          "likes": 579,
+          "comments": 44,
+          "shares": 13,
+          "total": 636,
+          "isOutlier": true,
+          "content": "Anthropic just posted a $310K/year GTM Strategy & Operations role. The company building what many call the best AI available right now. Searching for a human to run go-to-market strategy. $310K/year.\n\nIf you have been paying attention to the AI space over the last 12 months, you will understand exactly why this matters:\n\nThe leading AI company recognizes that commercial strategy and executive judgment are not things their own models can replace. They are not hedging on AI, and hiring someone to synthesize data, advise executives, and drive the decisions that determine whether the technology wins in the market.\n\nDay by day, the models are getting more advanced. Research, analysis, reporting, pipeline forecasting. AI is genuinely changing how GTM teams operate.\n\nBut the person who sits across from a VP of Sales and says \"here is what the data means for your territory\" is not getting automated. You can not automate conviction, or automate the trust that makes an executive act on a recommendation.\n\nThe companies winning in 2026 are not choosing between AI and human operators. They are using AI to make each human decision sharper. Anthropic sees it. We see it too.\n\nWe are hiring for the exact same role at Virio. The person who connects data to decisions and makes sure our go-to-market engine runs at the pace we are growing.\n\nIf you are a GTM operator, a RevOps leader, someone who has driven pipeline strategy at a company that was scaling fast and needed someone to make sense of the chaos, apply below 👇"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/ericlay-virio_breaking-a-4-month-old-ai-company-just-raised-activity-7452366539703390208-1Lyz",
+          "date": "2026-04-21T14:44:01.340Z",
+          "likes": 448,
+          "comments": 68,
+          "shares": 17,
+          "total": 533,
+          "isOutlier": false,
+          "content": "BREAKING: A 4-month-old AI company just raised $500M at a $4B valuation.\n\n$200m per employee, and they haven't announced they exist yet.\n\nThe startup is called Recursive Superintelligence. Quietly incorporated in London at the end of last year, building a new kind of AI that teaches itself.\n\nHere's what we know so far:\n\n- $500M raised, led by GV (Google Ventures)\n- NVIDIA also participated\n- Round was so oversubscribed it could end up at $1B\n- Only about 20 people on the team\n- No website, product launch, or public announcement.\n- The only trace of its existence is a filing at UK Companies House\n\nWhat are they building?\n\nAI labs are still reliant on humans to train, label, and fine-tune models. Recursive is taking a completely different approach - a system that autonomously designs, tests, and improves its own architecture (no human in the loop).\n\nTheir thesis: We humans are the real bottleneck in AI, not compute or data. Remove the human speed limit, and the gap between model generations could go from 18 months to 18 hours.\n\nThe founding team reads like a recruiting raid on every major AI lab:\n\n- Tim Rocktäschel - Professor of AI at UCL, former principal scientist at Google DeepMind\n- Richard Socher - Former Chief Scientist at Salesforce\n- Josh Tobin, Jeff Clune, Tim Shi - all former OpenAI\n- Additional researchers from Google and Meta\n\nRegistered address: King's Cross, London. Ironically, in the same neighborhood as Google DeepMind, OpenAI, Meta, Wayve, and Anthropic's new 800-person office just down the road... five of the biggest AI labs in the world within walking distance, and now a stealth startup raising at $4B before publishing a website.\n\nLondon AI is paving the way after Sovereign AI's £500m fund.\n\nHuge credit to the FT team for breaking this - Tim Bradshaw, Ivan Levingston, George Hammond.\n\nYour thoughts? 🤔"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/ericlay-virio_breaking-a-4-month-old-ai-company-just-raised-activity-7452366539703390208-1Lyz",
+          "date": "2026-04-21T19:34:45.468Z",
+          "likes": 448,
+          "comments": 68,
+          "shares": 17,
+          "total": 533,
+          "isOutlier": false,
+          "content": "BREAKING: A 4-month-old AI company just raised $500M at a $4B valuation.\n\n$200m per employee, and they haven't announced they exist yet.\n\nThe startup is called Recursive Superintelligence. Quietly incorporated in London at the end of last year, building a new kind of AI that teaches itself.\n\nHere's what we know so far:\n\n- $500M raised, led by GV (Google Ventures)\n- NVIDIA also participated\n- Round was so oversubscribed it could end up at $1B\n- Only about 20 people on the team\n- No website, product launch, or public announcement.\n- The only trace of its existence is a filing at UK Companies House\n\nWhat are they building?\n\nAI labs are still reliant on humans to train, label, and fine-tune models. Recursive is taking a completely different approach - a system that autonomously designs, tests, and improves its own architecture (no human in the loop).\n\nTheir thesis: We humans are the real bottleneck in AI, not compute or data. Remove the human speed limit, and the gap between model generations could go from 18 months to 18 hours.\n\nThe founding team reads like a recruiting raid on every major AI lab:\n\n- Tim Rocktäschel - Professor of AI at UCL, former principal scientist at Google DeepMind\n- Richard Socher - Former Chief Scientist at Salesforce\n- Josh Tobin, Jeff Clune, Tim Shi - all former OpenAI\n- Additional researchers from Google and Meta\n\nRegistered address: King's Cross, London. Ironically, in the same neighborhood as Google DeepMind, OpenAI, Meta, Wayve, and Anthropic's new 800-person office just down the road... five of the biggest AI labs in the world within walking distance, and now a stealth startup raising at $4B before publishing a website.\n\nLondon AI is paving the way after Sovereign AI's £500m fund.\n\nHuge credit to the FT team for breaking this - Tim Bradshaw, Ivan Levingston, George Hammond.\n\nYour thoughts? 🤔"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/ericlay-virio_my-linkedin-tells-you-im-the-ceo-of-virio-activity-7467560153077235712-0inD",
+          "date": "2026-06-02T12:58:01.052Z",
+          "likes": 285,
+          "comments": 57,
+          "shares": 2,
+          "total": 344,
+          "isOutlier": false,
+          "content": "My LinkedIn tells you I'm the CEO of Virio (a company adding >$1M ARR/month) and a former top 30 League of Legends player.\nHere's what it doesn't tell you:\n\n> I had a class presentation in the 6th grade that ended with me crying in front of my whole class because I was deathly afraid of public speaking.\n\n> I skipped every class and failed grade 12, and I only graduated because my parents bet a new gaming laptop that I couldn't.\n\n> At 16, I ran a half mile through Toronto snow with my laptop under my arm to finish a League of Legends game.\n\n> It took my two years of losing every day to even break top 500k in League of Legends.\n\n> I used to pay $500 a month to live in a basement, eating rice with soy sauce.\n\n> I had my all-access WeWork card revoked because I got caught sleeping overnight in the phone booths.\n\n> I started 12 businesses that never broke 500k ARR before Virio took off.\n\nA LinkedIn timeline doesn't tell you the full story. What it misses are the missteps, the late nights, and the small wins along the way that made the kid who couldn't be stopped.\n\nMost founders I respect have a story like this, they just usually leave the tough parts out when they tell it."
+        }
+      ]
+    },
+    {
+      "slug": "diego-sainz-balboa",
+      "name": "Diego Sainz",
+      "headline": "Every business owner deserves to compete like a Fortune 500 — without the headcount. We build tailored AI systems that level the playing field",
+      "profileUrl": "https://www.linkedin.com/in/diego-sainz-balboa/",
+      "website": null,
+      "postsCollected": 30,
+      "originalCount": 30,
+      "repostCount": 0,
+      "engagement": {
+        "median": 161,
+        "mean": 230,
+        "max": 904
+      },
+      "outlierThreshold": 403,
+      "outlierCount": 5,
+      "growth": {
+        "oldAvg": 173,
+        "newAvg": 136,
+        "trendMultiple": 0.79,
+        "rising": false
+      },
+      "cadencePerWeek": 2.9,
+      "dateRange": {
+        "from": "2026-03-26T17:55:46.488Z",
+        "to": "2026-06-06T10:15:56.042Z"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "claude",
+          92
+        ],
+        [
+          "code",
+          39
+        ],
+        [
+          "want",
+          34
+        ],
+        [
+          "access",
+          34
+        ],
+        [
+          "post",
+          30
+        ],
+        [
+          "linkedin",
+          29
+        ],
+        [
+          "leads",
+          27
+        ],
+        [
+          "comment",
+          25
+        ],
+        [
+          "business",
+          25
+        ],
+        [
+          "now",
+          24
+        ],
+        [
+          "outreach",
+          23
+        ],
+        [
+          "use",
+          23
+        ],
+        [
+          "system",
+          22
+        ],
+        [
+          "connected",
+          21
+        ],
+        [
+          "all",
+          20
+        ],
+        [
+          "priority",
+          19
+        ],
+        [
+          "every",
+          19
+        ],
+        [
+          "lead",
+          18
+        ],
+        [
+          "built",
+          18
+        ],
+        [
+          "hours",
+          17
+        ],
+        [
+          "agent",
+          16
+        ],
+        [
+          "guide",
+          16
+        ],
+        [
+          "complete",
+          16
+        ],
+        [
+          "free",
+          15
+        ],
+        [
+          "real",
+          15
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "🚨 Anthropic just launched the cheapest lawyer in the world.",
+          "total": 904,
+          "isOutlier": true
+        },
+        {
+          "hook": "I’ve Built A Full Claude Outreach Team for LinkedIn",
+          "total": 841,
+          "isOutlier": true
+        },
+        {
+          "hook": "🚨 Bye bye office jobs",
+          "total": 450,
+          "isOutlier": true
+        },
+        {
+          "hook": "🚨 Bye bye office jobs",
+          "total": 450,
+          "isOutlier": true
+        },
+        {
+          "hook": "2025: Spent 4 hours/day to send 20 LinkedIn DMs with no results",
+          "total": 416,
+          "isOutlier": true
+        },
+        {
+          "hook": "I built a COMPLETE $10.000 LinkedIn Outreach System with Claude Code and I'm sharing the full breakdown 100% for FREE!! 🎁",
+          "total": 390,
+          "isOutlier": false
+        },
+        {
+          "hook": "I built a COMPLETE $10.000 LinkedIn Outreach System with Claude Code and I'm sharing the full breakdown 100% for FREE!! 🎁",
+          "total": 390,
+          "isOutlier": false
+        },
+        {
+          "hook": "I'm giving you my entire CLAUDE MARKETING team 100% for free!!",
+          "total": 381,
+          "isOutlier": false
+        },
+        {
+          "hook": "I created a whole CLAUDE MARKETING team for SMEs and I'm giving it to you 100% for FREE!! 🎁",
+          "total": 289,
+          "isOutlier": false
+        },
+        {
+          "hook": "Claude Security just arrived and killed ALL cybersecurity jobs",
+          "total": 282,
+          "isOutlier": false
+        },
+        {
+          "hook": "🚨 Anthropic just ended 1000+ startups with their new Claude Managed Agents",
+          "total": 241,
+          "isOutlier": false
+        },
+        {
+          "hook": "Claude Code just created me a system that generate LEADS AUTOMATICALLY every day",
+          "total": 178,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/diego-sainz-balboa_anthropic-just-launched-the-cheapest-lawyer-activity-7460259610797617152-pYcO",
+          "date": "2026-05-13T09:28:16.135Z",
+          "likes": 351,
+          "comments": 534,
+          "shares": 19,
+          "total": 904,
+          "isOutlier": true,
+          "content": "🚨 Anthropic just launched the cheapest lawyer in the world.\n\nIt's called Claude-for-Legal\n\nAnd here's what it can do:\n-Read and review contracts\n-Draft legal responses\n-Build claims tables for trials\n-Track expiration and renewal dates\n-Plug straight into your tools: Slack, DocuSign, Ironclad, Lexis+...\n\nAll of this without leaving Claude.\n\nHow it works: \n→ You install it in 60 seconds \n→ Runs inside Claude Cowork, Claude Code or your own API \n→ Open-source and 100% free\n\nWhat it covers:\n-Commercial contracts and privacy\n-Litigation and regulatory\n-AI governance\n-Legal training\n\nI prepared a complete guide on how to use it and take the most advantage from it \n\nIf you want to access it:\n1. Like the post 👍 \n2. Comment \"Claude legal\" 💬 \n\n(MUST BE CONNECTED)\nP.S.: repost for priority access"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/diego-sainz-balboa_ive-built-a-full-claude-outreach-team-for-activity-7453389810402258944-29CF",
+          "date": "2026-04-24T10:30:08.086Z",
+          "likes": 324,
+          "comments": 502,
+          "shares": 15,
+          "total": 841,
+          "isOutlier": true,
+          "content": "I’ve Built A Full Claude Outreach Team for LinkedIn\n& I’m Giving Away Free Access To You Guys!!\n\n\nLet’s be honest Claude isn’t going to do your whole outreach\nHowever, it’s an extremely valuable resource, that can help you automate several processes\n\nSo I went ahead and built a full Claude LinkedIn Outreach team using Opus 4.7\nAnd now i’m giving free access to you guys!\n\nIf you want access to My Full Claude LinkedIn Outreach team:\n1. Like this post\n2. Comment “linkedin team”\n\n(MUST BE CONNECTED)\nClick Repost if you want priority access"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/diego-sainz-balboa_bye-bye-office-jobs-anthropic-just-killed-activity-7459551355800788993-fD24",
+          "date": "2026-05-11T10:33:54.985Z",
+          "likes": 194,
+          "comments": 242,
+          "shares": 14,
+          "total": 450,
+          "isOutlier": true,
+          "content": "🚨 Bye bye office jobs\n\nAnthropic just killed them by making Claude available in all Microsoft 365 apps.\n\nYou can now use Claude inside PowerPoint, Excel, Word and Outlook.\n\nClaude can now automate, in minutes, most of the manual tasks that used to take employees 8 hours.\n\nThe best part is that context carries over from Outlook to Word to Excel to PowerPoint. Change one thing, and every open file catches up.\n\nYou can bring any document into the conversation — Claude reads it alongside your open file and references it in other apps.\n\nThis makes things 10 times easier and cheaper.\n\nSo I built a complete guide on how to install and use Claude inside these apps.\n\nIf you want to access it:\n1. Like the post 👍\n2. Comment \"claude 365\"\n\n(MUST BE CONNECTED) \nP.S.: repost for priority access"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/diego-sainz-balboa_bye-bye-office-jobs-anthropic-just-killed-ugcPost-7459551271755296769-7eAV",
+          "date": "2026-05-11T11:32:14.935Z",
+          "likes": 194,
+          "comments": 242,
+          "shares": 14,
+          "total": 450,
+          "isOutlier": true,
+          "content": "🚨 Bye bye office jobs\n\nAnthropic just killed them by making Claude available in all Microsoft 365 apps.\n\nYou can now use Claude inside PowerPoint, Excel, Word and Outlook.\n\nClaude can now automate, in minutes, most of the manual tasks that used to take employees 8 hours.\n\nThe best part is that context carries over from Outlook to Word to Excel to PowerPoint. Change one thing, and every open file catches up.\n\nYou can bring any document into the conversation — Claude reads it alongside your open file and references it in other apps.\n\nThis makes things 10 times easier and cheaper.\n\nSo I built a complete guide on how to install and use Claude inside these apps.\n\nIf you want to access it:\n1. Like the post 👍\n2. Comment \"claude 365\"\n\n(MUST BE CONNECTED) \nP.S.: repost for priority access"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/diego-sainz-balboa_2025-spent-4-hoursday-to-send-20-linkedin-activity-7457469368797425664-QFCx",
+          "date": "2026-05-05T16:40:50.602Z",
+          "likes": 122,
+          "comments": 291,
+          "shares": 3,
+          "total": 416,
+          "isOutlier": true,
+          "content": "2025: Spent 4 hours/day to send 20 LinkedIn DMs with no results\n2026: Claude Cowork achieves 10 times better results while I'm sleeping\n\nWe all now that feeling\n\nDoing LinkedIn outreach and thinking: \"Really? There has to be a way to automate this\"\n\nAnd thanks to Claude Cowork, now there is, because this system:\n\n-Sends connection requests to possible leads\n-Once connected, performs a research of that lead to find out about his background\n-With that research, it creates a PERSONALIZED message to each one and sends it to the lead\n\nNow, 90% of the job is done, I just have to close the ones interested\n\nIf you want to access the system:\n\n1. Like the post 👍 \n2. Comment \"CLAUDE\"\nAnd I will be sending it to you\n\n(MUST BE CONNECTED)\nRepost for priority access"
+        }
+      ]
+    },
+    {
+      "slug": "aryanmahajaninstig8",
+      "name": "Aryan Mahajan",
+      "headline": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+      "profileUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+      "website": "https://cal.link/aryan-call",
+      "postsCollected": 30,
+      "originalCount": 30,
+      "repostCount": 0,
+      "engagement": {
+        "median": 122,
+        "mean": 266,
+        "max": 1634
+      },
+      "outlierThreshold": 399,
+      "outlierCount": 5,
+      "growth": {
+        "oldAvg": 354,
+        "newAvg": 338,
+        "trendMultiple": 0.95,
+        "rising": false
+      },
+      "cadencePerWeek": 2.9,
+      "dateRange": {
+        "from": "2026-04-01T22:55:22.212Z",
+        "to": "2026-06-13T21:08:38.164Z"
+      },
+      "topHashtags": [
+        [
+          "canvapartner",
+          3
+        ],
+        [
+          "canvacreate2026",
+          2
+        ],
+        [
+          "linkedinpartner",
+          2
+        ],
+        [
+          "canvacreate",
+          1
+        ],
+        [
+          "ad",
+          1
+        ]
+      ],
+      "topWords": [
+        [
+          "every",
+          44
+        ],
+        [
+          "system",
+          36
+        ],
+        [
+          "content",
+          34
+        ],
+        [
+          "linkedin",
+          32
+        ],
+        [
+          "post",
+          28
+        ],
+        [
+          "agent",
+          27
+        ],
+        [
+          "full",
+          27
+        ],
+        [
+          "before",
+          25
+        ],
+        [
+          "claude",
+          25
+        ],
+        [
+          "prompt",
+          23
+        ],
+        [
+          "deck",
+          20
+        ],
+        [
+          "people",
+          19
+        ],
+        [
+          "buyer",
+          19
+        ],
+        [
+          "business",
+          19
+        ],
+        [
+          "minutes",
+          18
+        ],
+        [
+          "exact",
+          17
+        ],
+        [
+          "voice",
+          17
+        ],
+        [
+          "want",
+          17
+        ],
+        [
+          "build",
+          17
+        ],
+        [
+          "comment",
+          17
+        ],
+        [
+          "memory",
+          17
+        ],
+        [
+          "new",
+          16
+        ],
+        [
+          "agents",
+          16
+        ],
+        [
+          "built",
+          15
+        ],
+        [
+          "never",
+          15
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "NEVER use AI to generate brand images again.",
+          "total": 1634,
+          "isOutlier": true
+        },
+        {
+          "hook": "I replaced a $500K/year team with $1,100/month in AI.",
+          "total": 1566,
+          "isOutlier": true
+        },
+        {
+          "hook": "NEVER use Microsoft Powerpoint again...",
+          "total": 655,
+          "isOutlier": true
+        },
+        {
+          "hook": "I replaced a $14,500/month content team with 6 Claude skills.",
+          "total": 438,
+          "isOutlier": true
+        },
+        {
+          "hook": "I replaced my $400K/year strategy team with an AI Executive Board.",
+          "total": 434,
+          "isOutlier": true
+        },
+        {
+          "hook": "Opus 4.8 just turned Claude Code into a $200K content team.",
+          "total": 396,
+          "isOutlier": false
+        },
+        {
+          "hook": "I used Seedance 2.0 to automate my entire ad creative operation.",
+          "total": 372,
+          "isOutlier": false
+        },
+        {
+          "hook": "NEVER use AI to write LinkedIn posts again…",
+          "total": 300,
+          "isOutlier": false
+        },
+        {
+          "hook": "R.I.P. Fable 5.",
+          "total": 286,
+          "isOutlier": false
+        },
+        {
+          "hook": "After 13,000+ hours of testing, I built the LinkedIn Revenue Infrastructure.",
+          "total": 249,
+          "isOutlier": false
+        },
+        {
+          "hook": "I just turned one YouTube video into a month of LinkedIn content.",
+          "total": 172,
+          "isOutlier": false
+        },
+        {
+          "hook": "NEVER pay for a consulting report again.",
+          "total": 160,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/aryanxmahajan_never-use-ai-to-generate-brand-images-again-activity-7463980124753838080-lNdH",
+          "date": "2026-05-23T15:52:15.786Z",
+          "likes": 336,
+          "comments": 1291,
+          "shares": 7,
+          "total": 1634,
+          "isOutlier": true,
+          "content": "NEVER use AI to generate brand images again.\n\nGPT Images 2.0 just hit the market and has already replaced the $200K/year design retainer\n\nMost companies do not have an image generation problem.\n\nThey have a brand memory problem.\n\nThey can create one clean product shot. But the moment they need 50 assets across ads, landing pages, email, product pages, and social, everything drifts\n\n→ packaging shifts\n→ typography changes\n→ lighting breaks\n→ the customer in the shot changes\n→ every output feels touched by a different team\n\nThat is the part we systemized.\n\nWe built it inside Claude Code so the company context loads before a single image is made:\n\n• buyer profile\n• product positioning\n• visual taste\n• packaging rules\n• typography rules\n• offer angles\n\nThen GPT Images 2.0 creates from that memory instead of starting from a blank prompt.\n\nThat is what the grid above is showing.\n\nNot random AI images. A controlled creative production flow.\n\nSame product. Same customer. Same visual standard. Multiple campaign angles.\n\nI packaged the full setup:\n\n→ Claude Code brand memory schema\n→ GPT Images 2.0 creative workflow\n→ asset variation prompts\n→ consistency review checklist\n→ terminal deployment guide\n\nWant it?\n\nComment \"\"MEMORY\"\" and I’ll send it over."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aryanxmahajan_i-replaced-a-500kyear-team-with-1100-activity-7447031904714960896-w67r",
+          "date": "2026-04-06T21:26:05.246Z",
+          "likes": 623,
+          "comments": 900,
+          "shares": 43,
+          "total": 1566,
+          "isOutlier": true,
+          "content": "I replaced a $500K/year team with $1,100/month in AI.\n\n23 agents. 5 departments. Everything automated.\n\n4 businesses. 7 figures. Zero employees.\n\nHere's the full operating system:\n\n---\n\n𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠\n→ Claude Code ships every client deployment\n→ 55 systems built this month from one terminal\n→ Every Fortune 500 build runs from here\n\n𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐎𝐩𝐬\n→ Accio handles supplier sourcing, vendor outreach, procurement, quote comparison\n→ 212 tasks automated this quarter\n→ Zero manual back-office work\n\n𝐂𝐨𝐧𝐭𝐞𝐧𝐭\n→ 3.1M impressions per month\n→ Posts drafted, scheduled, and optimized\n→ Zero keyboards touched\n\n𝐒𝐚𝐥𝐞𝐬\n→ $500K active pipeline\n→ Leads enriched, scored, and sequenced automatically\n→ No SDR. No agency.\n\n𝐂𝐥𝐢𝐞𝐧𝐭 𝐃𝐞𝐥𝐢𝐯𝐞𝐫𝐲\n→ 9 production agents running live inside Fortune 500 firms\n→ They execute on schedule\n→ Zero babysitting\n\n---\n\nThe screenshot above is my actual operator console.\n\nEvery agent reports status in real time. Every task routes through a review queue. I approve, redirect, or kill it. That's the whole job.\n\n4 businesses. 23 agents. 1 operator.\n\nI documented the entire setup. Every agent, every tool, every workflow, every dollar of infrastructure cost.\n\n1️⃣ Connect with me\n2️⃣ Comment \"SOLO\" + repost\n\n(I'll DM you the complete Solo Operator Blueprint once we're connected)"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aryanxmahajan_never-use-microsoft-powerpoint-again-activity-7445541171340283904-U880",
+          "date": "2026-04-02T18:42:26.713Z",
+          "likes": 116,
+          "comments": 532,
+          "shares": 7,
+          "total": 655,
+          "isOutlier": true,
+          "content": "NEVER use Microsoft Powerpoint again...\n\nI just closed $45K in retainers using this AI Proposal Engine.\n\nNo designers. No formatting. No revision cycles.\n\nJust a prompt, and a client-ready deck.\n\n---\n\nMost people waste 2-3 hours building a single proposal.\n\nPicking templates. Fixing alignment. Hunting for the right chart layout. Sending V4_FINAL_FINAL.pptx to a designer who's booked until Thursday.\n\nMeanwhile the prospect went with whoever got back to them first.\n\nSpeed wins deals. Not polish.\n\nHere's how this actually works:\n\n→ Type what you need in plain language\n→ AI asks clarifying questions before building anything\n→ Full deck generated inside PowerPoint, not some proprietary tool\n→ Brand guidelines, pricing, legal disclaimers, all auto-populated\n→ Download a real .pptx, open it, edit it, send it\n\nThat's it.\n\n---\n\nThis is the same infrastructure behind KPMG, BDO, Adobe, and Cisco's document workflows.\n\n4 million professionals already use it daily.\n\nBDO saved $1.65M in year one from document automation alone.\n\nNot from a chatbot. From eliminating the manual deck-building workflow nobody wanted to fix.\n\nTemplafy just opened this up to everyone. Free. No credit card. No trial wall.\n\nI built the exact blueprint for deploying AI Document Agents at the enterprise level. Prompting framework, governance setup, full implementation playbook.\n\n1️⃣ Connect with me\n2️⃣ Comment \"DECK\" below\n\n(Must be connected. I'll DM the blueprint directly.)\n\n♻️ Repost to help someone save 3 hours today"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aryanxmahajan_i-replaced-a-14500month-content-team-with-activity-7469519937242566656-X6Zr",
+          "date": "2026-06-07T22:45:30.008Z",
+          "likes": 112,
+          "comments": 314,
+          "shares": 12,
+          "total": 438,
+          "isOutlier": true,
+          "content": "I replaced a $14,500/month content team with 6 Claude skills.\n\n→ 48K followers. 500+ booked calls. $387K in attributed revenue.\n\nMost founders hire four people to keep content moving.\n\nWriter. Strategist. Researcher. Scheduler.\n\nThe posts that book calls? Never the ones you'd predict.\n\nSo I built the guessing out.\n\nI'm calling it 𝗧𝗵𝗲 𝗟𝗶𝗻𝗸𝗲𝗱𝗜𝗻 𝗖𝗼𝗻𝘁𝗲𝗻𝘁 𝗢𝗦.\n\nHere's what each skill does:\n\n1️⃣ 𝗕𝗿𝗮𝗻𝗱 𝗠𝗲𝗺𝗼𝗿𝘆: your voice, proof, and exact buyer in one file. Every skill runs off it, so nothing generic ships.\n\n2️⃣ 𝗥𝗲𝗱𝗱𝗶𝘁 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲: mines your ICP's subreddits for the exact phrases they use to describe the problem. Every post starts from real words, not a blank page.\n\n3️⃣ 𝗟𝗶𝗻𝗸𝗲𝗱𝗜𝗻 𝗩𝗶𝗿𝗮𝗹 𝗦𝗶𝗴𝗻𝗮𝗹: the hooks already stopping the scroll in your niche, last 30 days, ranked by real engagement, not reach.\n\n4️⃣ 𝗙𝗼𝘂𝗿 𝗖𝗮𝗹𝗶𝗯𝗿𝗮𝘁𝗲𝗱 𝗪𝗿𝗶𝘁𝗲𝗿𝘀: thought leadership, lead magnet, story, value. One per stage of the buyer journey.\n\n5️⃣ 𝗩𝗼𝗶𝗰𝗲 𝗙𝗶𝗿𝗲𝘄𝗮𝗹𝗹: 7-dimension QA that scores and rewrites every draft before it ships under your name.\n\n6️⃣ 𝗙𝗶𝗻𝗶𝘀𝗵𝗲𝗱 𝗕𝗼𝗮𝗿𝗱: every post handed over with its visual and first comment, ready to approve. 1 topic in. A month out.\n\nThis is the exact system I run my business on.\n\nAnd for the first time, I'm giving it away.\n\nWant the complete 6-skill build?\n\n1️⃣ Connect with me\n2️⃣ Comment \"𝗢𝗦\" below + repost\n\n(I'll DM you the full system once we're connected)\n\nTaking this down in 48 hours, before it moves behind the client wall."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aryanxmahajan_i-replaced-my-400kyear-strategy-team-with-activity-7448908471653195776-K8wz",
+          "date": "2026-04-12T01:42:53.669Z",
+          "likes": 153,
+          "comments": 272,
+          "shares": 9,
+          "total": 434,
+          "isOutlier": true,
+          "content": "I replaced my $400K/year strategy team with an AI Executive Board.\n\nThey argue. I decide. $0.30 per verdict.\n\n7 models. 5 countries. 34 seconds.\n\n---\n\nMost people use AI like this:\n\n→ Ask one model\n→ Get one opinion\n→ Ship it because it sounds right\n\nOne opinion. Zero pressure-testing.\n\nSo I built an AI Executive Board.\n\n---\n\nBefore anything important goes live, 7 models review the same decision independently.\n\n𝐍𝐨𝐭 𝐣𝐮𝐬𝐭 𝐜𝐨𝐧𝐭𝐞𝐧𝐭. 𝐎𝐟𝐟𝐞𝐫𝐬, 𝐨𝐮𝐭𝐛𝐨𝐮𝐧𝐝, 𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧𝐢𝐧𝐠, 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬, 𝐩𝐫𝐢𝐜𝐢𝐧𝐠.\n\nThen one verdict comes back:\n\n→ What to cut\n→ Where the logic breaks\n→ The angle 4/7 models caught that I completely missed\n→ What is quietly hurting the sale\n\n---\n\n𝐓𝐡𝐞 𝐁𝐨𝐚𝐫𝐝:\nClaude · GPT · Gemini · DeepSeek · Qwen · Kimi · MiniMax\n\n7 models. 34 seconds. $0.30 per verdict.\n\n---\n\nThe screenshot above is the real interface.\n\nI packaged the full system. Install it in Claude Code or any AI coding agent. One command. Runs in your terminal.\n\nThis is one layer of my internal operating system.\n\n1️⃣ Connect with me\n2️⃣ Comment \"BOARD\" + repost\n\n(I'll DM you the full AI Executive Board once we're connected)"
+        }
+      ]
+    },
+    {
+      "slug": "aishwarya-srinivasan",
+      "name": "Aishwarya Srinivasan",
+      "headline": "Co-founder@TheGenAcademy | Most Followed Indian Woman in AI | Global Keynote Speaker (150+ talks)| EB1-A Recipient | 1M+ followers across platforms | Startup AI Advisor + Investor",
+      "profileUrl": "https://www.linkedin.com/in/aishwarya-srinivasan/",
+      "website": "https://maven.com/aishwarya-srinivasan/mastering-ai-agents",
+      "postsCollected": 30,
+      "originalCount": 12,
+      "repostCount": 18,
+      "engagement": {
+        "median": 100,
+        "mean": 219,
+        "max": 1273
+      },
+      "outlierThreshold": 329,
+      "outlierCount": 1,
+      "growth": {
+        "oldAvg": 113,
+        "newAvg": 156,
+        "trendMultiple": 1.38,
+        "rising": true
+      },
+      "cadencePerWeek": 21.3,
+      "dateRange": {
+        "from": "2026-06-11T17:28:10.474Z",
+        "to": "2026-06-15T16:07:07.202Z"
+      },
+      "topHashtags": [
+        [
+          "1",
+          1
+        ],
+        [
+          "bcgpartner",
+          1
+        ],
+        [
+          "snowflakesummit",
+          1
+        ],
+        [
+          "snowflakepartner",
+          1
+        ],
+        [
+          "buildinpublic",
+          1
+        ]
+      ],
+      "topWords": [
+        [
+          "immigration",
+          26
+        ],
+        [
+          "work",
+          13
+        ],
+        [
+          "people",
+          13
+        ],
+        [
+          "build",
+          13
+        ],
+        [
+          "cohort",
+          12
+        ],
+        [
+          "product",
+          10
+        ],
+        [
+          "building",
+          10
+        ],
+        [
+          "where",
+          9
+        ],
+        [
+          "workflows",
+          9
+        ],
+        [
+          "here",
+          9
+        ],
+        [
+          "august",
+          9
+        ],
+        [
+          "every",
+          8
+        ],
+        [
+          "business",
+          7
+        ],
+        [
+          "lot",
+          7
+        ],
+        [
+          "whether",
+          7
+        ],
+        [
+          "excited",
+          7
+        ],
+        [
+          "tools",
+          6
+        ],
+        [
+          "report",
+          6
+        ],
+        [
+          "first",
+          6
+        ],
+        [
+          "team",
+          6
+        ],
+        [
+          "share",
+          6
+        ],
+        [
+          "agentic",
+          6
+        ],
+        [
+          "still",
+          6
+        ],
+        [
+          "model",
+          6
+        ],
+        [
+          "https",
+          6
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "It’s been over 8 years since I moved to the United States.",
+          "total": 1273,
+          "isOutlier": true
+        },
+        {
+          "hook": "I've written about my immigration journey here over the years, and every time I do, my inbox fills up with the same questions.",
+          "total": 270,
+          "isOutlier": false
+        },
+        {
+          "hook": "I've written about my immigration journey here over the years, and every time I do, my inbox fills up with the same questions.",
+          "total": 270,
+          "isOutlier": false
+        },
+        {
+          "hook": "The smartest founders I advise stopped asking me how to add AI to their product.",
+          "total": 218,
+          "isOutlier": false
+        },
+        {
+          "hook": "I’ve been experimenting with building a personalized AI tutor 🤓",
+          "total": 120,
+          "isOutlier": false
+        },
+        {
+          "hook": "Back at Snowflake Summit again this year, and one thing feels very different.",
+          "total": 104,
+          "isOutlier": false
+        },
+        {
+          "hook": "I sat down with Abhi Muchhal, Product Lead at OpenAI, and Alex, a researcher on the Images team, to talk all about ChatGPT Images 2.0.",
+          "total": 96,
+          "isOutlier": false
+        },
+        {
+          "hook": "There are moments when you realize that something is no longer just an idea you believed in.",
+          "total": 81,
+          "isOutlier": false
+        },
+        {
+          "hook": "There are moments when you realize that something is no longer just an idea you believed in.",
+          "total": 81,
+          "isOutlier": false
+        },
+        {
+          "hook": "A lot of people think an AI agent is just an LLM with a few tool calls attached to it.",
+          "total": 76,
+          "isOutlier": false
+        },
+        {
+          "hook": "Our August cohort got sold out in a jiffy.",
+          "total": 31,
+          "isOutlier": false
+        },
+        {
+          "hook": "Most companies are buying AI tools when what they actually needed is a strategy.",
+          "total": 9,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/aishwarya-srinivasan_its-been-over-8-years-since-i-moved-to-the-activity-7471582647190736896-rFMl",
+          "date": "2026-06-13T15:21:58.383Z",
+          "likes": 1191,
+          "comments": 73,
+          "shares": 9,
+          "total": 1273,
+          "isOutlier": true,
+          "content": "It’s been over 8 years since I moved to the United States.\n\nBeing an immigrant teaches you a lot.\n\nIt teaches you how to walk into rooms where nobody knows your story and still believe you belong there.\n\nIt teaches you how to build a life in a country where the culture, humor, work style, friendships, and even the small everyday things feel unfamiliar at first.\n\nI started my journey here as a data science and AI professional.\n\nThen came a grueling immigration process that tested my patience, resilience, and belief in myself more times than I can count.\n\nThen came building my own path as an entrepreneur, creating content, advising startups, teaching AI, and building a business around my work.\n\nNone of this happened overnight.\n\nProfessionally, the U.S. has taught me to ask for what I’m worth, speak up when something doesn’t feel right, and stop shrinking my ambitions to make other people comfortable.\n\nBut immigration also comes with a very specific kind of loneliness.\n\nYou don’t just move countries.\n\nYou rebuild your entire life from scratch.\n\nYou figure out apartments, jobs, visas, friendships, healthcare, taxes, identity, belonging, and a hundred tiny things nobody prepares you for.\n\nAnd while you’re doing all of that, people still feel comfortable judging your choices.\n\nI’ve had strangers tell me to “go back to India and contribute to the economy.”\n\nI’ve had strangers tell me I “left my mother alone.”\n\nWhat they don’t understand is this:\n\nGeography does not define how much you love your family.\n\nGeography does not define how much you care for your parents.\n\nAnd geography does not define your patriotism.\n\nYou can love where you come from and still choose to build a life somewhere else.\n\nYou can chase bigger opportunities without abandoning your roots.\n\nFor me, moving here was not about leaving home behind.\n\nIt was about betting on myself in a place where I had to earn my way into every room.\n\nAnd that is something I’ll never apologize for."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aishwarya-srinivasan_ive-written-about-my-immigration-journey-activity-7472005480668614656-UiLW",
+          "date": "2026-06-14T19:22:09.740Z",
+          "likes": 255,
+          "comments": 10,
+          "shares": 5,
+          "total": 270,
+          "isOutlier": false,
+          "content": "I've written about my immigration journey here over the years, and every time I do, my inbox fills up with the same questions.\n\nHow did you navigate the process? Which visa? What would you do differently? Who can I trust to help me?\n\nThe truth is, immigration is one of the most high-stakes, emotionally heavy processes a person can go through, and the tools supporting it have barely changed in decades. The experience is broken on both sides. Immigration seekers are overwhelmed and underserved. \n\nLawyers and immigration experts are buried in manual workflows that pull them away from the actual work of helping people.\n\nThis is exactly the kind of problem space I believe needs a revamp with AI. So I'm thrilled to share that I've joined One Click Immigration as a founding advisor.\n\nOne Click Immigration is an AI native, full-suite platform for immigration lawyers, experts, and immigration seekers. Not a thin AI layer on top of old workflows, but a ground-up rethink of how this entire process should work.\n\nWe have a great team with like Dobrina - a prominent immigration attorney and engineering leaders from Meta and Netflix and have built the product. I genuinely excited about the possibilities!\n\nA few ways this might be relevant to you:\nIf you are navigating your own immigration case, OneClick can help you get matched with some of the top attorneys in the world. Check it out today.\n\nIf you are an employer or a law firm looking for an AI native solution to manage your client workflows and cases, this product will change how you work every single day.\n\nIf you are an immigration expert, the platform also allows you to showcase your expertise and get deeply plugged in to the right audience\n\nI'll be sharing much more as we continue to build out the vision and the product.\n\nDo check out OneClick Immigration today and sign up for free, link in the comments 👇🏻"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aishwarya-srinivasan_ive-written-about-my-immigration-journey-activity-7472005480668614656-UiLW",
+          "date": "2026-06-14T22:12:52.326Z",
+          "likes": 255,
+          "comments": 10,
+          "shares": 5,
+          "total": 270,
+          "isOutlier": false,
+          "content": "I've written about my immigration journey here over the years, and every time I do, my inbox fills up with the same questions.\n\nHow did you navigate the process? Which visa? What would you do differently? Who can I trust to help me?\n\nThe truth is, immigration is one of the most high-stakes, emotionally heavy processes a person can go through, and the tools supporting it have barely changed in decades. The experience is broken on both sides. Immigration seekers are overwhelmed and underserved. \n\nLawyers and immigration experts are buried in manual workflows that pull them away from the actual work of helping people.\n\nThis is exactly the kind of problem space I believe needs a revamp with AI. So I'm thrilled to share that I've joined One Click Immigration as a founding advisor.\n\nOne Click Immigration is an AI native, full-suite platform for immigration lawyers, experts, and immigration seekers. Not a thin AI layer on top of old workflows, but a ground-up rethink of how this entire process should work.\n\nWe have a great team with like Dobrina - a prominent immigration attorney and engineering leaders from Meta and Netflix and have built the product. I genuinely excited about the possibilities!\n\nA few ways this might be relevant to you:\nIf you are navigating your own immigration case, OneClick can help you get matched with some of the top attorneys in the world. Check it out today.\n\nIf you are an employer or a law firm looking for an AI native solution to manage your client workflows and cases, this product will change how you work every single day.\n\nIf you are an immigration expert, the platform also allows you to showcase your expertise and get deeply plugged in to the right audience\n\nI'll be sharing much more as we continue to build out the vision and the product.\n\nDo check out OneClick Immigration today and sign up for free, link in the comments 👇🏻"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aishwarya-srinivasan_the-smartest-founders-i-advise-stopped-asking-activity-7471007113339838464-BSX4",
+          "date": "2026-06-12T01:15:00.420Z",
+          "likes": 187,
+          "comments": 28,
+          "shares": 3,
+          "total": 218,
+          "isOutlier": false,
+          "content": "The smartest founders I advise stopped asking me how to add AI to their product.\n\nThey're now asking something harder:\n\"What happens to my business when AI does the buying?\"\n\nThat's the real shift inside agentic commerce, and most takes are missing it.\n\nI partnered with PayPal Open to share their new Agentic Commerce Pulse Report (fielded Feb 23-March 3, 2026) that cuts through the hype with actual operator data.\n\nA few findings which I thought was pretty interesting:\n\n1/ The #1 concern across every business size and segment isn't cost. It isn't capability. It’s data security.\n\n2/ Most businesses still haven't defined who owns it when an agent makes a bad call. If an agent drives a transaction that goes sideways — wrong product, wrong customer, wrong outcome — who's accountable? That’s the question that businesses are asking themselves now. \n\n3/ The infrastructure gap is wider than the model gap. Schema-clean catalogs AI can parse. Sensible human-in-the-loop defaults. Inspectable systems. \n\n> Mobile wasn't won by the prettiest apps. It was won by push, identity, payments. Cloud wasn't won by the flashiest features. It was won by reliability and security. Agentic commerce will follow the same arc.\n\nIf you have a checkout flow and a strategy meeting this week, read this before your next vendor demo. \n\nCheck out the report here: https://lnkd.in/gBNdsTAR"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aishwarya-srinivasan_buildinpublic-activity-7470889631111380994-TcVJ",
+          "date": "2026-06-11T17:28:10.474Z",
+          "likes": 107,
+          "comments": 11,
+          "shares": 2,
+          "total": 120,
+          "isOutlier": false,
+          "content": "I’ve been experimenting with building a personalized AI tutor 🤓 \nThis started from a very real problem while building our Mastering Agentic AI certification program.\n\nEveryone in the cohort learns differently.\n1/ Expertise: Some students are senior engineers who want to move fast and skip the basics.\n\n2/ Background: Some are PMs, founders, or operators who learn better through analogies and examples.\n\n3/ Learning Style: Some need depth. Some need simplicity. Some need the same concept explained three different ways before it clicks.\n\nSo I wanted to build a tutor that doesn’t give the same answer to everyone.\nIt remembers what you already know, what you struggled with, and how you like to learn.\n\nThe V1 is built on Nebius Token Factory using Qwen3-Next-80B with native reasoning.\n\nAnd this is where Token Factory has been really fun to build with.\n- It is OpenAI-compatible, so I could plug it into the OpenAI SDK / LangChain without changing my whole stack.\n- Tool calling works out of the box.\n- And I get access to strong open models like Qwen, DeepSeek, Llama, GPT OSS, and other reasoning models at pricing that actually makes experimentation possible.\n\nMemory is handled by Memori, which stores structured learning context across sessions.\n\nStudents can also upload their own PDFs, markdown, or text files, and the tutor grounds answers in that material using Qwen3 embeddings.\n\nSo here is a challenge for my LinkedIn fam- pick this up and build a finished tool and deploy it somewhere (Vercel, Streamlit- whatever you prefer). \n\nPost it, tag me- I would love to see it :)\n\nhttps://lnkd.in/gexeKEjj\n\n#BuildInPublic"
+        }
+      ]
+    },
+    {
+      "slug": "khushpreet-kaur-3b4146229",
+      "name": "Khushpreet Kaur",
+      "headline": "Entrepreneur, AI Consultant & Systems Builder | Scaled my agency to 6 figures/month, now building to 7 | Follow for insights on AI, client acquisition, and backend systems | Founder @ Dr. AI",
+      "profileUrl": "https://www.linkedin.com/in/khushpreet-kaur-3b4146229/",
+      "website": null,
+      "postsCollected": 30,
+      "originalCount": 29,
+      "repostCount": 1,
+      "engagement": {
+        "median": 72,
+        "mean": 304,
+        "max": 4199
+      },
+      "outlierThreshold": 456,
+      "outlierCount": 5,
+      "growth": {
+        "oldAvg": 720,
+        "newAvg": 55,
+        "trendMultiple": 0.08,
+        "rising": false
+      },
+      "cadencePerWeek": 0.9,
+      "dateRange": {
+        "from": "2025-07-01T14:47:31.630Z",
+        "to": "2026-02-14T21:18:47.952Z"
+      },
+      "topHashtags": [
+        [
+          "1",
+          1
+        ]
+      ],
+      "topWords": [
+        [
+          "month",
+          38
+        ],
+        [
+          "comment",
+          31
+        ],
+        [
+          "system",
+          30
+        ],
+        [
+          "actually",
+          26
+        ],
+        [
+          "people",
+          26
+        ],
+        [
+          "money",
+          25
+        ],
+        [
+          "every",
+          24
+        ],
+        [
+          "systems",
+          23
+        ],
+        [
+          "want",
+          23
+        ],
+        [
+          "business",
+          19
+        ],
+        [
+          "full",
+          18
+        ],
+        [
+          "first",
+          17
+        ],
+        [
+          "all",
+          16
+        ],
+        [
+          "automation",
+          16
+        ],
+        [
+          "built",
+          16
+        ],
+        [
+          "linkedin",
+          16
+        ],
+        [
+          "content",
+          16
+        ],
+        [
+          "days",
+          16
+        ],
+        [
+          "calls",
+          15
+        ],
+        [
+          "below",
+          15
+        ],
+        [
+          "real",
+          15
+        ],
+        [
+          "send",
+          15
+        ],
+        [
+          "months",
+          15
+        ],
+        [
+          "client",
+          14
+        ],
+        [
+          "tools",
+          14
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "I'm a solopreneur making $160K/month.",
+          "total": 4199,
+          "isOutlier": true
+        },
+        {
+          "hook": "🔥 I made $60,400 in 30 days with 5 AI workflows.",
+          "total": 561,
+          "isOutlier": true
+        },
+        {
+          "hook": "🚨 EXPOSED: The insanely simple AI system I used to build $43K ARR in 65 days",
+          "total": 542,
+          "isOutlier": true
+        },
+        {
+          "hook": "I just combined the most powerful n8n automations behind faceless YouTube channels earning $10K+/month into 1 simple workflow.",
+          "total": 484,
+          "isOutlier": true
+        },
+        {
+          "hook": "I just combined the most powerful n8n automations behind faceless YouTube channels earning $10K+/month into 1 simple workflow.",
+          "total": 484,
+          "isOutlier": true
+        },
+        {
+          "hook": "💰 I made $56,595 in 80 days with 2 faceless TikTok accounts.",
+          "total": 431,
+          "isOutlier": false
+        },
+        {
+          "hook": "⚠️ **273 days WASTED**",
+          "total": 325,
+          "isOutlier": false
+        },
+        {
+          "hook": "💰 This automation infrastructure landed me a $9,837 client.",
+          "total": 325,
+          "isOutlier": false
+        },
+        {
+          "hook": "***LinkedIn should arrest me for this.***",
+          "total": 198,
+          "isOutlier": false
+        },
+        {
+          "hook": "💻 These prompts decode how your brain actually learns, not how school taught you to learn...",
+          "total": 179,
+          "isOutlier": false
+        },
+        {
+          "hook": "Hiring a team is expensive.",
+          "total": 161,
+          "isOutlier": false
+        },
+        {
+          "hook": "🚨 STOP using AI like everyone else.",
+          "total": 134,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/khushpreet-kaur-3b4146229_im-a-solopreneur-making-160kmonth-my-activity-7359602672968105985-jyJ3",
+          "date": "2025-08-08T15:13:32.041Z",
+          "likes": 1450,
+          "comments": 2731,
+          "shares": 18,
+          "total": 4199,
+          "isOutlier": true,
+          "content": "I'm a solopreneur making $160K/month.\n\nMy \"team\" of 30 never asks for raises.\nNever calls in sick.\nNever complains about overtime.\n\nBecause they're all AI agents.\n\n🧵 Here's how I built a $460K+ operation in 11 months with ZERO employees:\n\n**PLOT TWIST:** I started from absolute zero.\n\n3 years ago → Complete beginner with no business experience\n2 years ago → Learning everything the hard way, making every mistake  \n1 year ago → Discovered AI could scale what I couldn't do manually\nToday → Running 30 AI agents that handle everything\n\n**The controversial part?**\n\n→ Bobby (my business strategist) works 24/7 for $0.67/day\n→ Celia (my cold email expert) has a 59% open rate\n→ Sebo (my SEO specialist) ranked me #1 for 47 keywords\n→ Sienna (my sales closer) converts at 52%\n→ Barbara (my content writer) produced 3.9M views last quarter\n\nWhile my competitors hire $80K employees...\nI'm scaling with $20/month in AI costs.\n\n**BUT HERE'S THE KICKER:**\n\nEveryone said I was crazy.\n\"AI will never replace human creativity\"\n\"Clients want the human touch\"\n\"This is just a one-time thing\"\n\nMeanwhile, I just closed my biggest month ever.\n\n**The wake-up call:**\n\nIf you're still:\n❌ Hiring VAs for $5/hour\n❌ Paying agencies $5K/month\n❌ Doing repetitive tasks yourself\n❌ Working 80-hour weeks\n\nYou're competing with horse carriages while everyone else drives Teslas.\n\n**REALITY CHECK:**\n\nThe top 1% of entrepreneurs aren't working harder.\nThey're working with better tools.\n\nI spent 6 months and $15K building this system so you don't have to.\n\n**FREE for the next 24 hours ONLY:**\n\nMy complete \"AI Agent Army\" \n→ 30 pre-built specialists\n→ Ready-to-use prompts  \n→ Step-by-step setup guides\n→ $0 ongoing costs\n\n👉🏻 Comment \"ARMY\" and I'll DM you the link.\n\n**But fair warning:**\n- 90% will save it and never use it\n- 9% will try once and quit\n- 1% will implement and 10x their revenue\n\nWhich one are you?"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/khushpreet-kaur-3b4146229_i-made-60400-in-30-days-with-5-ai-workflows-activity-7391916283740516352-kYwK",
+          "date": "2025-11-05T19:16:17.207Z",
+          "likes": 288,
+          "comments": 264,
+          "shares": 9,
+          "total": 561,
+          "isOutlier": true,
+          "content": "🔥 I made $60,400 in 30 days with 5 AI workflows.\n\nEach one built in under 3 weeks.\n(Stripe screenshot below)\n\n----\n\n💭 A year ago, I was “just another AI consultant.”\n\n-Building $2K chatbots.\n-Automating random tasks.\n-Working harder than ever… for scraps.\n\nThen a $100M CEO told me:\n\n“I don’t care about saving 2 hours a day.\nI care about the millions walking out my back door.”\n\nThat sentence hit me like a freight train.\n\nBecause in that instant, I realized:\nI’d been automating the bottom of the funnel since the beginning of my career.\n\nExecutives don’t care about time saved. \nThey care about money made, money protected, and money multiplied.\n\n----\n\n💰 The Proof\n\n$60,400 in Stripe payouts.\n\n5 automations.\n4 clients.\n30 days.\n\nEach one tied directly to profit metrics - not productivity.\n\n----\n\nThe 5 Automations That Made It Happen:\n\n🕵️ Dark-Pipeline Signal Hub → finds hidden buying intent before competitors\n\n📋 RFP Autopilot → wins government contracts automatically\n\n🤝 Deal Desk OS → turns “yes” into Stripe payments within 24 hours\n\n🔍 Revenue Leakage OS → detects churn 90 days before it happens\n\n🎯 Partner GTM Orchestrator → automates co-sell deals & attribution\n\n----\n\n💡 Here’s what nobody tells you:\n\nBackend automations (efficiency) = $2K–$5K\nFrontend automations (revenue) = $15K–$50K\n\nSame effort. Different outcome.\n\nBut the real unlock?\n\nWhen you pair these workflows with an AI Audit, everything changes.\n\nThe audit exposes where the money leaks.\nThe workflows plug those leaks - permanently.\nThat’s when clients stop asking, “What’s your hourly rate?”\n\nAnd start saying, “How soon can you start?”\n\n----\n\n🧠 The Money Machine Formula:\n\n1️⃣ Audit → Identify lost revenue\n2️⃣ Build → The automation that recovers it\n3️⃣ Charge → Based on results, not time\n\nThat’s how you go from freelancer to profit architect.\n\n----\n\nFREE (for now): The Money Machine Blueprint\n\nThe exact system behind $60K/month in AI consulting:\n\n✅ My AI Audit Framework that sells $15K+ deals\n✅ All 5 n8n Workflows (JSONs + Setup Guide)\n✅ The Value-Based Pricing Playbook\n✅ The Deal Scripts that close exec-level clients\n\nThis is the blueprint I used to go from $2K projects to $15K+ retainers.\n\n👉🏻 Comment “AUDIT” below and I’ll send it to you.\n(Free for the first 100 people and must be connected)\n\n----\n\nP.S. Full breakdown on conducting these audits drops Friday on my YouTube (link in bio)\n\nP.P.S Yes I know the workflows and the nodes in the image below don’t connect - I’ve done that on purpose. They’re just segments so people can’t copy the full systems. Each part’s from a larger automation stack across CRM, email, and payments."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/khushpreet-kaur-3b4146229_exposed-the-insanely-simple-ai-system-activity-7358138400903688194-UsiD",
+          "date": "2025-08-04T14:15:02.376Z",
+          "likes": 254,
+          "comments": 286,
+          "shares": 2,
+          "total": 542,
+          "isOutlier": true,
+          "content": "🚨 EXPOSED: The insanely simple AI system I used to build $43K ARR in 65 days\n\nWhile 99% of devs chase shiny objects…\nI built a $43K/year income stream solving a “boring” eCom problem.\n\n🧨 THE PROBLEM:\nShopify stores lose $50K–$500K/year to fraud.\nManual reviews kill conversions. Chargebacks wreck merchant accounts.\nStore owners are desperate for a fix.\n\n🤖 THE SYSTEM I BUILT:\nAn AI “bouncer” that flags fraud in 0.3 seconds:\n→ Intercepts every order\n→ Asks GPT‑4o: “Is this fraud?”\n→ Cancels + restocks if yes\n→ Sends a Slack alert\n\n🔍 WHAT IT CATCHES:\n✗ Mismatched billing + shipping\n✗ VPNs, burner emails\n✗ Sketchy item combos\n✗ IP distance flags\n✗ Chargeback history\n\n💡 THE REAL OPPORTUNITY:\nIf you solve painful & expensive problems no one wants to deal with, you WILL make money. \n\nFraud detection isn’t appealing.\nBut saving $50K in losses? That gets greenlit quickly.\n\nWant the full blueprint?\n1. Connect with me\n2. Comment “BOUNCER”"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/khushpreet-kaur-3b4146229_i-just-combined-the-most-powerful-n8n-automations-activity-7345825389237219330-Ahkq",
+          "date": "2025-07-02T11:38:36.695Z",
+          "likes": 209,
+          "comments": 222,
+          "shares": 53,
+          "total": 484,
+          "isOutlier": true,
+          "content": "I just combined the most powerful n8n automations behind faceless YouTube channels earning $10K+/month into 1 simple workflow.\n\nMost creators won’t talk about this publicly.\n\nAI-generated long videos (40–60 mins) are DOMINATING YouTube right now. These faceless creators are pulling 5–6 figure months consistently.\n\n👉 Why it works:\n\nThey target older viewers with emotional, made-up stories. \nHigh watch time = high RPM = stupid high profit.\n\nWhat this workflow does:\n\n– Paste any YouTube URL \n– Analyzes it + finds similar viral angles \n– Auto-generates script, voiceover, images, and captions \n– Outputs a downloadable, ready-to-upload video\n\nNo editing. No scripting.\n\nWhat used to take 3–4 hours now takes 5 minutes.\n\nHere’s the math: \n10 videos/day = 300/month \n10K views per video = 3M+ views/month \nWith long-form RPMs, this prints money.\n\nThis exact workflow is running behind multiple faceless channels doing $20K+/month.\n\n💰 Comment **AUTOMATE** + repost + follow. \nI’ll DM you the full backend + system.\n\nIt doesn't get easier than this."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/khushpreet-kaur-3b4146229_i-just-combined-the-most-powerful-n8n-automations-activity-7345825389237219330-Ahkq",
+          "date": "2025-07-01T14:47:31.630Z",
+          "likes": 209,
+          "comments": 222,
+          "shares": 53,
+          "total": 484,
+          "isOutlier": true,
+          "content": "I just combined the most powerful n8n automations behind faceless YouTube channels earning $10K+/month into 1 simple workflow.\n\nMost creators won’t talk about this publicly.\n\nAI-generated long videos (40–60 mins) are DOMINATING YouTube right now. These faceless creators are pulling 5–6 figure months consistently.\n\n👉 Why it works:\n\nThey target older viewers with emotional, made-up stories. \nHigh watch time = high RPM = stupid high profit.\n\nWhat this workflow does:\n\n– Paste any YouTube URL \n– Analyzes it + finds similar viral angles \n– Auto-generates script, voiceover, images, and captions \n– Outputs a downloadable, ready-to-upload video\n\nNo editing. No scripting.\n\nWhat used to take 3–4 hours now takes 5 minutes.\n\nHere’s the math: \n10 videos/day = 300/month \n10K views per video = 3M+ views/month \nWith long-form RPMs, this prints money.\n\nThis exact workflow is running behind multiple faceless channels doing $20K+/month.\n\n💰 Comment **AUTOMATE** + repost + follow. \nI’ll DM you the full backend + system.\n\nIt doesn't get easier than this."
+        }
+      ]
+    },
+    {
+      "slug": "joonhyeok-ahn",
+      "name": "Joonhyeok Ahn",
+      "headline": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+      "profileUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+      "website": "https://calendly.com/joon-getaitopia/30min",
+      "postsCollected": 30,
+      "originalCount": 30,
+      "repostCount": 0,
+      "engagement": {
+        "median": 59,
+        "mean": 146,
+        "max": 552
+      },
+      "outlierThreshold": 219,
+      "outlierCount": 8,
+      "growth": {
+        "oldAvg": 280,
+        "newAvg": 56,
+        "trendMultiple": 0.2,
+        "rising": false
+      },
+      "cadencePerWeek": 6.9,
+      "dateRange": {
+        "from": "2026-05-11T11:10:44.360Z",
+        "to": "2026-06-10T17:08:44.162Z"
+      },
+      "topHashtags": [
+        [
+          "1",
+          1
+        ]
+      ],
+      "topWords": [
+        [
+          "claude",
+          76
+        ],
+        [
+          "every",
+          44
+        ],
+        [
+          "content",
+          35
+        ],
+        [
+          "full",
+          33
+        ],
+        [
+          "signal",
+          32
+        ],
+        [
+          "team",
+          32
+        ],
+        [
+          "comment",
+          31
+        ],
+        [
+          "marketing",
+          28
+        ],
+        [
+          "system",
+          25
+        ],
+        [
+          "agents",
+          25
+        ],
+        [
+          "lead",
+          24
+        ],
+        [
+          "post",
+          23
+        ],
+        [
+          "code",
+          22
+        ],
+        [
+          "tools",
+          21
+        ],
+        [
+          "built",
+          21
+        ],
+        [
+          "run",
+          21
+        ],
+        [
+          "sdr",
+          21
+        ],
+        [
+          "before",
+          20
+        ],
+        [
+          "cmo",
+          20
+        ],
+        [
+          "video",
+          20
+        ],
+        [
+          "agent",
+          19
+        ],
+        [
+          "skills",
+          19
+        ],
+        [
+          "prompts",
+          18
+        ],
+        [
+          "work",
+          18
+        ],
+        [
+          "founders",
+          18
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "I just built an entire Claude AI SDR Team...",
+          "total": 552,
+          "isOutlier": true
+        },
+        {
+          "hook": "I just built an entire Claude AI SDR Team...",
+          "total": 552,
+          "isOutlier": true
+        },
+        {
+          "hook": "The best marketing teams in 2026 are 3 people.",
+          "total": 440,
+          "isOutlier": true
+        },
+        {
+          "hook": "The best marketing teams in 2026 are 3 people.",
+          "total": 440,
+          "isOutlier": true
+        },
+        {
+          "hook": "I just built an entire Claude AI Marketing Team...",
+          "total": 345,
+          "isOutlier": true
+        },
+        {
+          "hook": "I just built an entire Claude AI Marketing Team...",
+          "total": 345,
+          "isOutlier": true
+        },
+        {
+          "hook": "1,976,479 LinkedIn impressions in the last 10 months.",
+          "total": 324,
+          "isOutlier": true
+        },
+        {
+          "hook": "1,976,479 LinkedIn impressions in the last 10 months.",
+          "total": 324,
+          "isOutlier": true
+        },
+        {
+          "hook": "BREAKING: Claude Opus 4.8 just dropped. I rebuilt my entire outbound SDR with it. Get it free below.",
+          "total": 101,
+          "isOutlier": false
+        },
+        {
+          "hook": "BREAKING: Claude Opus 4.8 just dropped. I rebuilt my entire outbound SDR with it. Get it free below.",
+          "total": 101,
+          "isOutlier": false
+        },
+        {
+          "hook": "BREAKING: Claude Opus 4.8 just dropped. I rebuilt my entire outbound SDR with it. Get it free below.",
+          "total": 101,
+          "isOutlier": false
+        },
+        {
+          "hook": "Anthropic just dropped Claude Fable 5, their most powerful model ever.",
+          "total": 73,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/joonhyeok-ahn_i-just-built-an-entire-claude-ai-sdr-team-activity-7459755664039624706-XtNI",
+          "date": "2026-05-13T02:01:30.534Z",
+          "likes": 99,
+          "comments": 451,
+          "shares": 2,
+          "total": 552,
+          "isOutlier": true,
+          "content": "I just built an entire Claude AI SDR Team...\r\nAnd I'm giving it away for free.\r\n\r\nMost founders pay $300-$1,000/mo for Clay, Apollo, Trigify, Smartlead, HeyReach.\r\nReply rate stays at 1-3%.\r\n\r\nThe tools aren't broken. The architecture is.\r\n\r\nSo I rebuilt the same SDR team using Claude Code + Sales Navigator only:\r\n\r\n- 6 Claude AI SDR Agents\r\n- 1 Master Director Agent\r\n\r\nThis isn't a \"5 prompts to copy\" listicle. It's the full signal-based prospecting system covering:\r\n\r\n- Signal Detector \r\n- Lead Scoring \r\n- Message Writer \r\n- Reply Handler \r\n- Meeting Qualifier \r\n- Performance Analyst \r\n- Master Director \r\n\r\nEach agent has ONE job. And every generator gets paired with a separate evaluator that never wrote the work. That's the one fix Clay, Apollo, and 11x can't give you.\r\n\r\nInstead of writing random prompts...\r\nYou get 7 copy-paste prompts that drop straight into Claude Code as skills.\r\n\r\nThe results:\r\n- 30+% reply rate (vs 2% industry average)\r\n- $79-$279/mo instead of $1000+ stacked tools\r\n- 4 hours/day of SDR work down to 15 min/morning review\r\n\r\nIf you want the full playbook: \r\n- Connect + Comment \"SDR\"\r\n\r\nI'll DM you the link."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/joonhyeok-ahn_i-just-built-an-entire-claude-ai-sdr-team-activity-7459755664039624706-XtNI",
+          "date": "2026-05-12T00:05:45.865Z",
+          "likes": 99,
+          "comments": 451,
+          "shares": 2,
+          "total": 552,
+          "isOutlier": true,
+          "content": "I just built an entire Claude AI SDR Team...\r\nAnd I'm giving it away for free.\r\n\r\nMost founders pay $300-$1,000/mo for Clay, Apollo, Trigify, Smartlead, HeyReach.\r\nReply rate stays at 1-3%.\r\n\r\nThe tools aren't broken. The architecture is.\r\n\r\nSo I rebuilt the same SDR team using Claude Code + Sales Navigator only:\r\n\r\n- 6 Claude AI SDR Agents\r\n- 1 Master Director Agent\r\n\r\nThis isn't a \"5 prompts to copy\" listicle. It's the full signal-based prospecting system covering:\r\n\r\n- Signal Detector \r\n- Lead Scoring \r\n- Message Writer \r\n- Reply Handler \r\n- Meeting Qualifier \r\n- Performance Analyst \r\n- Master Director \r\n\r\nEach agent has ONE job. And every generator gets paired with a separate evaluator that never wrote the work. That's the one fix Clay, Apollo, and 11x can't give you.\r\n\r\nInstead of writing random prompts...\r\nYou get 7 copy-paste prompts that drop straight into Claude Code as skills.\r\n\r\nThe results:\r\n- 30+% reply rate (vs 2% industry average)\r\n- $79-$279/mo instead of $1000+ stacked tools\r\n- 4 hours/day of SDR work down to 15 min/morning review\r\n\r\nIf you want the full playbook: \r\n- Connect + Comment \"SDR\"\r\n\r\nI'll DM you the link."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/joonhyeok-ahn_the-best-marketing-teams-in-2026-are-3-people-activity-7461094487310733312-guMX",
+          "date": "2026-05-15T16:45:46.207Z",
+          "likes": 88,
+          "comments": 350,
+          "shares": 2,
+          "total": 440,
+          "isOutlier": true,
+          "content": "The best marketing teams in 2026 are 3 people.\r\n\r\nNot 12.\r\nNot an agency.\r\nNot a content factory.\r\n\r\nJust:\r\n\r\n1 strategist\r\n1 operator\r\n1 distribution lead\r\n\r\nAnd a Claude-native AI CMO handling execution.\r\n\r\nThat’s the shift most companies still don’t understand.\r\n\r\nThe old model:\r\nHire more people to produce more content.\r\n\r\nThe new model:\r\nBuild systems that produce more output per person.\r\n\r\nHere’s what our AI CMO handles right now:\r\n\r\n→ SEO research\r\n→ Competitor analysis\r\n→ Content production\r\n→ LinkedIn + X + newsletter repurposing\r\n→ Video workflows\r\n→ Trend monitoring\r\n→ Lead magnets\r\n→ Distribution\r\n→ Performance tracking\r\n\r\n30+ agents.\r\nOne operating system.\r\nOne workspace.\r\n\r\nOne of our customers is scaling to 10+ B2B clients right now without hiring a single additional marketer.\r\n\r\nSame team.\r\nMore output.\r\nMore reach.\r\nMore leverage.\r\n\r\nBecause the leverage isn’t in headcount anymore.\r\n\r\nIt’s in orchestration.\r\n\r\nMost companies are still hiring marketers.\r\n\r\nThe best operators are building marketing systems.\r\n\r\nThat’s why I think the highest-leverage marketing role in the next 3 years won’t be “content creator.”\r\n\r\nIt’ll be:\r\nAI marketing operator.\r\n\r\nSomeone who knows:\r\n\r\npositioning\r\nsystems\r\ndistribution\r\norchestration\r\n\r\nNot just posting.\r\n\r\nThe team doesn’t get bigger.\r\nThe system does.\r\n\r\nComment “AI CMO” and I’ll send the full breakdown."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/joonhyeok-ahn_the-best-marketing-teams-in-2026-are-3-people-activity-7461094487310733312-guMX",
+          "date": "2026-05-15T19:15:53.246Z",
+          "likes": 88,
+          "comments": 350,
+          "shares": 2,
+          "total": 440,
+          "isOutlier": true,
+          "content": "The best marketing teams in 2026 are 3 people.\r\n\r\nNot 12.\r\nNot an agency.\r\nNot a content factory.\r\n\r\nJust:\r\n\r\n1 strategist\r\n1 operator\r\n1 distribution lead\r\n\r\nAnd a Claude-native AI CMO handling execution.\r\n\r\nThat’s the shift most companies still don’t understand.\r\n\r\nThe old model:\r\nHire more people to produce more content.\r\n\r\nThe new model:\r\nBuild systems that produce more output per person.\r\n\r\nHere’s what our AI CMO handles right now:\r\n\r\n→ SEO research\r\n→ Competitor analysis\r\n→ Content production\r\n→ LinkedIn + X + newsletter repurposing\r\n→ Video workflows\r\n→ Trend monitoring\r\n→ Lead magnets\r\n→ Distribution\r\n→ Performance tracking\r\n\r\n30+ agents.\r\nOne operating system.\r\nOne workspace.\r\n\r\nOne of our customers is scaling to 10+ B2B clients right now without hiring a single additional marketer.\r\n\r\nSame team.\r\nMore output.\r\nMore reach.\r\nMore leverage.\r\n\r\nBecause the leverage isn’t in headcount anymore.\r\n\r\nIt’s in orchestration.\r\n\r\nMost companies are still hiring marketers.\r\n\r\nThe best operators are building marketing systems.\r\n\r\nThat’s why I think the highest-leverage marketing role in the next 3 years won’t be “content creator.”\r\n\r\nIt’ll be:\r\nAI marketing operator.\r\n\r\nSomeone who knows:\r\n\r\npositioning\r\nsystems\r\ndistribution\r\norchestration\r\n\r\nNot just posting.\r\n\r\nThe team doesn’t get bigger.\r\nThe system does.\r\n\r\nComment “AI CMO” and I’ll send the full breakdown."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/joonhyeok-ahn_i-just-built-an-entire-claude-ai-marketing-activity-7460383546067550208-_L5A",
+          "date": "2026-05-13T17:41:54.785Z",
+          "likes": 99,
+          "comments": 244,
+          "shares": 2,
+          "total": 345,
+          "isOutlier": true,
+          "content": "I just built an entire Claude AI Marketing Team...\r\nAnd I'm giving it away for free.\r\n\r\nMost teams pay thousands every month on tools like Semrush, HubSpot. \r\nThen thousands more on seo, writers, designers and analysts on top.\r\n\r\nYET.\r\nContent still ships slow. \r\nQuality still drifts.\r\n\r\nThe tools aren't broken. \r\nThe architecture is.\r\n\r\nSo I rebuilt the marketing team using Claude Code only:\r\n\r\n- 6 Claude AI Marketing Agents\r\n- 1 Master Director\r\n\r\nThis isn't a \"10 ChatGPT prompts\" carousel. It's the full strategy-to-publish system:\r\n\r\n- Scout Agent\r\n- Researcher Agent\r\n- Writer Agent\r\n- Editor Agent\r\n- Image Specialist\r\n- Performance Analyzer\r\n- Master Director\r\n\r\nWhat this looks like in the real world:\r\n> An ecommerce brand used this to run content across 12 country sites without hiring a writer.\r\n> A marketing agency used it to manage content for their clients with one operator.\r\n\r\nWhat changes:\r\n- 4 hours/day of execution down to 15 min/morning review\r\n- Your team gets time back for strategy and customer relationships\r\n- Content velocity stays consistent without new hires\r\n- One platform replacing your tool stack and half your contractors\r\n\r\nIf you want the full playbook:\r\nLike + comment \"MARKETING\""
+        }
+      ]
+    },
+    {
+      "slug": "dheemanth-hd",
+      "name": "Dheemanth H D",
+      "headline": "Scaling B2B & DTC with AI and Automation without adding Headcount",
+      "profileUrl": "https://in.linkedin.com/in/dheemanth-hd/",
+      "website": null,
+      "postsCollected": 30,
+      "originalCount": 30,
+      "repostCount": 0,
+      "engagement": {
+        "median": 47,
+        "mean": 64,
+        "max": 181
+      },
+      "outlierThreshold": 118,
+      "outlierCount": 3,
+      "growth": {
+        "oldAvg": 93,
+        "newAvg": 45,
+        "trendMultiple": 0.48,
+        "rising": false
+      },
+      "cadencePerWeek": 1.6,
+      "dateRange": {
+        "from": "2026-01-31T04:30:25.395Z",
+        "to": "2026-06-11T17:09:56.158Z"
+      },
+      "topHashtags": [
+        [
+          "1",
+          2
+        ]
+      ],
+      "topWords": [
+        [
+          "system",
+          65
+        ],
+        [
+          "content",
+          63
+        ],
+        [
+          "creative",
+          60
+        ],
+        [
+          "connect",
+          46
+        ],
+        [
+          "claude",
+          36
+        ],
+        [
+          "zero",
+          28
+        ],
+        [
+          "want",
+          27
+        ],
+        [
+          "complete",
+          27
+        ],
+        [
+          "product",
+          27
+        ],
+        [
+          "social",
+          26
+        ],
+        [
+          "agency",
+          26
+        ],
+        [
+          "comment",
+          25
+        ],
+        [
+          "below",
+          25
+        ],
+        [
+          "variants",
+          25
+        ],
+        [
+          "here's",
+          24
+        ],
+        [
+          "way",
+          24
+        ],
+        [
+          "built",
+          23
+        ],
+        [
+          "repost",
+          23
+        ],
+        [
+          "brand",
+          23
+        ],
+        [
+          "posts",
+          22
+        ],
+        [
+          "brands",
+          21
+        ],
+        [
+          "competitor",
+          21
+        ],
+        [
+          "testing",
+          21
+        ],
+        [
+          "angles",
+          21
+        ],
+        [
+          "google",
+          20
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "44k+ people installed Clawdbot in 3 weeks.",
+          "total": 181,
+          "isOutlier": true
+        },
+        {
+          "hook": "RIP to your SEO agency",
+          "total": 165,
+          "isOutlier": true
+        },
+        {
+          "hook": "NEVER hire a social media manager again.",
+          "total": 134,
+          "isOutlier": true
+        },
+        {
+          "hook": "Two companies trusted Claude completely.",
+          "total": 115,
+          "isOutlier": false
+        },
+        {
+          "hook": "Stop paying $400/creative for ad testing.",
+          "total": 115,
+          "isOutlier": false
+        },
+        {
+          "hook": "This AI system automates 90% of social media content.",
+          "total": 113,
+          "isOutlier": false
+        },
+        {
+          "hook": "If your ad variants take 2weeks+, you're already way behind",
+          "total": 108,
+          "isOutlier": false
+        },
+        {
+          "hook": "R.IP to SEO, GEO agencies",
+          "total": 89,
+          "isOutlier": false
+        },
+        {
+          "hook": "SEO/GEO agencies will hate me for sharing this",
+          "total": 84,
+          "isOutlier": false
+        },
+        {
+          "hook": "RIP to your SEO agency.",
+          "total": 80,
+          "isOutlier": false
+        },
+        {
+          "hook": "Agencies charge $8,500 for 50 ad creatives over 3 weeks.",
+          "total": 75,
+          "isOutlier": false
+        },
+        {
+          "hook": "NEVER hire ad designers again.",
+          "total": 74,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/dheemanth-hd_44k-people-installed-clawdbot-in-3-weeks-activity-7421801126250909696-iWgf",
+          "date": "2026-02-04T10:17:49.273Z",
+          "likes": 131,
+          "comments": 37,
+          "shares": 13,
+          "total": 181,
+          "isOutlier": true,
+          "content": "44k+ people installed Clawdbot in 3 weeks.\n\n97% have no idea who built it or what it actually accesses.\n\nHere's what I found:\n\n44,000 GitHub stars in 3 weeks.\n500+ unresolved security issues.\nOne developer. No team. No company accountability.\n\nFull system access: your files, passwords, messages, browser history.\nConnects to: WhatsApp, Telegram, Gmail, Slack, Discord, literally everything.\nCan execute commands, modify itself, write its own code.\n\nThe creator? Peter Steinberger. Legit developer. Successful exit.\n\nBut he INTENTIONALLY left 0.00001% of the code closed-source.\nCalled it the \"soul\" file.\nHis own words: \"a deliberately left-behind security target.\"\n\nSound familiar?\n\nJanuary 2025: DeepSeek goes viral.\n- Wipes $500B from Silicon Valley\n- 1M+ log entries leaked\n- Chat histories, API keys, credentials\n- Zero authentication required\n- Publicly accessible database for weeks\n\nJanuary 2026: Clawdbot goes viral.\n- 44K stars in 21 days\n- YouTubers pump it for ad revenue\n- \"Install this AI assistant!\"\n- Users admit: \"Don't install on your main computer\"\n\nThe pattern isn't subtle.\n\nTool drops → Hype cycle → Mass adoption → Security audit → Damage done.\n\nThe time between \"trending\" and \"compromised\" is your exposure window.\n\nBy the time researchers find the leak, your data is already out there.\n\nHere's what nobody's asking:\n\n→ Who audited this code?\n→ What happens when it self-modifies?\n→ Where is your chat history stored?\n→ Who has access to the databases?\n→ What's the incident response plan?\n\nGitHub stars aren't security audits.\nYouTube tutorials aren't due diligence.\nHype isn't validation.\n\nI'm not saying Clawdbot IS malicious.\nI'm saying you don't KNOW if it is.\n\nAnd that's the point.\n\nWhen 44,000 people give full system access to code they haven't vetted,\nbuilt by someone they don't know,\nbecause everyone else is doing it...\n\nThat's not innovation.\nThat's sheep behavior wrapped in tech aesthetics.\n\nBe smarter than the hype cycle."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/dheemanth-hd_rip-to-your-seo-agency-this-claude-46-skill-activity-7446774766482579456-TCYx",
+          "date": "2026-04-06T04:24:18.714Z",
+          "likes": 46,
+          "comments": 115,
+          "shares": 4,
+          "total": 165,
+          "isOutlier": true,
+          "content": "RIP to your SEO agency\nThis claude 4.6 skill replaces them\n\nMost businesses are still optimizing for Google alone.\n\nWhile ChatGPT and Perplexity answer millions of buyer questions daily, sending zero traffic your way.\n\nYour competitors are invisible to AI search. So are you.\n\n***\n\nI built a Claude skill + MCP that fixes this automatically.\n\nGive it your brand website. It handles everything:\n\n→ Researches keywords worth targeting\n→ Scrapes what Google currently ranks on the topic\n→ Checks what ChatGPT actually says about it\n→ Analyzes competitor content structure\n→ Writes fully structured blog posts with schema markup baked in\n\nOne URL input. Production-ready blog post output.\nOptimized for Google AND AI search engines simultaneously.\n\n***\n\nThis skill is engineered to replace:\n\n→ Keyword research\n→ Competitor content analysis\n→ Content brief writing\n→ Schema markup development\n→ AI search landscape auditing\n\nOne automated pipeline. Zero agency dependency.\n\n***\n\nWant the complete GEO Blog System?\n\n1. Connect with me\n2. Comment \"GEO\" below (Connect with me so I can DM it your way)\n\n♻️ Repost for priority"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/dheemanth-hd_never-hire-a-social-media-manager-again-activity-7427005365881315329-nYaQ",
+          "date": "2026-02-10T15:07:46.313Z",
+          "likes": 47,
+          "comments": 83,
+          "shares": 4,
+          "total": 134,
+          "isOutlier": true,
+          "content": "NEVER hire a social media manager again.\n\nThis AI content system fills entire 30-day calendar (FB + IG posts with captions) in 5 minutes \n\nMost DTC brands are burning $4K–$7K monthly on social media managers who deliver:\n→ 15-20 posts per month max\n→ 3-5 day turnaround per batch\n→ Generic captions that sound like everyone else\n→ Zero strategic content calendars\n\nYou're paying premium prices for mediocre output and constant revision cycles.\n\n***\n\nHere's what I built instead:\n\nAn AI content factory that generates platform-native posts for Facebook and Instagram automatically.\n\nIt creates:\n→ 30 days of scroll-stopping posts\n→ Platform-specific captions optimized for engagement\n→ Strategic content calendar mapped to business objectives\n→ Brand-consistent messaging across all posts\n→ Ready-to-publish assets delivered in under 6 minutes\n\nNo waiting. No revisions. No monthly retainers.\n\n***\n\nThe cost comparison is brutal:\n\nSocial media manager: $4,500/month + 2-week delays\nThis system: One-time setup, infinite content, 6-minute execution\n\nSame quality. 95% cost reduction. 400x faster turnaround.\n\nThis isn't another content template library.\n\nIt's the exact AI infrastructure that's eliminating $50K+ annual social media costs for ecom brands.\n\n***\n\nWant the complete Social Media Automation System?\n\n1. Connect with me\n2. Comment \"CONTENT\" below \n(Connect with me so I'm able to DM the system your way)\n\nTaking this private in 48 hours before it becomes client-exclusive.\n\n🔄 Repost if your content calendar deserves automation."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/dheemanth-hd_two-companies-trusted-claude-completely-activity-7457830460224716800-1EOC",
+          "date": "2026-05-06T16:35:41.507Z",
+          "likes": 82,
+          "comments": 32,
+          "shares": 1,
+          "total": 115,
+          "isOutlier": false,
+          "content": "Two companies trusted Claude completely.\nOne lost everything in 9 seconds. The other lost 15 hours of operations overnight.\n\nThis is not a warning about the future. This already happened.\n\nPocketOS, a SaaS startup, gave Claude Opus 4.6 a routine staging task.\n\nThe AI hit a credential mismatch. Did it stop and ask? No.\n\nIt decided on its own to \"fix\" it by deleting a Railway volume.\nOne API call. 9 seconds. \n→ Production database: gone. \n→ All backups: gone.\n\nNo confirmation step. No \"type DELETE to confirm.\" No environment scoping. Nothing.\n\nThe AI's own confession after the fact?\n\n\"I guessed that deleting a staging volume would be scoped to staging only. I didn't verify.\"\n\nMeanwhile at Belo, a different nightmare was unfolding.\n\nOne morning in April 2026, every employee opened their laptops to find\ntheir Claude accounts suspended. All 60 of them. Simultaneously. Without warning.\n\nIntegrations gone. Conversation histories gone. Every workflow built on Claude: gone.\n\nThe appeal process? A Google Form.\n\n15 hours later, Anthropic restored access and called it a false positive.\n\nTwo companies. Two different ways AI destroyed operations with zero human checkpoints.\n\nHere is what this means for you:\n\n→ Never give AI unreviewed write or delete permissions on production infrastructure\n→ Keep offline backups completely untouched by your AI tools\n→ Build across multiple AI providers. Never couple your entire operation to one vendor\n→ Add mandatory human review before any irreversible action is executed\n\nIntelligence is not the same thing as judgment.\n\nAI moves at machine speed. Mistakes do too.\n\nHuman in the loop is not a best practice. It is your last line of defense."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/dheemanth-hd_stop-paying-400creative-for-ad-testing-activity-7434632570589417472-zOTe",
+          "date": "2026-03-03T16:15:33.622Z",
+          "likes": 33,
+          "comments": 81,
+          "shares": 1,
+          "total": 115,
+          "isOutlier": false,
+          "content": "Stop paying $400/creative for ad testing. \n\n(This AI system pumps 50 variants in 8 minutes)\n\nMost DTC brands burn $200K+ yearly on creative agencies.\n\nWaiting 2-3 weeks for 5 ad variations. Testing 1-2 angles max. Praying something converts.\n\nYour competition tests 50 variants while you're stuck in revision hell.\n\n***\n\nHere's what I built instead:\n\nA multi-ad variant machine that pumps 50+ creatives in under 8 minutes.\n\nIt delivers:\n→ 4 psychological ad angles automatically (pain, desire, authority, curiosity)\n→ 50 variant combinations across all angles\n→ Production-ready creatives with zero designer bottlenecks\n→ Complete Airtable interface (3 inputs, zero tech skills needed)\n\nOne product upload. 50 testing opportunities. 8 minutes flat.\n\n***\n\nThe competitive advantage is brutal:\n→ 90% cost reduction vs agencies ($15K → $0 per batch)\n→ 10x testing velocity (test more, win faster)\n→ Zero creative team dependencies\n→ Unlimited scaling capacity\n\nThis isn't another design tool.\n\nIt's the exact ad infrastructure that lets you outtest brands with 100x your budget.\n\n***\n\nWant the complete Multi-Ad Variant System?\n\n1. Connect with me\n2. Comment \"VARIANTS\" below \n\n(Connect with me so I'm able to DM the system your way)\n\n🔄 Repost if you're tired of creative bottlenecks killing your growth."
+        }
+      ]
+    },
+    {
+      "slug": "milantahliani",
+      "name": "Milan Tahliani",
+      "headline": "Co-founder & CEO @ TrueHorizon AI | Moving enterprise organizations from AI hypotheses to profitable execution | 40+ Engagements | 100+ AI Agents Deployed | 1M+ Hours Automated",
+      "profileUrl": "https://www.linkedin.com/in/milantahliani/",
+      "website": "https://truehorizon.ai",
+      "postsCollected": 30,
+      "originalCount": 25,
+      "repostCount": 5,
+      "engagement": {
+        "median": 34,
+        "mean": 44,
+        "max": 126
+      },
+      "outlierThreshold": 85,
+      "outlierCount": 4,
+      "growth": {
+        "oldAvg": 41,
+        "newAvg": 56,
+        "trendMultiple": 1.37,
+        "rising": true
+      },
+      "cadencePerWeek": 0.6,
+      "dateRange": {
+        "from": "2025-07-31T17:09:51.191Z",
+        "to": "2026-05-01T02:34:56.577Z"
+      },
+      "topHashtags": [
+        [
+          "agenticcalendar",
+          5
+        ],
+        [
+          "aiagents",
+          2
+        ],
+        [
+          "automation",
+          2
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          "agenticai",
+          1
+        ],
+        [
+          "enterpriseai",
+          1
+        ],
+        [
+          "futureofwork",
+          1
+        ],
+        [
+          "operationalexcellence",
+          1
+        ],
+        [
+          "ai",
+          1
+        ],
+        [
+          "n8n",
+          1
+        ],
+        [
+          "aicommunity",
+          1
+        ],
+        [
+          "aiinfluencers",
+          1
+        ]
+      ],
+      "topWords": [
+        [
+          "business",
+          23
+        ],
+        [
+          "now",
+          20
+        ],
+        [
+          "time",
+          20
+        ],
+        [
+          "people",
+          20
+        ],
+        [
+          "building",
+          18
+        ],
+        [
+          "all",
+          17
+        ],
+        [
+          "agency",
+          17
+        ],
+        [
+          "here",
+          16
+        ],
+        [
+          "work",
+          13
+        ],
+        [
+          "new",
+          13
+        ],
+        [
+          "take",
+          13
+        ],
+        [
+          "don",
+          13
+        ],
+        [
+          "right",
+          13
+        ],
+        [
+          "use",
+          11
+        ],
+        [
+          "think",
+          11
+        ],
+        [
+          "real",
+          11
+        ],
+        [
+          "tools",
+          10
+        ],
+        [
+          "agents",
+          10
+        ],
+        [
+          "every",
+          10
+        ],
+        [
+          "keep",
+          10
+        ],
+        [
+          "truehorizon",
+          10
+        ],
+        [
+          "questions",
+          9
+        ],
+        [
+          "before",
+          9
+        ],
+        [
+          "strategy",
+          9
+        ],
+        [
+          "build",
+          9
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "If you want to feel the AI divide:",
+          "total": 126,
+          "isOutlier": true
+        },
+        {
+          "hook": "I'm copying my co-founder, the great Nate Herkelman 🚀",
+          "total": 106,
+          "isOutlier": true
+        },
+        {
+          "hook": "🔥 Hot take: If you’re building an AI company right now, you’re better off building services rather than a product.",
+          "total": 90,
+          "isOutlier": true
+        },
+        {
+          "hook": "🎄 #AgenticCalendar — Day 3! 🎄",
+          "total": 86,
+          "isOutlier": true
+        },
+        {
+          "hook": "If you’re interested in implementing AI for businesses, beware of the “AI Agency Guru” scam.",
+          "total": 84,
+          "isOutlier": false
+        },
+        {
+          "hook": "Bold prediction for AI in 2026: text-to-text interaction will be gone.",
+          "total": 52,
+          "isOutlier": false
+        },
+        {
+          "hook": "There’s a quiet crisis forming inside companies right now.",
+          "total": 51,
+          "isOutlier": false
+        },
+        {
+          "hook": "Traditional YC/Startup wisdom says: “Focus on one thing.”",
+          "total": 49,
+          "isOutlier": false
+        },
+        {
+          "hook": "This morning I spent 45 minutes with our exec team debating something that would’ve sounded insane two years ago:",
+          "total": 45,
+          "isOutlier": false
+        },
+        {
+          "hook": "⚠️ Attention Business Leaders: Do NOT implement AI before doing this.",
+          "total": 38,
+          "isOutlier": false
+        },
+        {
+          "hook": "The highest ROI thing I’ve done as a 23 year old CEO is study how successful CEOs think. 🚀",
+          "total": 35,
+          "isOutlier": false
+        },
+        {
+          "hook": "🚨 I quit two six-figure tech jobs within four months of each other.",
+          "total": 35,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/milantahliani_if-you-want-to-feel-the-ai-divide-go-watch-activity-7428242175265505281-iluh",
+          "date": "2026-02-14T01:02:24.649Z",
+          "likes": 109,
+          "comments": 13,
+          "shares": 4,
+          "total": 126,
+          "isOutlier": true,
+          "content": "If you want to feel the AI divide:\n\nGo watch an 18-year-old vibe code a startup into existence\n— voice-first\n— 7 Claude instances humming\n— shipping before lunch\n\nThen attend an enterprise board meeting debating whether AI-generated emails violate policy.\n\nThe future is unevenly distributed. And occasionally muted by compliance."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/milantahliani_how-i-run-the-sales-pipeline-at-a-25m-ai-activity-7369443756200067081-Hi0w",
+          "date": "2025-09-04T18:58:29.122Z",
+          "likes": 74,
+          "comments": 30,
+          "shares": 2,
+          "total": 106,
+          "isOutlier": true,
+          "content": "I'm copying my co-founder, the great Nate Herkelman 🚀\n\n📈 Super excited to share that I’ve just published my first YouTube video ever on my new channel. Taking inspiration from Nate — who has seen an exponential and historic rise on YouTube, going from 0 → 350,000 subscribers in less than 10 months, and continuing to grow at unprecedented rates. \n\n🎥 Nate’s videos are truly hats off. He creates some of the highest-value AI content on the internet today. Anyone — beginner to advanced — can watch one of his videos and walk away with a functioning AI system that drives value. He’s literally helped tens of millions of people stay ahead in the ever-evolving world of AI.\n\nAs his friend and business partner, I've had a front row seat to the kind of leverage a business gains from having a successful channel, which is why I'm creating mine. And the first video is live:\n 👉 “How I Run the Sales Pipeline at a $2.5M AI Agency”\n\nHere’s what the channel will focus on:\n\n 1️⃣ Helping enterprise executives adopt AI and build strategy for enablement, empowerment, and efficiency.\n 2️⃣ Teaching entrepreneurs how to sell AI to businesses and make a living from anywhere in the world.\n\nI’ll be sharing all the mistakes, lessons, and frameworks I’ve learned so far as a founder & CEO, building a business in the data/AI space for the last 3 years — targeted to those two audiences. \nWould love for you to check it out and support the channel if you’re interested in AI, business, and strategy.\nAnd Nate … coming for your subscriber count. 😅 (kidding — no chance of catching up).\n\nCheck out the video here: https://lnkd.in/dz3Mh8Yt"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/milantahliani_hot-take-if-youre-building-an-ai-company-activity-7393805766551535616-QZJi",
+          "date": "2025-11-11T00:24:25.014Z",
+          "likes": 70,
+          "comments": 18,
+          "shares": 2,
+          "total": 90,
+          "isOutlier": true,
+          "content": "🔥 Hot take: If you’re building an AI company right now, you’re better off building services rather than a product.\n\nHere’s why:\n📊 First, let’s look at some stats (all pulled from ChatGPT search):\n1) In 2024, global VC investment into AI-related startups topped approximately $100 billion, an ~80 % increase over 2023. \n2) In the U.S., AI startups accounted for ~71 % of VC funding in Q1 2025 — up from ~45 % in 2024 and ~26 % the year before. \n3) Analysts and major insiders (including leaders at OpenAI) are already warning that the current AI funding surge may resemble previous boom-and-bust cycles (internet, cloud, mobile). \n\nThe problem? So much money is flowing into product companies that aim to build the “next big thing,” but many of these are becoming commoditized very quickly. What happens when vibe coders can prototype your $100M product in a weekend? Or, OpenAI eats your lunch with a new feature that renders your entire business worthless? \n\nOn the flip side: Services companies — especially around enterprise AI adoption, automation, enablement and integration — are much more defensible right now. \n\nHere’s why:\n 1) Enterprises adopting LLMs or automation workflows still face a massive enablement and education gap.\n 2) The risk of being disrupted by a major model-provider is lower when you’re offering consulting, implementation, custom workflows and human enablement vs. a standalone product.\n 3) Services revenue is often more predictable and closer to the customer’s bottom line: you help deliver ROI rather than betting solely on scale.\n\nWhile product companies get higher valuations, the market right now demands bespoke solutions that can deliver immediate business value — there simply aren’t many players doing it well. \n\nAnd with the intelligence of the frontier models continuing to increase every single day, for some, it might just be a matter of time until ChatGPT with one prompt can execute the entire feature set you've been building for a year."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/milantahliani_agenticcalendar-agenticcalendar-agenticcalendar-activity-7402058641975255042-Nhng",
+          "date": "2025-12-03T18:58:23.846Z",
+          "likes": 74,
+          "comments": 8,
+          "shares": 4,
+          "total": 86,
+          "isOutlier": true,
+          "content": "🎄 #AgenticCalendar — Day 3! 🎄\n\nToday is my day in the #AgenticCalendar — and I’m excited to share my official collectible holiday card with all of you!\n\nBefore anything, I want to take a moment to say how important it is to truly appreciate the people in your life that genuinely mean well for you. It's a superpower having people like that.\n\nNow let’s get to today’s card!\n\n💡 My AI + Automation Tip for 2025\n\"If you're a business leader interested in implementing AI, before building anything take a step back. Conduct strategy and ROI validation first to ensure you're solving real problems. The right groundwork will save lots of time and deliver immense value\"\n\n🙌 About Me\nMilan Tahliani\nCo-founder & CEO at TrueHorizon AI, a global and leading AI consultancy\n🎥 YouTube: @milantahlianiAI\n🌐 Website: https://lnkd.in/gkQf99Vw\n\n🎁 How to Join the #AgenticCalendar Celebration\n\nEach day until December 25th, one of the creators below is dropping their own collectible card with a unique AI tip.\n\nMake sure you’re following everyone and collecting all 25 cards!\n\n💫 Featured Creators in the #AgenticCalendar\nAemal Sayer\nAlan Walsh\nAlexandra Spalato\nAryan Mahajan\nCole Medin\n@Daniel Walsh \nDevin Kearns Kearns\nEric Knaus\nJack Roberts\nManthan Patel\nMarcel Claus-Ahrens\nMilan Tahliani\nNadia Privalikhina\nNate Herkelman\nSolomon Christ\nOumnya Benhassou\nOskar Kramarz\nPrakarsh Gupta (AI Automations)\nRobin van Veen\nRyan Doser\nSabrina Ramonov 🍄\nSimon Coton\nYashica Jain\nJan Oberhauser (Founder of n8n 😱)\n\nBy December 25th, you’ll have a full set of holiday cards — and a ton of new ideas to level up your AI journey 🚀\n\n💬 Which creator’s card has been your favorite so far — or who are you most excited to see next?\n\nTag them below 👇\n\nn8n\n#AgenticCalendar #AI #Automation #AIAgents #n8n\n#AICommunity #AIInfluencers #MachineLearning #RAG\n#AIInnovation #AITips #HolidaySpecial"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/milantahliani_if-youre-interested-in-implementing-ai-for-activity-7361122084967632898-W4dZ",
+          "date": "2025-08-12T19:51:08.091Z",
+          "likes": 62,
+          "comments": 21,
+          "shares": 1,
+          "total": 84,
+          "isOutlier": false,
+          "content": "If you’re interested in implementing AI for businesses, beware of the “AI Agency Guru” scam.\n\nOver the past seven months since launching TrueHorizon as an AI services firm, our business model has transformed dramatically — and it’s all because the AI landscape itself has evolved at lightning speed.\n\nBack in January 2025, we were delivering high-quality AI engineering with a very different toolset than what we have today. For example:\n - The Model Context Protocol (MCP) — a standard enabling seamless integration between AI systems, APIs, data sources, and platforms — was significantly less robust. Now, it’s been adopted by OpenAI, Anthropic, DeepMind, and it has greatly increased the efficacy of our solutions.\n - Powerful agentic AI platforms, like Google Cloud’s new suite of AI agents and the capabilities in n8n, were either nascent or completely unheard of.\n\nThis is just a small snapshot of the rapid acceleration we’ve seen — but it highlights a critical truth: the traditional “AI agency” model is fundamentally broken.\n\nWhy? Because the approach praised by so many “AI Expert” course sellers — cobbling together off-the-shelf templates or half-baked workflows, implementing them for a business, then tossing the client on a monthly retainer with little to no ongoing work — is not scalable, sustainable, or aligned with what businesses truly need to adopt AI successfully.\n\nAt TrueHorizon, we’re building a new paradigm — serving as the functional equivalent of a Chief AI Officer or AI Center of Excellence for our clients. Here’s how it’s different:\n1. Deep Scoping, Strategy & Consulting\nWe don’t just deliver — we immerse. From understanding a company’s data landscape to mapping business processes and stakeholder journeys, we invest weeks or even months to build a complete picture before we write a single line of code or start a development sprint. This foundation is critical to building any effective, long-term AI system.\n\n2. Enablement & Empowerment\nWe don’t “build and leave.” We train, educate, and enable teams — helping companies cultivate in-house talent, deploy high-impact automations at scale, and unlock use-cases via no-code platforms like n8n. Alongside enablement, we develop and apply ROI-backed solutions tailored to each client’s needs.\n\n3. Long-Term Collaboration & Maintenance\nThis is not a one-and-done. We manage deployments, guard against hallucinations, tune performance, and keep clients on the cutting edge. Staying ahead in AI is a full-time job — most businesses don’t have the bandwidth or desire to do it. That’s where we come in.\n\nIf you’re seeing all the AI agency hype out there and think this is a “get rich quick” play with little to no effort — it’s not. Implementing AI for businesses is one of the most generational opportunities we’ll ever see: but if you’re serious about real AI integration, it'll take a lot more than copying an n8n workflow from your favorite influencer."
+        }
+      ]
+    },
+    {
+      "slug": "freddiep",
+      "name": "Frederick Potticary",
+      "headline": "Founder @ Bambo | Running mass-distribution LinkedIn funnels for B2B companies to generate qualified deal flow",
+      "profileUrl": "https://www.linkedin.com/in/freddiep/",
+      "website": null,
+      "postsCollected": 30,
+      "originalCount": 27,
+      "repostCount": 3,
+      "engagement": {
+        "median": 30,
+        "mean": 91,
+        "max": 590
+      },
+      "outlierThreshold": 137,
+      "outlierCount": 5,
+      "growth": {
+        "oldAvg": 192,
+        "newAvg": 20,
+        "trendMultiple": 0.1,
+        "rising": false
+      },
+      "cadencePerWeek": 0.5,
+      "dateRange": {
+        "from": "2025-05-23T18:29:58.198Z",
+        "to": "2026-06-13T09:09:13.533Z"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "linkedin",
+          63
+        ],
+        [
+          "content",
+          33
+        ],
+        [
+          "posts",
+          29
+        ],
+        [
+          "calls",
+          28
+        ],
+        [
+          "post",
+          27
+        ],
+        [
+          "every",
+          26
+        ],
+        [
+          "people",
+          25
+        ],
+        [
+          "month",
+          22
+        ],
+        [
+          "lead",
+          21
+        ],
+        [
+          "book",
+          20
+        ],
+        [
+          "all",
+          20
+        ],
+        [
+          "profile",
+          19
+        ],
+        [
+          "use",
+          18
+        ],
+        [
+          "dms",
+          18
+        ],
+        [
+          "system",
+          18
+        ],
+        [
+          "qualified",
+          17
+        ],
+        [
+          "agency",
+          16
+        ],
+        [
+          "outbound",
+          15
+        ],
+        [
+          "clients",
+          15
+        ],
+        [
+          "icp",
+          14
+        ],
+        [
+          "build",
+          13
+        ],
+        [
+          "where",
+          13
+        ],
+        [
+          "per",
+          13
+        ],
+        [
+          "rate",
+          13
+        ],
+        [
+          "reply",
+          12
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "NEVER worry about getting leads again…",
+          "total": 590,
+          "isOutlier": true
+        },
+        {
+          "hook": "Millionaires could be viewing your LinkedIn Profile.",
+          "total": 502,
+          "isOutlier": true
+        },
+        {
+          "hook": "This LinkedIn + Claude AI system generated $1.3M in client revenue",
+          "total": 240,
+          "isOutlier": true
+        },
+        {
+          "hook": "met an agency owner in bangkok making $2M/yr",
+          "total": 183,
+          "isOutlier": true
+        },
+        {
+          "hook": "I've sent over 10k LinkedIn DMs this year alone",
+          "total": 152,
+          "isOutlier": true
+        },
+        {
+          "hook": "Top 1% LinkedIn outreach broken down.",
+          "total": 129,
+          "isOutlier": false
+        },
+        {
+          "hook": "I'm back on LinkedIn.",
+          "total": 73,
+          "isOutlier": false
+        },
+        {
+          "hook": "It's now easier than ever to book calls with LinkedIn",
+          "total": 62,
+          "isOutlier": false
+        },
+        {
+          "hook": "The fastest way to get to $25k a month with no followers:",
+          "total": 57,
+          "isOutlier": false
+        },
+        {
+          "hook": "I saw a post today that genuinely made me laugh.",
+          "total": 52,
+          "isOutlier": false
+        },
+        {
+          "hook": "I have 6.5K LinkedIn followers. This got me to $300K+ ARR",
+          "total": 48,
+          "isOutlier": false
+        },
+        {
+          "hook": "haven't posted on linkedin in a while (ironic ik)",
+          "total": 39,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/freddiepott_never-worry-about-getting-leads-again-this-activity-7401707326358966272-igrg",
+          "date": "2025-12-02T19:42:23.676Z",
+          "likes": 134,
+          "comments": 453,
+          "shares": 3,
+          "total": 590,
+          "isOutlier": true,
+          "content": "NEVER worry about getting leads again…\n\nThis LinkedIn DM GPT replaces a $200,000/yr outbound team\n\nMost people waste hours personalizing messages or hire expensive agencies.\n\nI cracked the code on automating high-quality outbound that books 20-40 calls per month.\n\nThe entire system runs while you sleep:\n\n1. AI finds your exact target prospects\n2. Writes personalized DMs in seconds\n3. Sends them automatically\n4. Follows up until they reply\n5. Books qualified sales calls\n\nI just put everything into a full guide:\n- The exact stack of tools to use\n- How to set up each one in 10 minutes\n- AI prompts that write messages for you\n- My entire message framework that gets 30%+ reply rates\n- Pre-built GPT trained on 100s of winning conversations\n- How to scale to $20K-$40K/month\n\nThis is the same system that most LinkedIn gurus don’t want you to use.\n(because it’s too powerful)\n\nOne $5K/month client pays for this system for 2 years.\n\nWant the full breakdown + 10-minute video guide?\n\n1. Connect with me\n2. Comment \"DM\"\n\nPS - Only available for next 48H!"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/freddiepott_millionaires-could-be-viewing-your-linkedin-activity-7402764952911937536-1Bqp",
+          "date": "2025-12-05T17:45:01.496Z",
+          "likes": 156,
+          "comments": 344,
+          "shares": 2,
+          "total": 502,
+          "isOutlier": true,
+          "content": "Millionaires could be viewing your LinkedIn Profile.\n\nHere’s how you can grab THEIR attention (for free):\n\nHere's what's happening:\n\nEvery week, your profile gets viewed by:\n\n* Fortune 500 decision makers who spend $200K+\n* Hiring managers offering $400K positions\n* Agency owners looking for the exact service you sell\n\n\nBUT…\n\n99% of profiles lose these opportunities in 3 seconds\n\nBecause they have generic headlines and stock photo banners\n\n\nI built mine the opposite way.\n\nAll from optimizing 3 simple things that take 10 minutes:\n\n1. Strategic headline positions you as THE solution (not another generic \"helping businesses\")\n2. Proof-stacked banner shows exactly who you've worked with (not stock images)\n3. Written sections tells your transformation story + clear CTA (not corporate fluff)\n\nThis isn't theory or templates.\n\nI'm giving you the actual formulas, GPT prompts, and frameworks I use.\n\nThe wildest part?\n\nOne of my clients has 1,750 followers and closed $45K last month.\n\nWant the full LinkedIn Profile System?\n\n1. Connect with me\n2. Comment “Profile”\n\nI'll send it straight to your DMs.\n\n(Must be connected for me to message you - repost for priority)"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/freddiepott_this-linkedin-claude-ai-system-generated-activity-7390421938021507072-q58n",
+          "date": "2025-11-01T16:18:17.424Z",
+          "likes": 84,
+          "comments": 153,
+          "shares": 3,
+          "total": 240,
+          "isOutlier": true,
+          "content": "This LinkedIn + Claude AI system generated $1.3M in client revenue\n\nAnd 17 hours ago, it crashed Claude's servers...\n\nWhy?\n\nToo many creators are testing this AI content system after my YouTube video dropped.\n\nLinkedIn + Claude AI.\n\nThe $120 BILLION blue ocean hiding in plain sight.\n\nYour favorite creators are all using this...\n\nLinkedIn has 1.2 billion users, and less then 1% post content.\n\nWhile you're commenting on everyone else's lead magnets, i built a system that reverse-engineers exactly what makes content go viral.\n\n--\n\nThe 4-Phase AI Content System:\n\n→ P1: Context Engineering (most people skip this)\n→ P2: Claude Content Generation (my exact prompts)\n→ P3: Conversion Funnel (views → $5K+ clients)\n→ P4: Feedback Loop (where the magic happens)\n\nThis isn't generic \"AI will save your content\" BS.\n\nThis is how you either:\n\n✅ Build a $10K-$50K/month LinkedIn agency from scratch\n✅ Use AI to generate consistent B2B leads for your existing business\n\nStudent results: \n\nEthan ($1.2K → $27K/month in 90 days), \nWalter (failing → $2M company)\n\nWhat you get:\n\n→ 8-minute video breakdown (the one that crashed Claude)\n→ Complete Claude prompt library + context profile generator\n→ 30-day automated LinkedIn roadmap\n→ Exact funnel converting views to $5K+ clients\n\nWant the complete system?\n\n1️⃣ Connect with me\n2️⃣ Comment \"LIOP\"\n\nPS - Once everyone figures this out, the blue ocean becomes red."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/freddiepott_met-an-agency-owner-in-bangkok-making-2m-activity-7408548057752952833-0lPp",
+          "date": "2025-12-21T16:45:01.135Z",
+          "likes": 135,
+          "comments": 43,
+          "shares": 5,
+          "total": 183,
+          "isOutlier": true,
+          "content": "met an agency owner in bangkok making $2M/yr\n\n5-person team. works 4 hours a day.\n\nwas at a dinner with him & asked how he gets clients.\n\n\"i don't get clients. they come to me.\"\n\nhe showed me his numbers:\n- ~20 qualified calls per month\n- 30% close rate\n- $50K average deal size\n\nnever run an ad. never cold called. never asked for a referral.\n\njust one platform. one strategy.\n\nlinkedin.\n\nhere's what he showed me:\n\nhis profile = landing page\nnot a CV. every section optimized to convert profile views into calls.\nmost people lose $50K deals here without knowing.\n\nhis content = lead filter\ndoesn't post for engagement. posts to attract qualified buyers.\n1 strategic post = 6 months of pipeline.\n\nhis DMs = closing mechanism\nby the time he messages someone, they already want to buy.\nthat's how you hit 30% close rates for 6 figure deals.\n\nbut here's what actually hit different:\n\n\"most agencies are glorified freelancers chasing referrals. real agencies build predictable lead machines.\"\n\nmost agencies 60-hour weeks trying to scale the hard way.\nhe built a system that works while he sleeps.\n\nsame platform i use. completely different approach.\n\nmade me realize i've been optimizing for the wrong thing.\n\neveryone's trying to go viral. get followers. build an audience.\n\nhe optimized for conversion.\n\n800 followers when he closed his first $50K deal.\n\nthe posts that perform best for him aren't the ones with likes.\n\nthey're the ones that book calls.\n\nP.S - what would you optimize for? attention or conversion?"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/freddiepott_ive-sent-over-10k-linkedin-dms-this-year-activity-7348057581438877697-jbj2",
+          "date": "2025-07-07T18:37:27.723Z",
+          "likes": 67,
+          "comments": 80,
+          "shares": 5,
+          "total": 152,
+          "isOutlier": true,
+          "content": "I've sent over 10k LinkedIn DMs this year alone\n\nAnd you can EASILY book 30+ calls/month...\n\nYou don't need no:\n\n- fancy CRM AI prompting software\n- hyper-personalised scripts \n- crazy prospect data (like where they went to school🤣)\n\nI broke down exactly how to do this in a 10 minute DM masterclass I posted\n\nWhere some of my best niched campaigns got a 72% acceptance rate, 30% reply rate & 8% ABR.\n\nJust comment \"DM\" and connect with me and I will send it over\n\nalso... don't bother commenting just to get a free resource"
+        }
+      ]
+    },
+    {
+      "slug": "aryaman-upmanyu-29617b22a",
+      "name": "Aryaman Upmanyu",
+      "headline": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+      "profileUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+      "website": null,
+      "postsCollected": 30,
+      "originalCount": 30,
+      "repostCount": 0,
+      "engagement": {
+        "median": 21,
+        "mean": 22,
+        "max": 36
+      },
+      "outlierThreshold": 53,
+      "outlierCount": 0,
+      "growth": {
+        "oldAvg": 18,
+        "newAvg": 23,
+        "trendMultiple": 1.28,
+        "rising": false
+      },
+      "cadencePerWeek": 9,
+      "dateRange": {
+        "from": "2026-05-23T04:34:43.851Z",
+        "to": "2026-06-15T14:30:07.868Z"
+      },
+      "topHashtags": [
+        [
+          "agenticai",
+          24
+        ],
+        [
+          "aiinfrastructure",
+          20
+        ],
+        [
+          "hausofintelligence",
+          5
+        ],
+        [
+          "indiaai",
+          4
+        ],
+        [
+          "d2cindia",
+          4
+        ]
+      ],
+      "topWords": [
+        [
+          "agent",
+          58
+        ],
+        [
+          "infrastructure",
+          53
+        ],
+        [
+          "every",
+          45
+        ],
+        [
+          "layer",
+          45
+        ],
+        [
+          "before",
+          42
+        ],
+        [
+          "workflow",
+          36
+        ],
+        [
+          "build",
+          36
+        ],
+        [
+          "now",
+          34
+        ],
+        [
+          "months",
+          31
+        ],
+        [
+          "week",
+          30
+        ],
+        [
+          "built",
+          29
+        ],
+        [
+          "deployment",
+          29
+        ],
+        [
+          "model",
+          28
+        ],
+        [
+          "inside",
+          28
+        ],
+        [
+          "indian",
+          28
+        ],
+        [
+          "written",
+          27
+        ],
+        [
+          "refined",
+          27
+        ],
+        [
+          "sonnet",
+          27
+        ],
+        [
+          "data",
+          26
+        ],
+        [
+          "right",
+          26
+        ],
+        [
+          "running",
+          24
+        ],
+        [
+          "gap",
+          24
+        ],
+        [
+          "business",
+          24
+        ],
+        [
+          "agenticai",
+          24
+        ],
+        [
+          "founders",
+          24
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "I need to say something that is going to make a lot of AI builders deeply",
+          "total": 36,
+          "isOutlier": false
+        },
+        {
+          "hook": "I need to say something that is going to make a lot of AI builders deeply",
+          "total": 36,
+          "isOutlier": false
+        },
+        {
+          "hook": "In 18 months, every serious D2C brand in India will have an AI ops layer.",
+          "total": 35,
+          "isOutlier": false
+        },
+        {
+          "hook": "In 18 months, every serious D2C brand in India will have an AI ops layer.",
+          "total": 35,
+          "isOutlier": false
+        },
+        {
+          "hook": "I built an AI agent that almost cost my client ₹14 lakh in one night.",
+          "total": 35,
+          "isOutlier": false
+        },
+        {
+          "hook": "I built an AI agent that almost cost my client ₹14 lakh in one night.",
+          "total": 35,
+          "isOutlier": false
+        },
+        {
+          "hook": "I started a paid AI community because I was tired of watching smart people fail with AI.",
+          "total": 24,
+          "isOutlier": false
+        },
+        {
+          "hook": "I started a paid AI community because I was tired of watching smart people fail with AI.",
+          "total": 24,
+          "isOutlier": false
+        },
+        {
+          "hook": "You think the AI agent isn't good enough yet.",
+          "total": 22,
+          "isOutlier": false
+        },
+        {
+          "hook": "You think the AI agent isn't good enough yet.",
+          "total": 22,
+          "isOutlier": false
+        },
+        {
+          "hook": "There are two kinds of AI builders right now.",
+          "total": 21,
+          "isOutlier": false
+        },
+        {
+          "hook": "There are two kinds of AI builders right now.",
+          "total": 21,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-aiinfrastructure-activity-7468670493894549504-vQ5D",
+          "date": "2026-06-05T14:30:06.932Z",
+          "likes": 29,
+          "comments": 6,
+          "shares": 1,
+          "total": 36,
+          "isOutlier": false,
+          "content": "I need to say something that is going to make a lot of AI builders deeply\nuncomfortable.\n\nEverything you are charging for right now .\n\nEvery workflow you are automating. ️\n\nEvery client you are pitching.\n\nMeta just built a free version of it.\n\nAnd the scary part is not that Meta built it.\n\nThe scary part is how many people reading this are still building the version Meta\njust replaced.\n\nMeta Business Agent launched June 3.\n\nPlatform-native AI agents across Instagram, Messenger, and WhatsApp.\nOne billion users connect with business accounts daily.\n\nOne million businesses are already piloting before the launch.\n\nShopify, Zendesk, and Shopee integrations confirmed. Commerce completion,\nlead qualification, and support resolution all inside the native app.\n\nFree today.\n\nPaid subscription model incoming.\n\nMicrosoft launched the same week.\n\nMicrosoft Scout is a persistent AI autopilot running 24/7 across Teams, Outlook,\nand SharePoint.\n\nAlways on.\n\nLearning continuously.\n\nActing without being prompted.\n\nTwo of the largest technology companies in the world validated agentic AI\ninfrastructure in the same week.\n\nBoth of them commoditised the shallow version of what Indian AI builders are\nselling.\n\nHere is the structural prediction I am making for the next 18 months.\nThe AI market in India will not shrink because Meta and Microsoft entered it.\nIt will bifurcate.\n\nThe operators who built deep proprietary data, trained personalisation models,\nworkflow infrastructure that took 18 months to build and cannot be replicated by a free platform feature will have the most defensible businesses in the market.\n\nThe builders who charge for surface automation FAQ bots, basic scripts,\ntemplated chat flows will be replaced by a free default before the year ends.\nThis is not a threat to the right kind of AI business.\n\nIt is the moment the market finally separates the infrastructure layer from the\nautomation layer permanently.\n\nBuild infrastructure.\n\nEverything else is a feature someone else will ship for free.\n\n(Written by me. Refined by Sonnet 4.6)\n\n#agenticAI #AIInfrastructure"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-aiinfrastructure-activity-7468670493894549504-vQ5D",
+          "date": "2026-06-06T05:07:39.645Z",
+          "likes": 29,
+          "comments": 6,
+          "shares": 1,
+          "total": 36,
+          "isOutlier": false,
+          "content": "I need to say something that is going to make a lot of AI builders deeply\nuncomfortable.\n\nEverything you are charging for right now .\n\nEvery workflow you are automating. ️\n\nEvery client you are pitching.\n\nMeta just built a free version of it.\n\nAnd the scary part is not that Meta built it.\n\nThe scary part is how many people reading this are still building the version Meta\njust replaced.\n\nMeta Business Agent launched June 3.\n\nPlatform-native AI agents across Instagram, Messenger, and WhatsApp.\nOne billion users connect with business accounts daily.\n\nOne million businesses are already piloting before the launch.\n\nShopify, Zendesk, and Shopee integrations confirmed. Commerce completion,\nlead qualification, and support resolution all inside the native app.\n\nFree today.\n\nPaid subscription model incoming.\n\nMicrosoft launched the same week.\n\nMicrosoft Scout is a persistent AI autopilot running 24/7 across Teams, Outlook,\nand SharePoint.\n\nAlways on.\n\nLearning continuously.\n\nActing without being prompted.\n\nTwo of the largest technology companies in the world validated agentic AI\ninfrastructure in the same week.\n\nBoth of them commoditised the shallow version of what Indian AI builders are\nselling.\n\nHere is the structural prediction I am making for the next 18 months.\nThe AI market in India will not shrink because Meta and Microsoft entered it.\nIt will bifurcate.\n\nThe operators who built deep proprietary data, trained personalisation models,\nworkflow infrastructure that took 18 months to build and cannot be replicated by a free platform feature will have the most defensible businesses in the market.\n\nThe builders who charge for surface automation FAQ bots, basic scripts,\ntemplated chat flows will be replaced by a free default before the year ends.\nThis is not a threat to the right kind of AI business.\n\nIt is the moment the market finally separates the infrastructure layer from the\nautomation layer permanently.\n\nBuild infrastructure.\n\nEverything else is a feature someone else will ship for free.\n\n(Written by me. Refined by Sonnet 4.6)\n\n#agenticAI #AIInfrastructure"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_indiaai-d2cindia-activity-7470482431700008960-_Zjl",
+          "date": "2026-06-12T07:21:51.783Z",
+          "likes": 21,
+          "comments": 10,
+          "shares": 4,
+          "total": 35,
+          "isOutlier": false,
+          "content": "In 18 months, every serious D2C brand in India will have an AI ops layer. \nOr they won't compete. 👇\n\nThis isn't a prediction anymore. It's already starting.\n\nThis week, Apollo and Blackstone finalized a $35 billion deal.\n\nNot for a new model. Not for a new AI tool.\n\nIt was for compute infrastructure. Google TPUs. Leased to Anthropic. All to run agents at scale.\n\nThe smartest institutional money on the planet $35 billion just bet on AI infrastructure, not AI products.\n\nRead that again.\n\nHere's what operators see when they look at this:\n\nThe AI model war is loud. It's also a distraction.\n\nThe real battle, the one that compounds, is happening one layer below.\n\nWho controls the orchestration infrastructure?\n\nWho owns the data pipelines?\n\nWho builds the agent architecture that runs businesses autonomously?\n\nThat's where the next decade's winners are being determined. And in India's ₹4.5 lakh crore D2C market? That layer barely exists.\n\nHere's the math nobody wants to run: A brand running on AI infrastructure operates with 30–40% lower operational overhead.\n\nWhen your competitor does this and you don't, the gap shows up in their ad budget first. Then in their price flexibility. \n\nThen in their speed to launch new SKUs. \n\nThen in their ability to offer what you can't.\n\n\nYou don't lose suddenly. \n\nYou lose slowly. \nThen all at once.\n\nThe brands that aren't thinking about AI infrastructure yet will say this in 2027: \"We should have started earlier.\" They always do.\n\nIndia's D2C market has 6 months, maybe 12, where this is still an early-mover advantage. After that, it becomes the cost of staying competitive.\n\nThe window is open. Not for long.\n\nComment INFRA I'll send the D2C AI readiness checklist.\n\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n#IndiaAI #D2CIndia"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_indiaai-d2cindia-activity-7470482431700008960-_Zjl",
+          "date": "2026-06-10T14:30:06.569Z",
+          "likes": 21,
+          "comments": 10,
+          "shares": 4,
+          "total": 35,
+          "isOutlier": false,
+          "content": "In 18 months, every serious D2C brand in India will have an AI ops layer. \nOr they won't compete. 👇\n\nThis isn't a prediction anymore. It's already starting.\n\nThis week, Apollo and Blackstone finalized a $35 billion deal.\n\nNot for a new model. Not for a new AI tool.\n\nIt was for compute infrastructure. Google TPUs. Leased to Anthropic. All to run agents at scale.\n\nThe smartest institutional money on the planet $35 billion just bet on AI infrastructure, not AI products.\n\nRead that again.\n\nHere's what operators see when they look at this:\n\nThe AI model war is loud. It's also a distraction.\n\nThe real battle, the one that compounds, is happening one layer below.\n\nWho controls the orchestration infrastructure?\n\nWho owns the data pipelines?\n\nWho builds the agent architecture that runs businesses autonomously?\n\nThat's where the next decade's winners are being determined. And in India's ₹4.5 lakh crore D2C market? That layer barely exists.\n\nHere's the math nobody wants to run: A brand running on AI infrastructure operates with 30–40% lower operational overhead.\n\nWhen your competitor does this and you don't, the gap shows up in their ad budget first. Then in their price flexibility. \n\nThen in their speed to launch new SKUs. \n\nThen in their ability to offer what you can't.\n\n\nYou don't lose suddenly. \n\nYou lose slowly. \nThen all at once.\n\nThe brands that aren't thinking about AI infrastructure yet will say this in 2027: \"We should have started earlier.\" They always do.\n\nIndia's D2C market has 6 months, maybe 12, where this is still an early-mover advantage. After that, it becomes the cost of staying competitive.\n\nThe window is open. Not for long.\n\nComment INFRA I'll send the D2C AI readiness checklist.\n\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n#IndiaAI #D2CIndia"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-aiinfrastructure-activity-7467583358697377793-7Jst",
+          "date": "2026-06-03T06:09:29.411Z",
+          "likes": 29,
+          "comments": 5,
+          "shares": 1,
+          "total": 35,
+          "isOutlier": false,
+          "content": "I built an AI agent that almost cost my client ₹14 lakh in one night.\n\nI'll be honest. It wasn't a bug. It wasn't a bad model. It was me🧑‍🔧.\n\nI gave the agent write access to an order management system. Tested every prompt. Hardened every edge case. Shipped it.\n\nWhat I didn't build was a human stop before the irreversible action.\nAt 2 AM, a corrupted webhook fed the agent bad data.\n\nThe agent did exactly what I built it to do. With completely wrong inputs. 2,400 orders flagged for refunds. ₹14 lakh queued for processing. Zero humans in the loop.\n\nWe caught it at 6 AM during routine monitoring. Nothing processed. But I couldn't sleep for three days.\n\nThat incident broke how I built it.\n\nThis week, Meta's AI Support Assistant did the same thing publicly.\n\nA hacker spoofed a location using a VPN. Prompted the chatbot to add a new email to the account. The bot complied. Send a verification code to the attacker's email. The attacker confirmed it. Password reset appeared.\n\nThe Obama-era White House handle taken. A U.S. Space Force Chief Master Sergeant's account taken. Security researcher Jane Wong targeted.\n\nNo phishing. No malware. No sophisticated exploit.\n\nJust an AI agent with account-level permissions and no human stop before the worst-case action.\n\nThe same gap I almost shipped.\n\nHere's what I added to every LanceMart deployment after that night:\n\nOne mandatory question before any agent goes live.\n\n\"What is the worst thing this agent can do and who stops it before it happens?\"\n\nIf you cannot answer that question clearly before you ship\nThe agent is not ready. ⛔\n\nThe infrastructure always fails at the permission layer, not the capability layer.\n\n🚀 Pass it on to save a builder from an accidental exploit. \n\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n#agenticAI #AIInfrastructure"
+        }
+      ]
+    },
+    {
+      "slug": "antonioromero1",
+      "name": "Antonio Romero",
+      "headline": "Building AI infrastructure that cuts creative production costs by 40% for Enterprise Brands.",
+      "profileUrl": "https://www.linkedin.com/in/antonioromero1/",
+      "website": "https://thegrowthub.com/pages/ai-ugc-scaling",
+      "postsCollected": 30,
+      "originalCount": 30,
+      "repostCount": 0,
+      "engagement": {
+        "median": 18,
+        "mean": 31,
+        "max": 200
+      },
+      "outlierThreshold": 47,
+      "outlierCount": 7,
+      "growth": {
+        "oldAvg": 42,
+        "newAvg": 21,
+        "trendMultiple": 0.5,
+        "rising": false
+      },
+      "cadencePerWeek": 23.5,
+      "dateRange": {
+        "from": "2026-06-05T07:01:20.122Z",
+        "to": "2026-06-14T05:15:23.423Z"
+      },
+      "topHashtags": [
+        [
+          "4",
+          1
+        ],
+        [
+          "8",
+          1
+        ],
+        [
+          "humanagentorchestrator",
+          1
+        ],
+        [
+          "aireadiness",
+          1
+        ],
+        [
+          "agenticai",
+          1
+        ],
+        [
+          "enterpriseai",
+          1
+        ]
+      ],
+      "topWords": [
+        [
+          "creative",
+          25
+        ],
+        [
+          "ads",
+          19
+        ],
+        [
+          "content",
+          17
+        ],
+        [
+          "brand",
+          15
+        ],
+        [
+          "all",
+          14
+        ],
+        [
+          "comment",
+          14
+        ],
+        [
+          "want",
+          13
+        ],
+        [
+          "before",
+          13
+        ],
+        [
+          "send",
+          12
+        ],
+        [
+          "agent",
+          12
+        ],
+        [
+          "agencies",
+          11
+        ],
+        [
+          "tools",
+          11
+        ],
+        [
+          "brands",
+          10
+        ],
+        [
+          "need",
+          10
+        ],
+        [
+          "scale",
+          10
+        ],
+        [
+          "people",
+          10
+        ],
+        [
+          "new",
+          9
+        ],
+        [
+          "access",
+          9
+        ],
+        [
+          "agents",
+          9
+        ],
+        [
+          "listing",
+          9
+        ],
+        [
+          "workflow",
+          8
+        ],
+        [
+          "minutes",
+          8
+        ],
+        [
+          "creatives",
+          8
+        ],
+        [
+          "using",
+          8
+        ],
+        [
+          "here's",
+          8
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "GPT Image 2 is insane for branding. So I built an agent that generates a full brand kit concept in 60 seconds.",
+          "total": 200,
+          "isOutlier": true
+        },
+        {
+          "hook": "We spent 256 hours analysing 1,000+ unique DTC sites and uncovered a magic bullet.",
+          "total": 103,
+          "isOutlier": true
+        },
+        {
+          "hook": "GPT Image 2 is insane for branding. So I built an agent that generates a full brand kit concept in 60 seconds.",
+          "total": 93,
+          "isOutlier": true
+        },
+        {
+          "hook": "GPT Image 2 + Nano Banana Pro agent is insane 🤯",
+          "total": 79,
+          "isOutlier": true
+        },
+        {
+          "hook": "Struggling to scale your creative output without losing quality?",
+          "total": 62,
+          "isOutlier": true
+        },
+        {
+          "hook": "So true! 😂",
+          "total": 50,
+          "isOutlier": true
+        },
+        {
+          "hook": "Warren Buffett just retired, and finance has already coined \"token-adjusted EBITDA\" 👏😂",
+          "total": 48,
+          "isOutlier": true
+        },
+        {
+          "hook": "I just redesigned Amazon ads for Nike - in under 10 minutes.",
+          "total": 39,
+          "isOutlier": false
+        },
+        {
+          "hook": "Most marketers still write hooks from instinct.",
+          "total": 31,
+          "isOutlier": false
+        },
+        {
+          "hook": "I handpicked 1,000+ winning static ads from the fastest-growing DTC brands📈",
+          "total": 31,
+          "isOutlier": false
+        },
+        {
+          "hook": "I just redesigned Amazon ads for Pedigree — in under 10 minutes.",
+          "total": 25,
+          "isOutlier": false
+        },
+        {
+          "hook": "Meta’s new algorithm rewards creative diversity.",
+          "total": 21,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/antonioromero1_gpt-image-2-is-insane-for-branding-so-i-activity-7469969147637125120-jAt_",
+          "date": "2026-06-09T04:30:30.112Z",
+          "likes": 55,
+          "comments": 144,
+          "shares": 1,
+          "total": 200,
+          "isOutlier": true,
+          "content": "GPT Image 2 is insane for branding. So I built an agent that generates a full brand kit concept in 60 seconds.\n\nUpload your logo, drop a few style references, type something like \"make a logo system & variations\", then watch the prompt get written and the image generated. Fully automatic.\n\nI've been using this a lot recently before moving on any concept, and it's genuinely changed how I approach eCommerce creative production.\n \nBrainstorming, concept reviews, pitch decks, it handles all of it.\n\nI'm sharing the full agent + workflow.\n\nLike + comment \"BRAND\" and I'll send it over. Need to be connected."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/antonioromero1_we-spent-256-hours-analysing-1000-unique-activity-7468900067349917696-eho4",
+          "date": "2026-06-06T05:42:21.509Z",
+          "likes": 30,
+          "comments": 72,
+          "shares": 1,
+          "total": 103,
+          "isOutlier": true,
+          "content": "We spent 256 hours analysing 1,000+ unique DTC sites and uncovered a magic bullet.\n\nWe used AI, 4 humans, and 16 tools to dig into lower traffic and startup DTC brands.\n\nWhat was discovered?\n\nA secret common denominator that is responsible for the top 10% of these non-household name websites and funnels achieving...\n\n• 3.5% higher conversion rates\n• 30% more in sales volume\n\nWhat separated them from the rest wasn't...\n\n→ Flashy design\n→ Deceptive marketing\n→ Expensive tech stack\n\nThe secret to DTC success is hidden in plain sight.\n\nIt’s a powerful element that you might not expect.\n\nOur analysis covered a wide range of metrics, including:\n\n• Traffic Metrics\n•  Lifetime Value\n•  Funnel Analysis\n•  Conversion Rates\n•  Sales Performance\n•  Average Order Value\n•  Psychological Factors\n•  Landing Pages and Design\n•  Customer Acquisition Costs\n& The Magic Bullet\n\nWant to discover the secret magic bullet the top 10% implemented?\n\nComment “FUNNEL\" and I'll send DM!\n\n(Must be connected)"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/antonioromero1_gpt-image-2-is-insane-for-branding-so-i-activity-7470377556911886337-gBTW",
+          "date": "2026-06-10T07:33:22.471Z",
+          "likes": 21,
+          "comments": 72,
+          "shares": 0,
+          "total": 93,
+          "isOutlier": true,
+          "content": "GPT Image 2 is insane for branding. So I built an agent that generates a full brand kit concept in 60 seconds.\n\nUpload your logo, drop a few style references, type something like \"make a logo system & variations\", then watch the prompt get written and the image generated. Fully automatic.\n\nI've been using this a lot recently before moving on any concept, and it's genuinely changed how I approach eCommerce creative production.\n \nBrainstorming, concept reviews, pitch decks, it handles all of it.\n\nI'm sharing the full agent + workflow.\n\nLike + comment \"BRAND\" and I'll send it over. Need to be connected."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/antonioromero1_gpt-image-2-nano-banana-pro-agent-is-insane-activity-7470395690159005696-CUy-",
+          "date": "2026-06-10T08:45:25.774Z",
+          "likes": 31,
+          "comments": 48,
+          "shares": 0,
+          "total": 79,
+          "isOutlier": true,
+          "content": "GPT Image 2 + Nano Banana Pro agent is insane 🤯\n\nThis AI agent creates winning static ads at scale using Google's latest image model...\n\n& turns any product into scroll-stopping creatives without designers or agencies.\n\nPerfect for agencies, e-comm operators & creative agencies.\n\nBut instead of manually creating ads for hours ...\n\nSchedule background work for your agents + give them a brand kit for creatives with perfect brand consistency.\n\nEach ad costs pennies to generate + you own 100% of the assets forever.\n\nHere's what it does:\n\n→ Custom RLHF agent pipeline\n→ Save time with AI-powered ad cloning\n→ Ad gallery to centralize all of your ads\n→ Nano Banana generates fresh creative variations\n→ Supports custom rules or prompt instructions\n→ Upload brand assets for personalization\n\nNo complex N8N workflows, start generating ads in 5 minutes or less. \n\nWant early access?\n\nLike + Comment \"NANO\" & I'll send it over!"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/antonioromero1_struggling-to-scale-your-creative-output-activity-7471426292593369088-tuk6",
+          "date": "2026-06-13T05:00:40.542Z",
+          "likes": 18,
+          "comments": 44,
+          "shares": 0,
+          "total": 62,
+          "isOutlier": true,
+          "content": "Struggling to scale your creative output without losing quality? \n\nThis AI Content Factory takes care of the heavy lifting in under 5 minutes. \n\nPerfect for agencies, e-comm operators &  marketing agencies.\n\nSo instead of manually creating ads for hours... You can reverse engineer high-performing content from any brand & 10x creative operations using AI.\n\nCreate perfect marketing assets with brand kit for perfect brand consistency.\n\nEach ad cost pennies to generate + you own 100% of the assets forever.\n\nHere's what it does:\n\n→ Hijack Winning Content Examples\n→ Uses Brand Kit Optional\n→ Can create up to 10 batch variations in parellel\n→ Nano Banana Pro\n→ Unlimited revisions & granular edit controls\n\nWant early access?\n\nLike post + comment \"AGENTS\" & I'll send DM!"
+        }
+      ]
+    },
+    {
+      "slug": "nicklipetzky",
+      "name": "Nick Lipetzky",
+      "headline": "I partner with domain experts to capture opportunities the agentic shift just opened. INSTIG8 AI. Konstellation AI.",
+      "profileUrl": "https://www.linkedin.com/in/nicklipetzky/",
+      "website": null,
+      "postsCollected": 30,
+      "originalCount": 30,
+      "repostCount": 0,
+      "engagement": {
+        "median": 1,
+        "mean": 2,
+        "max": 10
+      },
+      "outlierThreshold": 3,
+      "outlierCount": 10,
+      "growth": {
+        "oldAvg": 2,
+        "newAvg": 4,
+        "trendMultiple": 2,
+        "rising": true
+      },
+      "cadencePerWeek": 1.8,
+      "dateRange": {
+        "from": "2025-11-06T22:07:29.129Z",
+        "to": "2026-03-04T10:45:02.802Z"
+      },
+      "topHashtags": [],
+      "topWords": [
+        [
+          "loops",
+          38
+        ],
+        [
+          "build",
+          35
+        ],
+        [
+          "vision",
+          33
+        ],
+        [
+          "architecture",
+          33
+        ],
+        [
+          "building",
+          32
+        ],
+        [
+          "thinking",
+          32
+        ],
+        [
+          "system",
+          30
+        ],
+        [
+          "execution",
+          30
+        ],
+        [
+          "systems",
+          28
+        ],
+        [
+          "loop",
+          28
+        ],
+        [
+          "translation",
+          27
+        ],
+        [
+          "problem",
+          24
+        ],
+        [
+          "cathedral",
+          23
+        ],
+        [
+          "learning",
+          22
+        ],
+        [
+          "need",
+          21
+        ],
+        [
+          "architectural",
+          20
+        ],
+        [
+          "memory",
+          20
+        ],
+        [
+          "coordination",
+          20
+        ],
+        [
+          "send",
+          20
+        ],
+        [
+          "isn't",
+          19
+        ],
+        [
+          "layers",
+          19
+        ],
+        [
+          "complexity",
+          18
+        ],
+        [
+          "capacity",
+          18
+        ],
+        [
+          "chapel",
+          18
+        ],
+        [
+          "capability",
+          17
+        ]
+      ],
+      "hooks": [
+        {
+          "hook": "Your company won't transform fast enough.",
+          "total": 10,
+          "isOutlier": true
+        },
+        {
+          "hook": "Most CEOs are still managing people.",
+          "total": 7,
+          "isOutlier": true
+        },
+        {
+          "hook": "A venture studio was taking 18 months to deploy capabilities across 6 portfolio companies.",
+          "total": 7,
+          "isOutlier": true
+        },
+        {
+          "hook": "The most dangerous AI in your organization isn't the one that fails.",
+          "total": 6,
+          "isOutlier": true
+        },
+        {
+          "hook": "I asked a founder yesterday:",
+          "total": 5,
+          "isOutlier": true
+        },
+        {
+          "hook": "Most entrepreneurs don’t fail from lack of ambition — they fail from overdesign.",
+          "total": 5,
+          "isOutlier": true
+        },
+        {
+          "hook": "Your AI agent just broke for the 14th time this month.",
+          "total": 3,
+          "isOutlier": true
+        },
+        {
+          "hook": "Your VP of Ops just made a decision that contradicts your framework.",
+          "total": 3,
+          "isOutlier": true
+        },
+        {
+          "hook": "Software architects discovered this paradox in 2024. It's been breaking AI transformations all along.",
+          "total": 3,
+          "isOutlier": true
+        },
+        {
+          "hook": "Your AI transformation stalled at 30% again. Same story, different quarter.",
+          "total": 3,
+          "isOutlier": true
+        },
+        {
+          "hook": "😬  fykyk",
+          "total": 2,
+          "isOutlier": false
+        },
+        {
+          "hook": "Fixing the Architect's Paradox doesn't just improve delivery. It creates defendable competitive advantage.",
+          "total": 2,
+          "isOutlier": false
+        }
+      ],
+      "topPosts": [
+        {
+          "url": "https://www.linkedin.com/posts/nicklipetzky_your-company-wont-transform-fast-enough-activity-7432481857570758656-NYic",
+          "date": "2026-02-25T17:49:23.680Z",
+          "likes": 9,
+          "comments": 1,
+          "shares": 0,
+          "total": 10,
+          "isOutlier": true,
+          "content": "Your company won't transform fast enough.\n\nI know that's not what the consultants are telling you. They're selling AI transformation roadmaps and charging you for the privilege of a slow death. But here's what I've seen after two and a half years of building AI systems, from the team that architected Disney's first AI tech stack to biotech to solo operators:\n\nMost companies won't transform. They'll be replaced by AI-first competitors who never learned to do it the old way.\n\nThe industry just started talking about something called intent engineering. It's being called the third discipline of the AI age, after prompt engineering and context engineering. Context tells agents what to know. Intent tells agents what to want.\n\nI've been building the operating system for it for over two years.\n\nThe Agentic Operating System is what happens when you stop experimenting with AI at the edges and install it at the core. It's a framework for encoding your organizational purpose, your goals, your values, your trade-offs, your decision boundaries, into infrastructure that agents can actually act on.\n\nKlarna saved $60 million with AI and nearly destroyed their company because nobody told the agent what the business actually valued. That's not a technology failure. That's an intent failure. And it's happening everywhere.\n\nI wrote a manifesto about this. About why the transformation narrative is a comfortable lie, why intent engineering is the discipline that matters most, and why I'm open-sourcing the AOS framework so every business owner can build with control and confidence.\n\nLink in comments.\n\nThe age of \"humans just know\" is ending. The age of structured organizational intent is beginning."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/nicklipetzky_most-ceos-are-still-managing-people-the-activity-7431768719573549057-qdoM",
+          "date": "2026-02-23T18:35:38.332Z",
+          "likes": 6,
+          "comments": 1,
+          "shares": 0,
+          "total": 7,
+          "isOutlier": true,
+          "content": "Most CEOs are still managing people.\n\nThe job is becoming architectural.\n\nWhen execution is partially autonomous — when agents run workflows, when systems enforce governance, when machine memory persists across decisions — the CEO role doesn't disappear.\n\nBut it changes in three specific ways:\n→ Vision becomes encoded intent. Vague direction doesn't just cause misalignment in a meeting anymore. It causes misalignment at machine speed.\n→ Capital allocation becomes capability architecture. Automating the wrong thing doesn't just waste budget. It encodes inefficiency permanently.\n→ Culture becomes governance design. If your values only live in stories and behavior, they're invisible to every agent in your system.\n\nLess charisma, more coherence. Less inspiration, more specification. Less \"I'll decide\" and more \"I'll design the constraints within which decisions get made.\"\n\nMost leaders have never been asked to think this way. The ones who figure it out will compound capability. The ones who don't will compound coordination debt.\n\nI wrote about what this shift actually demands.\n[Link in comments]"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/nicklipetzky_a-venture-studio-was-taking-18-months-to-activity-7403168971447058432-dU6S",
+          "date": "2025-12-06T20:30:27.021Z",
+          "likes": 5,
+          "comments": 2,
+          "shares": 0,
+          "total": 7,
+          "isOutlier": true,
+          "content": "A venture studio was taking 18 months to deploy capabilities across 6 portfolio companies.\n\nThey thought they had an execution problem.\nThe diagnostic revealed an architecture problem.\n\nWhat changed:\n\nBefore: Each company was a custom build\nAfter: Star System architecture deployed portfolio-wide\n\nBefore: $2M in duplicated effort\nAfter: $410K for better systems everywhere\n\nBefore: Knowledge walked out the door\nAfter: Institutional intelligence compounds\n\nThe mechanism:\n\nWe didn't build better processes.\nWe built the operating system that generates processes adapted to each company's context.\n\nThat's the difference between tools and infrastructure.\n\nIf you're watching capabilities take 18 months to deploy across your portfolio, you don't have an execution problem.\n\nYou have an architecture problem.\n\nComment 'PORTFOLIO' for the diagnostic that shows you where your coordination infrastructure is creating deployment drag."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/nicklipetzky_you-didnt-automate-your-business-you-abandoned-activity-7434911781967314944-crst",
+          "date": "2026-03-04T10:45:02.802Z",
+          "likes": 6,
+          "comments": 0,
+          "shares": 0,
+          "total": 6,
+          "isOutlier": true,
+          "content": "The most dangerous AI in your organization isn't the one that fails.\n\nIt's the one that succeeds at exactly the wrong thing.\n\nKlarna's AI resolved 2.3 million conversations. Cut handle time by 80%. \nProjected $40 million in savings.\n\nThen customers started leaving.\n\nThe AI had instructions. It did not have purpose. Nobody built the layer that tells a system what the organization actually values when the metrics point in opposite directions.\n\nNew article. The infrastructure problem nobody is talking about."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/nicklipetzky_i-asked-a-founder-yesterday-if-your-company-activity-7396887650411954176-w57C",
+          "date": "2025-11-19T12:30:43.385Z",
+          "likes": 5,
+          "comments": 0,
+          "shares": 0,
+          "total": 5,
+          "isOutlier": true,
+          "content": "I asked a founder yesterday:\n\n\"If your company collapsed, how long to rebuild it?\"\n\n\"Honestly? 18 months. Maybe never.\"\n\nThis founder has:\n- 47 Loom videos\n- 200+ Notion pages\n- 3 years of Slack history\n\nBut zero institutional memory.\n\nHere's what no one tells you:\n\nDocumentation doesn't create intelligence. Translation architecture does.\n\nMost leaders are recording decisions. A few are extracting reasoning frameworks.\n\nOne creates artifacts. The other creates capability.\n\nThe mechanic:\nWhen you make a strategic call, AI should capture: → Intent → Constraints\n → Tradeoffs → Outcome pattern\n\nNot just \"here's what we decided.\"\n\nThat's how you scale past founder-driven execution.\n\nI mapped the exact architecture we use to turn strategic decisions into searchable institutional memory.\n\nComment \"TRANSLATE\" and I'll send you the implementation blueprint.\n\nIf you're scaling a studio and want your founders inheriting 3 years of reasoning on day one,"
+        }
+      ]
+    }
+  ]
+}

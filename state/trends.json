@@ -1,0 +1,7 @@
+{
+  "trends": [
+    { "id": "tr-1", "name": "Voice agents → AI employees", "from": "Voice agents", "to": "AI employees", "status": "rising", "sources": ["LinkedIn", "Product Hunt"], "sourceAgent": "trend-intelligence", "confidence": "medium", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "tr-2", "name": "Generic automation → vertical copilots", "from": "Generic automation", "to": "Vertical copilots", "status": "rising", "sources": ["G2", "Reddit"], "sourceAgent": "trend-intelligence", "confidence": "medium", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "tr-3", "name": "AI SDR saturation", "from": "AI SDR", "to": "Commoditized", "status": "cooling", "sources": ["Competitor outreach", "G2"], "sourceAgent": "trend-intelligence", "confidence": "medium", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" }
+  ]
+}

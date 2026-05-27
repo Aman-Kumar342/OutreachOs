@@ -1,0 +1,213 @@
+{
+  "generatedAt": "2026-06-20",
+  "approvalGate": "DOUBLE-GATED. Every artifact is status:draft + needsApproval:true. Copy cites ProofCase numbers that are themselves draft/needs-approval, so the underlying public claim must be human-approved before anything posts or sends. Nothing auto-sends. Capacity/scarcity lines must be literally true on the live ops sheet at send time.",
+  "styleRules": "No em dashes. No hype words (10x, guaranteed, revolutionary, seamless, transformation, game-changer, cutting-edge, unlock, supercharge, effortless). Outcome-led, one idea per post, good-fit/not-a-fit framing. Only numbers from the proof library; T1 carries zero metrics (no proof case). Reddit discloses the agency and leads with help. No fake scarcity: capacity counts are real per system-state.json and must be re-verified true before any send.",
+  "note": "Acquisition funnel (free Opportunity Audit -> $3.5k AI Readiness Blueprint -> productized build -> $6k/mo Embedded AI Partner) plus the human sales scripts that run on it. Internal projections ($3,750 ACV, $30k MRR, demand scores) stripped from all buyer-facing copy. Capacity scarcity is real per system-state.json; re-verify before each send.",
+  "offers": [
+    {
+      "id": "funnel-acquisition-v1",
+      "title": "End-to-End Acquisition Funnel: Free Opportunity Audit to Embedded AI Partner Retainer",
+      "scarcityMechanic": "Real and stated plainly, never manufactured. The agency runs an 8 active-client cap (3 filled now, 5 open) and takes only 2 onboarding slots per month, 1 of which is already used this month. So at any point this month there is 1 onboarding slot left. This is a delivery-capacity fact, not a sales tactic: 2 engineers can only onboard 2 builds a month without quality slipping, and a human still signs off on every build before it ships. We say it once, in plain words, where it is true: \"We take 2 onboardings a month. One is taken this month, so there is one slot left. If it fills, the next start date is next month.\" No countdown timers, no fake \"spots going fast,\" no resetting deadlines. When the slot is genuinely gone we say so and book the real next-month date. As slots fill, the qualification bar rises automatically (minimum deal size and budget tier go up), so the last open slot goes to the highest-fit, highest-ACV opportunity, period. Internal targets like average contract value and MRR goals stay in planning notes, never in buyer-facing copy. The live slot count must be verified true before any send.",
+      "funnelStages": [
+        {
+          "stage": 1,
+          "offerId": "of-audit",
+          "name": "Opportunity Audit (free, top of funnel)",
+          "price": "Free",
+          "goal": "Get the buyer to name, out loud, the one task their best person should stop doing, and show them we have sat in their chair. Not to pitch. The audit either qualifies them up the ladder or honestly disqualifies them. Open to T1, T2, T3.",
+          "cta": "Book a 30-minute Opportunity Audit. We look at one workflow that is eating your team's week and tell you, plainly, whether it is worth automating yet or whether a checklist still does the job.",
+          "asset": "A short, specific async teaser tied to their actual workflow (a Loom walking one of their real forms, queues, or intake screens for Hot leads), plus a one-page written audit delivered after the call that names the exact task, the human checkpoint that would stay, and a good-fit / not-a-fit verdict. No generic deck.",
+          "conversionLogic": "The audit moves them to the Blueprint only when there is real, repeated, high-volume re-keying or dropped-handoff pain and a human still needs to sign off. We say out loud who this does not help (low volume where a checklist already works) so the 'who it does help' lands as credible. T2/T3 with a validated, scoped problem are offered the $3,500 Blueprint. T1 owner-operators skip the Blueprint and go straight to a simple intake-and-follow-up build conversation, because there is no defensible T1 metric and a one-week paid sprint would over-engineer their need. If they are not a fit, we tell them and leave the door open. Disqualifying ourselves is the most credible thing we do, and it protects the 8-client cap for the deals that fit."
+        },
+        {
+          "stage": 2,
+          "offerId": "of-blueprint",
+          "name": "AI Readiness Blueprint (one-week paid sprint)",
+          "price": "$3,500 one-time, one-week sprint",
+          "goal": "Turn a vague 'we should automate something' into a validated, scoped, de-risked build plan the buyer trusts, so the build is a yes, not a gamble. The Blueprint is the proof that we map before we build. T2 and T3 only.",
+          "cta": "One week, $3,500. We map the workflow, the data, and the exact human checkpoint, then hand you a build plan with scope, timeline, and the real failure points before you spend build money. If you decide not to build with us, the plan is yours.",
+          "asset": "A documented build plan: workflow map, data and system touchpoints (the AMS360 / EHR / CRM write-back), where the human signs off, the honest list of where a naive 'AI agent' would break first on their real forms, and a scoped fixed-price build quote. This is the bridge asset that de-risks the build decision.",
+          "conversionLogic": "The Blueprint exists because the build is a real spend and buyers fear it breaks in public. Paying $3,500 to map first respects their intelligence and filters out tire-kickers, so the build conversation starts with a yes. We credit the $3,500 toward the build if they proceed within the quoted window, which removes the 'paid twice' objection without faking urgency. T2 with claims/FNOL or document/intake pain routes to a productized build (Claims Automation push, or Document Processing Copilot pilot). T3 with an MVP-under-load or lost-builder problem routes to a scoped stabilization build that leads to the retainer. The Blueprint is where we confirm the build fits the one remaining onboarding slot, or book the real next-month start."
+        },
+        {
+          "stage": 3,
+          "offerId": "build-claims-automation",
+          "name": "Productized Build: Claims Automation (T2 insurance, PUSH) or Document Processing Copilot (T2 pilot)",
+          "price": "Claims Automation $10k build + $3k/mo. Document Processing Copilot $8k build + $2.5k/mo.",
+          "goal": "Ship the result: the best person stops drowning in re-keying, nothing slips silently because a human still signs off, and the ops manager looks on top of it to leadership. Deliver one quantified win that becomes proof and earns the retainer. Claims Automation is the prioritized push (Insurance). Document Processing is the build pilot (Healthcare).",
+          "cta": "We build the intake and triage agent with a write-back into your system and a human checkpoint before anything closes. Fixed scope, fixed price, one onboarding slot.",
+          "asset": "The working build plus a quantified case study written back to the proof library on delivery. The case study is the asset that moves them to the retainer: it shows the agent holding in production with a human still in frame, which is what makes the ongoing partner the obvious next step.",
+          "conversionLogic": "Each build consumes one onboarding slot, so it is sold against the real cap: 2 onboardings a month, 1 already used, 1 left. The proof we cite is only the real receipt: for Claims, manual review took 5+ days, we built intake and triage with an AMS360 write-back and a human checkpoint, review time dropped 60% and the team got about 2 reviewer-days a week back, deal $10k + $3k/mo. For Document Processing, front desk buried in scheduling and intake, doc-processing and scheduling agent with an EHR handoff, intake time down 70% and no-shows down 18%, deal $8k + $2.5k/mo. Claims Automation is the PUSH because demand is up, competition is moderate, pricing is stable, and its ACV is the highest-fit path within the client cap. Once the build is live and stable, the retainer conversation is natural because someone has to keep the agent honest as forms and volume change."
+        },
+        {
+          "stage": 4,
+          "offerId": "of-retainer",
+          "name": "Embedded AI Partner (retainer)",
+          "price": "$6k/mo",
+          "goal": "Keep the thing that won the round, or the agent that caught the backlog, holding under real load over time. Become the standing team that ships the next build, watches the checkpoint, and quiets the panic. This is the recurring revenue that compounds over time. T3 and T4.",
+          "cta": "$6k a month. We stay embedded: maintain the agent, harden what strains under load, ship the next automation, and keep a human checkpoint on everything that matters. We hold a limited number of these because each one is real, ongoing capacity.",
+          "asset": "An ongoing roadmap and a standing P95 / review-time dashboard the buyer can show upward, plus a documented handoff so they are never one fragile person away from disaster. The retainer is the top of the ladder, so its 'asset' is continuity and a quiet quarter, not a next upsell.",
+          "conversionLogic": "The retainer is sold to the fear that it breaks in public where investors and customers watch. The real receipts that earn it: post-seed MVP buckling under load, we hardened it, not a rewrite, P95 page load 4.2s to 380ms at 3x data volume, deal $18k build + $4.5k/mo; lost their only developer with a codebase nobody understood, we mapped, stabilized, and documented the handoff, shipping resumed in 2 weeks with 0 critical incidents after, deal $15k build + $4k/mo; D2C high CAC and weak repeat purchase, Klaviyo retention and replenishment agent with Triple Whale attribution, repeat-purchase up 14% and retention revenue up $22k/mo, deal $12k build + $6k/mo. The $6k/mo retainer is the published of-retainer price; we lead with the proof closest to the buyer's vertical. Each active retainer counts against the 8-client cap, which is exactly why the scarcity is real: we cannot take an unlimited number and still keep a human on every checkpoint."
+        }
+      ],
+      "perTierPath": [
+        {
+          "tier": "T1",
+          "path": "Local owner-operator (dental, HVAC, home services, salon), owner is buyer. Free Opportunity Audit, framed with zero numbers and pure empathy: 'A call comes in at 6pm while you are on a job. Right now it goes nowhere, and that customer books with the next guy.' T1 SKIPS the $3,500 Blueprint on purpose: there is no defensible T1 metric and a paid one-week sprint over-engineers their need. From the audit they go straight to a small, plain build conversation: a simple intake-and-follow-up flow that catches the call, texts the customer back, and keeps the lead warm until the owner can call. No retainer push, no borrowed T2 stat. Pricing sits in the T1 band ($2.5k-$4k/mo range) and the message stays empathy and pattern only. If their call volume is low enough that a checklist already works, we tell them it is not a fit yet."
+        },
+        {
+          "tier": "T2",
+          "path": "Mid-market multi-location SMB (insurance, healthcare, legal, brokerage), buyer is ops manager or VP. Free Opportunity Audit that puts their best person in the first line ('Your best CSR is spending half her day re-keying the same fields the system already knows') or flips the belief ('Most ops teams think this is a staffing problem. They have an intake problem'). Qualified T2 buys the $3,500 AI Readiness Blueprint to scope and de-risk. Then the productized build: Claims Automation $10k + $3k/mo is the PUSH for insurance (real receipt: review time down 60%, ~2 reviewer-days/week back, with an AMS360 write-back and human checkpoint); Document Processing Copilot $8k + $2.5k/mo is the pilot for healthcare (intake time down 70%, no-shows down 18%, EHR handoff). The quantified case study earns a maintenance-level retainer where ongoing volume justifies it. Status fear addressed throughout: nothing slips silently in front of the VP because a human still signs off."
+        },
+        {
+          "tier": "T3",
+          "path": "D2C $1M-$50M or post-seed scaling SaaS, buyer is founder or head of growth. Free Opportunity Audit that asks the 11pm question ('Why does the MVP that won your seed round fall over the week real users show up?') or opens mid-mess ('A team lost their only developer and inherited a codebase nobody understood'). $3,500 Blueprint maps and stabilizes the plan. The build is scoped stabilization or retention work with a real receipt (P95 4.2s to 380ms at 3x volume, hardened not rewritten, $18k + $4.5k/mo; or shipping resumed in 2 weeks with 0 critical incidents, $15k + $4k/mo; or repeat-purchase up 14% and retention revenue up $22k/mo, $12k + $6k/mo). T3 is the natural home of the $6k/mo Embedded AI Partner retainer: the thing that won the round has to keep holding in public under real load, so an embedded standing team is the relief we sell. This is the tier that drives recurring revenue. (Internal MRR targets stay in planning notes, never in buyer-facing copy.)"
+        }
+      ],
+      "salesScripts": [
+        {
+          "stage": "1 - Opportunity Audit (T2 open)",
+          "name": "Audit invite, T2 ops buyer",
+          "script": "Quick one, no pitch. Most ops teams I talk to think the backlog is a staffing problem. Usually it is an intake problem: the best person on the team spends half her day re-keying the same fields the system already knows, and the real fear is a dropped claim landing on your desk while the VP asks why. I run an AI delivery agency, so take that with a grain of salt. I will spend 30 minutes on one of your actual workflows and tell you plainly whether it is worth automating yet or whether a checklist still does the job. If it is not a fit, I will say so. Worth a look at one form together?"
+        },
+        {
+          "stage": "1 - Opportunity Audit (T1)",
+          "name": "Audit invite, T1 owner",
+          "script": "A call comes in at 6pm while you are on a job. Right now it goes nowhere, and that customer books with the next guy. Then a week later it is a bad review with your name on it. I am not going to throw numbers at you, because honestly nobody has an honest one for a shop your size. What I can do is look at how calls and follow-ups flow today and show you a simple way to catch the call, text them back, and keep the lead warm until you can pick up the phone. Want me to take a look?"
+        },
+        {
+          "stage": "2 - Blueprint (T2/T3)",
+          "name": "Audit to Blueprint handoff",
+          "script": "From what you showed me, this is a real fit: high volume, the same fields re-keyed all day, and a human still has to sign off before anything closes. Before anyone spends build money, I want to map it properly. That is the one-week Blueprint, $3,500. You get the workflow map, the write-back into your system, where the human checkpoint sits, and the honest list of where a naive AI agent would break first on your real forms. If you build with us in the quoted window, the $3,500 comes off the build. If you walk, the plan is still yours. Fair?"
+        },
+        {
+          "stage": "3 - Build (T2 Claims PUSH) + scarcity",
+          "name": "Build close with real scarcity",
+          "script": "Here is the honest version of the scarcity, no games. We hold an 8-client cap and take 2 onboardings a month so a human can stay on every checkpoint. One slot is taken this month, so there is one left. If it fills, your start date is next month, and I will tell you the real date, not a countdown. On the build itself: a multi-step intake and triage agent with the AMS360 write-back and a human checkpoint before anything closes. On a comparable insurance build, manual review took 5 days plus, review time dropped 60 percent, and the team got about 2 reviewer-days a week back. Ten thousand to build, three thousand a month after. Want the open slot this month, or shall I book you the next start date?"
+        },
+        {
+          "stage": "4 - Retainer (T3)",
+          "name": "Build to Embedded AI Partner",
+          "script": "The build is live and holding. The honest question now is who keeps it holding when your volume climbs and the forms change, because the failure you actually fear is it breaking in public where customers and investors both watch. That is the Embedded AI Partner, $6k a month. We stay in: maintain the agent, harden what strains under load, ship the next automation, and keep a human on every checkpoint. On a comparable post-seed build we took P95 page load from 4.2 seconds to 380 milliseconds at 3x data volume, and we hardened it, we did not rewrite it. We hold a limited number of these because each one is real ongoing capacity against our 8-client cap. Want me to scope the first quarter?"
+        },
+        {
+          "stage": "1 - Disqualify (any tier)",
+          "name": "Honest not-a-fit",
+          "script": "Straight with you: I do not think this is a fit yet. Your volume is low enough that a simple checklist still does the job, and an automation here would cost you more than it saves. The point you call me is when the same handoff starts getting dropped and a real customer or claim slips through. Until then you are not doing it wrong, you just have not hit the ceiling. Door is open whenever that changes."
+        }
+      ],
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "id": "sales-assets-audit-to-build-v1",
+      "title": "Sales Assets: Audit-Booking VSL to Blueprint-to-Build Ladder (T1-T3)",
+      "funnelStages": [
+        {
+          "stage": 1,
+          "offerId": "of-audit",
+          "name": "Opportunity Audit (free)",
+          "price": "FREE",
+          "goal": "Get the right-fit buyer to book a 20-min audit by naming their drowning task back to them and offering one honest look, no pitch.",
+          "cta": "Book a 20-minute Opportunity Audit. No deck, no pitch. We look at one workflow and tell you if it is worth automating or not.",
+          "asset": "60-90s audit-booking VSL / Loom script",
+          "conversionLogic": "The VSL opens mid-moment on the buyer's exact painful scene (the 6pm missed call, the CSR re-keying PDFs, the MVP buckling), reveals the human checkpoint only after the pain lands, and uses good-fit / not-a-fit framing to qualify. It earns the booking by being the one piece of outreach that respects their intelligence instead of selling at them. Maps top of funnel to the free Opportunity Audit."
+        },
+        {
+          "stage": 2,
+          "offerId": "of-audit",
+          "name": "20-min Audit / Discovery Call",
+          "price": "FREE",
+          "goal": "Diagnose one workflow live, reflect the pain back in their words, present the relief, and soft-close to the $3,500 Blueprint only if they are a real fit.",
+          "cta": "If this looks worth fixing, the next step is a one-week AI Readiness Blueprint. It is $3,500 and it tells you exactly what to build, what it costs, and what it returns, before you commit to a build.",
+          "asset": "20-min audit/discovery call script (open, diagnose, reflect, relieve, soft close)",
+          "conversionLogic": "The call mirrors the buyer's exact words, names the status fear under the workflow fear, and shows the human signing off before anything closes. It cites only the matching proof fact (Arcadia 60% for insurance, healthcare 70%/18%, SaaS 4.2s to 380ms). The soft close offers the Blueprint as the low-risk de-risking step, not the build. Moves free audit to paid Blueprint."
+        },
+        {
+          "stage": 3,
+          "offerId": "of-blueprint",
+          "name": "AI Readiness Blueprint",
+          "price": "$3,500 one-week sprint",
+          "goal": "Convert a paid Blueprint into the matching build by reframing the Blueprint as work already half-done toward the build, and presenting the validated scope and price plainly.",
+          "cta": "The Blueprint already mapped your intake and the write-back. The build is the same scope, executed. It is $10k plus $3k a month for claims, with a human checkpoint before anything closes. I have one onboarding slot left this month.",
+          "asset": "Blueprint-to-build transition script",
+          "conversionLogic": "The transition treats the Blueprint deliverable as proof the diagnosis is real, then maps it directly to the priced build (Claims $10k+$3k/mo PUSH, Doc Processing $8k+$2.5k/mo pilot, or Embedded Partner $6k/mo for T3). Real scarcity (8-client cap, 3 active, 2 slots/mo, 1 used) is stated plainly as the only urgency. Moves Blueprint to build / retainer."
+        },
+        {
+          "stage": 4,
+          "offerId": "of-blueprint",
+          "name": "Objection handling across all stages",
+          "price": "varies",
+          "goal": "Keep right-fit deals alive through the four real objections (too expensive, build in-house, send a proposal, not now) without manufacturing urgency or overselling.",
+          "cta": "Handled inline per objection; each resolves back to the Blueprint as the low-risk next step or honestly disqualifies.",
+          "asset": "Objection handlers (too expensive, in-house, send proposal, not now)",
+          "conversionLogic": "Each handler validates the buyer's reasoning first (the in-house instinct, the budget concern), then reframes with one proof fact or the honest good-fit / not-a-fit line. None invent numbers or scarcity. They route back to the $3,500 Blueprint as the cheapest way to find out, or disqualify cleanly."
+        }
+      ],
+      "scarcityMechanic": "Real capacity scarcity only, stated plainly and never dramatized: a hard 8 active-client cap, 3 active right now, only 2 onboarding slots per month, and 1 of those already used this month. The line used in scripts is a simple fact, for example \"I have one onboarding slot left this month.\" There is no countdown, no fake deadline, no \"act now.\" If a buyer is not a fit, the honest move is to say so and not fill a slot. The Blueprint itself is the de-risking mechanic: $3,500 to find out exactly what to build before committing to a build, so the buyer never has to make a large decision on faith.",
+      "perTierPath": [
+        {
+          "tier": "T1",
+          "path": "Local owner-operator (dental, HVAC, home services, salon), owner is the buyer. Tone: warm, peer-to-peer, zero numbers, zero jargon. Open mid-moment on the exact 6pm missed call while they are on a job, and the private fear that the customer just booked with the next guy and a bad review is coming with their name on it. Respect the cheap first attempt (a part-timer, an answering machine, voicemail). Never cite a borrowed T2 metric. The relief is quiet: no real customer slips away unseen, the call gets caught and texted back, they can stay on the job. Soft close to the audit, then likely a lighter build at the $2.5-4k/mo tier rather than the Blueprint, since T1 rarely needs the full validated sprint. Lead with empathy and pattern, never with 'we use AI agents.'"
+        },
+        {
+          "tier": "T2",
+          "path": "Mid-market multi-location SMB (insurance, healthcare, legal, brokerage), buyer is ops manager or VP. Tone: respectful of their competence, grounded in one proof fact, shows the human checkpoint. Open by putting their best person in frame ('Your best CSR is spending half her day re-keying fields the system already knows') or flipping the surface belief ('Most ops teams think this is a staffing problem. They have an intake problem'). Name the status fear: the dropped claim or missed renewal landing on their desk while the VP asks why. Cite ONLY the matching proof: insurance gets Arcadia (5+ days to 60% down, ~2 reviewer-days/week back, AMS360 write-back, human checkpoint); healthcare gets intake down 70%, no-shows down 18%, EHR handoff; property mgmt gets 2 days to 4 hours. Soft close to the $3,500 Blueprint, then PUSH Claims Automation ($10k+$3k/mo) or Doc Processing pilot ($8k+$2.5k/mo). This is the core campaign tier."
+        },
+        {
+          "tier": "T3",
+          "path": "D2C $1M-$50M or post-seed scaling SaaS, buyer is founder or head of growth. Tone: fast, technically credible, one number one outcome, no hand-holding. Open with the 11pm question ('Why does the MVP that won your seed round fall over the week real users show up?') or mid-mess ('A team lost their only developer and inherited a codebase nobody could read'). Name the real fear: it breaks in public where investors and customers both watch. Cite ONLY the matching proof: SaaS load gets P95 4.2s to 380ms at 3x data volume, hardened not rewritten; lost builder gets shipping resumed in 2 weeks, 0 critical incidents after; D2C retention gets repeat-purchase +14%, retention revenue +$22k/mo with Klaviyo and Triple Whale. Soft close to the $3,500 Blueprint, then the Embedded AI Partner retainer ($6k/mo) or the matching build. Always keep 'a human still makes the call' and 'we did not rewrite it, we stabilized it' honesty in frame."
+        }
+      ],
+      "salesScripts": [
+        {
+          "stage": "1 - Audit booking VSL / Loom (T2 insurance, primary)",
+          "name": "60-90s Audit-Booking VSL: Insurance Claims",
+          "script": "[0-15s, open on the pain, no intro] Manual claims review took five-plus days at a firm I worked with before a single file moved. Their best reviewer was spending half her day re-keying the same ACORD fields the system already knew. Sound familiar?\n\n[15-35s, name the deeper fear] Most ops teams think that is a staffing problem. It is usually an intake problem. And the part nobody says out loud: the real fear is not the backlog. It is the one dropped claim that lands on your desk while the VP asks why it slipped.\n\n[35-60s, reveal the how, show the human] Here is what we actually built for that firm. A multi-step intake and triage agent that reads the claim, writes back into AMS360, and stops at a human checkpoint before anything closes. A person still signs off on the calls that matter. Review time dropped sixty percent. The team got back about two reviewer-days a week.\n\n[60-80s, good fit / not a fit] This is a fit if your team re-keys the same fields out of PDFs all day and a human still has to approve. It is not a fit if your volume is low enough that a checklist already works. I will tell you which one you are.\n\n[80-90s, soft CTA] Book a twenty-minute Opportunity Audit. No deck, no pitch. We look at one workflow and I tell you honestly if it is worth automating. Link is below."
+        },
+        {
+          "stage": "1 - Audit booking VSL / Loom (T1 local, no numbers)",
+          "name": "60-90s Audit-Booking VSL: Local Owner-Operator",
+          "script": "[0-20s, open mid-moment, zero numbers] A call comes in at six in the evening while you are on a job, hands full, truck running. Right now that call goes nowhere. No answer, no text back. And that customer books with the next guy.\n\n[20-40s, the personal fear] You built this business. You are proud of it. So it stings in a way that is not really about the money. It is the quiet worry that the person who slipped through was a real customer, and the next thing you see is a one-star review with your name on it.\n\n[40-65s, respect the first try, plain fix] You probably tried voicemail, or a part-timer answering when they can. That was the right call when you were smaller. The fix now is simple: a flow that catches the call, texts them back right away, and keeps that lead warm until you can pick up the phone yourself.\n\n[65-90s, soft CTA] No real customer should slip away unseen while you are doing the work. Book a twenty-minute look. We walk through how your calls and follow-ups run today, and I tell you straight whether this is worth fixing for you. Link below."
+        },
+        {
+          "stage": "1 - Audit booking VSL / Loom (T3 SaaS, one number)",
+          "name": "60-90s Audit-Booking VSL: Post-Seed SaaS",
+          "script": "[0-20s, the 11pm question] Why does the MVP that won your seed round start falling over the exact week real users show up? You raised on a demo. Now you are watching it strain under load, and you are bracing for the moment it breaks in public.\n\n[20-40s, the real fear] That is the part that keeps you up. Not the latency number itself. The fact that it will fail where investors and customers can both see it, after you told everyone it was ready.\n\n[40-65s, the receipt, honest framing] A post-seed team we worked with had N-plus-one queries dragging P95 page load to four-point-two seconds. We did not rewrite it. We mapped it, added a queue, fixed pooling and the queries, and hardened it. P95 went to three-hundred-eighty milliseconds at three times the data volume.\n\n[65-90s, soft CTA] This is a fit if the thing that won your round needs to survive real load, soon. It is not a fit if you are pre-traction and still changing the product weekly. Book a twenty-minute audit. We look at one bottleneck and I tell you if it is a two-week stabilize or a bigger job. Link below."
+        },
+        {
+          "stage": "2 - 20-min audit / discovery call",
+          "name": "20-Minute Audit Call Script (open, diagnose, reflect, relieve, soft close)",
+          "script": "[OPEN, 0-2 min, lower the stakes] Thanks for the twenty minutes. To be clear, this is not a pitch. I am going to ask about one workflow, and at the end I will tell you honestly whether it is worth automating or whether you are better off leaving it alone. Fair? Good. Walk me through what happens from the moment a [claim / call / request / signup] comes in. Who touches it first?\n\n[DIAGNOSE, 2-9 min, dig in their words] Okay, so [their best person] gets it, then re-keys it into [system]. How long does that take per item, roughly? And how many a day? Where does it sit when it is waiting? What happens when one slips? Who notices, and when? I want to hear the actual mess, not the cleaned-up version. What did you already try? [Listen for Zapier, a hire, a spreadsheet.] That was a reasonable first move at your volume. Where did it stop holding up?\n\n[REFLECT THE PAIN, 9-12 min, say it back, name the status fear] Let me play this back. Your best [CSR / reviewer / front desk] is spending a real chunk of every day re-keying fields the system already knows. Nothing is technically on fire, but every so often one drops, and when it does, it lands on you while [the VP / leadership] asks how it got missed. Is that close? [Pause. Let them correct or confirm. Their correction is gold.]\n\n[PRESENT THE RELIEF, 12-16 min, one proof fact, show the human] Here is the shape of the fix, and I will only use a real example. For a firm in your space, manual review took five-plus days. We built intake and triage that writes back into their system of record and stops at a human checkpoint, so a person still signs off before anything closes. Their review time dropped sixty percent and they got back about two reviewer-days a week. Notice what I did not say. I did not say it runs itself. A human still makes the call. That is on purpose.\n\n[SOFT CLOSE, 16-20 min, offer the Blueprint, not the build] Based on what you described, I think this is worth a real look, and I want to be careful not to oversell it on a twenty-minute call. The honest next step is not a build. It is a one-week AI Readiness Blueprint. It is thirty-five hundred dollars. In a week, you get exactly what to build, what it will cost, what it should return, and where the human checkpoints sit, so you are never deciding on a big build on faith. If the Blueprint says the numbers do not work, you walk with a clear answer and you are out thirty-five hundred, not a build budget. Want me to send over what the Blueprint week looks like?"
+        },
+        {
+          "stage": "3 - Blueprint-to-build transition",
+          "name": "Blueprint-to-Build Transition Script",
+          "script": "[OPEN, anchor on what they already have] So the Blueprint is done. You now have the intake map, the write-back points, the human checkpoints, and the cost-and-return numbers in front of you. Before I say anything else, does the diagnosis match what you actually live every day? [Let them confirm. The Blueprint is the proof, let it land.]\n\n[REFRAME, the build is the same work executed] Here is the thing worth saying plainly. The build is not a new project. It is this same scope, the one we just mapped together, executed. The hard part, figuring out what to build and where a human has to sign off, is already behind us. That is what the week bought you.\n\n[PRESENT SCOPE AND PRICE, plainly, matching proof] For claims, the build is ten thousand dollars plus three thousand a month. That covers the multi-step intake and triage, the write-back into your system of record, and the human checkpoint before anything closes. The comparable firm went from five-plus-day reviews to sixty percent less review time and about two reviewer-days a week back. I am not promising you their exact number. I am telling you the mechanism is the same one in your Blueprint.\n\n[STATE REAL SCARCITY, no drama] One honest logistics note. We cap at eight active clients so delivery stays real, and we take two onboarding slots a month. One is already used this month, so I have one slot left. If now is not your timing, I would rather you take next month's slot than rush this. No pressure on the date.\n\n[CLOSE, low-stakes yes] If the scope and the price match what the Blueprint laid out, the next step is simple. I send the build agreement scoped to exactly what you have in front of you, we book the onboarding slot, and we start with the intake step so you see the human checkpoint working before we widen it. Want me to send it scoped to that?"
+        },
+        {
+          "stage": "4 - Objection: too expensive",
+          "name": "Objection Handler: Too Expensive",
+          "script": "I hear you, and I would push back on price too if I were not sure of the return. So let us not argue the build number. The whole reason the Blueprint exists is so you never have to take the ten-thousand-dollar decision on faith. For thirty-five hundred you get the actual cost-and-return math on your workflow in a week. If it says the payback is not there, you have saved yourself the build entirely and you walk with a clear answer. The firm I mentioned was getting back about two reviewer-days a week. Whether that math works for you is exactly what the Blueprint tells you. Want to start there instead of the build?"
+        },
+        {
+          "stage": "4 - Objection: we will build it in-house",
+          "name": "Objection Handler: Build It In-House",
+          "script": "That is often the right instinct, and if you have the engineering capacity, you genuinely might. Let me be honest about where in-house usually stalls, because I have seen it. It is not the happy path. It is the write-back into your system of record, the edge cases on real forms, and the human checkpoint logic, the part where a person has to sign off before anything closes. Most of what gets shipped as an AI agent would break the first week it touched your real forms. The Blueprint is actually useful here even if you build it yourselves. In a week you get the exact spec, the checkpoints, and the cost map. Hand that to your team and they build it faster, or hand it to us. Either way you are not guessing. Want the spec first?"
+        },
+        {
+          "stage": "4 - Objection: send me a proposal",
+          "name": "Objection Handler: Send Me a Proposal",
+          "script": "I can, but I would be guessing, and a guessed proposal helps neither of us. A real proposal needs to know how your intake actually flows, where the write-back lands, and where a human has to sign off. That is precisely what the one-week Blueprint produces. So the honest version is this: the Blueprint is the proposal, except it is validated on your actual workflow instead of my assumptions, and it gives you the build cost and the return, not just a price. It is thirty-five hundred. If you would rather I send a one-page summary of the Blueprint scope and what you walk away with first, I will do that today. Which do you want?"
+        },
+        {
+          "stage": "4 - Objection: not now",
+          "name": "Objection Handler: Not Now",
+          "script": "Totally fair, and I am not going to invent a reason for you to move today. Timing is real. Two honest things before you go. One, the pain you described, your best person re-keying fields and the occasional drop landing on your desk, does not get smaller while you wait, it just gets more normal. Two, on capacity, I would rather be straight than salesy: we cap at eight clients and take two onboarding slots a month, so the right month matters more than the right week. When you are ready, the cheapest way back in is the thirty-five-hundred-dollar Blueprint, not a commitment to build. Can I check in [next quarter / after your renewal cycle], no pitch, just to see if the timing changed?"
+        }
+      ],
+      "status": "draft",
+      "needsApproval": true
+    }
+  ]
+}

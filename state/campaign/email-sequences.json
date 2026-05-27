@@ -1,0 +1,334 @@
+{
+  "generatedAt": "2026-06-20",
+  "approvalGate": "DOUBLE-GATED. Every artifact is status:draft + needsApproval:true. Copy cites ProofCase numbers that are themselves draft/needs-approval, so the underlying public claim must be human-approved before anything posts or sends. Nothing auto-sends. Capacity/scarcity lines must be literally true on the live ops sheet at send time.",
+  "styleRules": "No em dashes. No hype words (10x, guaranteed, revolutionary, seamless, transformation, game-changer, cutting-edge, unlock, supercharge, effortless). Outcome-led, one idea per post, good-fit/not-a-fit framing. Only numbers from the proof library; T1 carries zero metrics (no proof case). Reddit discloses the agency and leads with help. No fake scarcity: capacity counts are real per system-state.json and must be re-verified true before any send.",
+  "note": "Signal-triggered outreach sequences (email + LinkedIn). Touch 1 references a live buying signal, final touch is a graceful break-up, each carries proof-grounded numbers and reply handlers.",
+  "sequences": [
+    {
+      "id": "seq-insurance-claims",
+      "sequenceName": "Insurance claims, signal-triggered",
+      "channel": "Email + LinkedIn",
+      "segment": "T2 Mid-market multi-location insurance brokerage / carrier, 20-50 person. Buyer: ops manager or VP of claims/operations.",
+      "tier": "T2",
+      "proofRef": "proof-arcadia-claims",
+      "trigger": "Hiring claims/ops staff, recent AMS adoption, or growth signals.",
+      "touches": [
+        {
+          "step": 1,
+          "day": 0,
+          "channel": "Email",
+          "subject": "the new claims processor role",
+          "body": "Saw you are hiring a claims processor. Usually that means the current team is buried, and the new hire is going to spend their first stretch hand-keying the same FNOL fields the system already has.\n\nWe worked with a regional underwriter where manual claims review took 5+ days before a single file moved. We built an intake and triage agent with an AMS360 write-back and a human checkpoint before anything closes. Review time dropped 60% and the team got back about 2 reviewer-days a week.\n\nNot saying skip the hire. Saying the hire might not have to drown in re-keying on day one.",
+          "cta": "Worth a quick look at where your claims time actually goes?",
+          "purpose": "Open on the live hiring signal, reframe it from a staffing problem to an intake problem, land one proof fact with the human checkpoint visible.",
+          "status": "draft"
+        },
+        {
+          "step": 2,
+          "day": 3,
+          "channel": "LinkedIn",
+          "subject": "",
+          "body": "Followed up here since email is a graveyard. You are hiring on the claims side, so this is probably live for you right now.\n\nMost ops leads I talk to think the backlog is a headcount problem. Then we look and it is an intake problem. The same fields get re-typed out of PDFs into the AMS all day, and a dropped claim is one human error away from landing on your desk in front of the VP.\n\nWe handled exactly this for an underwriter: intake plus triage with a write-back and a reviewer who still signs off on the calls that matter.",
+          "cta": "Open to me sending the one-page on how that build was structured?",
+          "purpose": "Second channel, name the status fear under the workflow fear, keep the human checkpoint in frame, soft ask for a low-commitment asset.",
+          "status": "draft"
+        },
+        {
+          "step": 3,
+          "day": 7,
+          "channel": "Email",
+          "subject": "if you just moved to a new AMS",
+          "body": "If the recent AMS move is what is driving the hiring, the timing matters. New system, same manual intake habits, and the data quality problem just gets faster, not smaller.\n\nGood fit if your team re-keys the same fields out of PDFs all day and a human still has to sign off before a claim closes. Not a fit if your volume is low enough that a checklist already keeps things from slipping.\n\nThe underwriter build I mentioned: 5+ days down to a 60% faster review, AMS write-back, human checkpoint. $10k to build, $3k a month after.",
+          "cta": "If it is a fit, I can walk you through it in 20 minutes. If not, I will say so.",
+          "purpose": "Tie to the AMS-adoption signal, use good-fit / not-a-fit to earn the read and disqualify honestly, state price plainly so it is not a surprise.",
+          "status": "draft"
+        },
+        {
+          "step": 4,
+          "day": 13,
+          "channel": "LinkedIn",
+          "subject": "",
+          "body": "Last practical note from me, then I will stop.\n\nThe reason I keep coming back to your team specifically: the hiring plus the system change usually means claims volume is climbing faster than the desk can keep up. That is the exact moment re-keying stops being annoying and starts being the thing that drops a claim.\n\nWe only take on a couple of new builds a month and I would rather start one where the pain is already real than pitch someone who does not need it.",
+          "cta": "Want me to send the short walkthrough so you have it whenever the timing is right?",
+          "purpose": "Reinforce the combined growth signal, state real scarcity plainly without manufacturing urgency, offer an async asset so a no-now is not a no-forever.",
+          "status": "draft"
+        },
+        {
+          "step": 5,
+          "day": 21,
+          "channel": "Email",
+          "subject": "closing this out",
+          "body": "I will leave it here so I am not cluttering your inbox.\n\nIf the claims backlog ever stops feeling like a hiring problem and starts feeling like an intake problem, the underwriter case is the closest map I have: 5+ day reviews, 60% faster after, a human still signing off. I am happy to send it over whenever that day comes.\n\nNo reply needed. Good luck with the new hire.",
+          "cta": "Just reply with one word if you ever want the walkthrough.",
+          "purpose": "Graceful break-up that leaves the door open, restates the single proof anchor, removes all pressure and respects their time.",
+          "status": "draft"
+        }
+      ],
+      "replyHandlers": [
+        {
+          "objection": "We just hired for this, so we are covered.",
+          "response": "Makes sense, and the hire is the right call. The thing the new person usually inherits is the re-keying itself. The underwriter we worked with kept their reviewers, they just stopped spending the day hand-keying FNOL fields and got back about 2 reviewer-days a week. The build makes the people you hired do the part only a human can. Happy to show how it sat alongside their existing team."
+        },
+        {
+          "objection": "We are not comfortable letting AI touch claims decisions.",
+          "response": "Agreed, and you should not be. A human still signs off before anything closes. The agent handles intake and triage, the re-typing and the routing, then a reviewer makes the call that matters. We built it that way on purpose for exactly this concern. Nothing closes silently."
+        },
+        {
+          "objection": "We just moved to a new AMS, we cannot take on another project right now.",
+          "response": "Fair, and pushing a build during a migration would be a mistake. The honest version is the AMS move is usually when the manual intake habit gets baked in for the long run. No rush. I can send the one-pager so it is there when the dust settles, and we can talk timing then."
+        },
+        {
+          "objection": "How is this different from what our AMS or our current tools already do?",
+          "response": "Your AMS stores the data well. It does not read an inbound ACORD form or a PDF and key the fields for you, which is where the days go. We sit in front of the AMS, parse the intake, write back to AMS360, and hand a clean file to your reviewer. Honest version: a lot of what gets sold as an AI agent would break the first week it touched your real forms. The underwriter build did not, because we mapped their actual forms first."
+        },
+        {
+          "objection": "What does this cost and what is the commitment?",
+          "response": "For the underwriter it was $10k to build and $3k a month after. Before any of that I would rather do a short audit of where your claims time actually goes, so we both know whether the numbers justify it. If your volume is low enough that a checklist already works, I will tell you it is not a fit."
+        },
+        {
+          "objection": "Send me some information and I will look when I have time.",
+          "response": "Will do. I will send the one-page on the underwriter build: the 5+ day starting point, the 60% review-time drop, the AMS write-back, and the human checkpoint. No follow-up pressure. If it lands, you reach out. If the timing is off, it sits in your inbox until it is not."
+        }
+      ],
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "id": "seq-healthcare-docproc",
+      "sequenceName": "Healthcare doc-processing pilot",
+      "channel": "Email",
+      "segment": "T2 mid-market multi-location healthcare (20-50 person clinics/groups). Buyer is ops manager or practice administrator.",
+      "tier": "T2",
+      "proofRef": "proof-healthcare-scheduling",
+      "trigger": "Hiring front-desk/intake staff, opening new locations, or migrating EHR systems.",
+      "touches": [
+        {
+          "step": 1,
+          "day": 0,
+          "channel": "Email",
+          "subject": "the front-desk req you just posted",
+          "body": "Saw you're hiring front-desk and intake staff. Usually that means the current desk is buried, not that the work doubled. Most of what they do all day is re-typing intake forms into the EHR by hand, the same fields the form already captured. Most groups read that as a staffing problem. It's usually an intake problem. We built a doc-processing and scheduling agent for a multi-location healthcare group that was in the same spot. Intake forms get parsed, scheduling gets handled, and it hands off cleanly to the EHR, with a person still signing off before anything posts to a chart. Their intake processing time dropped 70%. Worth me showing you how that maps to your front desk?",
+          "cta": "Want me to send a short Loom of how it works? No call needed.",
+          "purpose": "Open on the live hiring signal, reframe staffing pain as intake pain, land one proof number, soft ask.",
+          "status": "draft"
+        },
+        {
+          "step": 2,
+          "day": 4,
+          "channel": "Email",
+          "subject": "what the new location inherits",
+          "body": "Quick follow-up. The reason I flagged this: when a new location opens, it inherits whatever the front desk does manually today, just doubled. If intake is hand-keyed now, every new site means hiring again to do the same re-typing. The healthcare group I mentioned put a human checkpoint on every chart write, so nothing posts unsupervised, and still got no-shows down 18% because the scheduling and reminder side stopped slipping through the cracks. Not magic, just the desk staff stop being the bottleneck. Happy to walk your specific intake flow, no pitch.",
+          "cta": "Open to a 15-minute look at your intake flow this week or next?",
+          "purpose": "Tie to the new-location trigger, add the second proof number and the human checkpoint, address the silent-error fear.",
+          "status": "draft"
+        },
+        {
+          "step": 3,
+          "day": 9,
+          "channel": "Email",
+          "subject": "an EHR migration is the right time",
+          "body": "Last useful thing from me. If an EHR migration is on your roadmap, that's actually the cleanest moment to fix intake, because you're already remapping how data lands in the system. Honest version though: this is a good fit only if your front desk re-keys the same fields out of forms all day and someone still has to sign off on what posts. If a simple checklist already keeps your intake clean at your volume, you don't need us, and I'd say so. We run a small build pilot for exactly this, document processing with EHR handoff, $8k to build plus $2.5k a month to run. We keep onboarding deliberately small and may be near capacity this month, if the fit's there.",
+          "cta": "Worth a quick fit check, or should I close this out?",
+          "purpose": "Use the EHR-migration trigger as timing, good-fit/not-a-fit honesty, state real price and real scarcity plainly, surface the offer.",
+          "status": "draft"
+        },
+        {
+          "step": 4,
+          "day": 16,
+          "channel": "Email",
+          "subject": "closing this out",
+          "body": "I'll stop here so I'm not cluttering your inbox. No hard feelings if the timing's off or the desk is handling it fine. If the front-desk hiring, a new site, or an EHR move ever turns intake into the thing that's quietly eating your team's week, reply to this and I'll pick it right back up. Wishing the rollout goes smoothly either way.",
+          "cta": "Reply anytime and we'll start where we left off.",
+          "purpose": "Graceful break-up, leave the door open keyed to the same three triggers, zero pressure.",
+          "status": "draft"
+        }
+      ],
+      "replyHandlers": [
+        {
+          "objection": "We're just hiring because we're growing, the desk isn't actually overwhelmed.",
+          "response": "Fair, and growth hiring is real. The only thing I'd check is what the new hire spends their first month on. If a chunk of it is re-typing intake forms into the EHR, that's the part that doesn't scale by adding people, it just doubles per location. If they're doing higher-value work than data entry, you don't need us."
+        },
+        {
+          "objection": "We can't have AI touching patient charts, that's a compliance and accuracy risk.",
+          "response": "Agreed, and that's exactly how we built it. Nothing posts to a chart unsupervised. A person reviews and signs off before anything writes to the EHR. The agent does the parsing and the draft, your staff makes the call. The healthcare group we did this for kept that checkpoint on every write."
+        },
+        {
+          "objection": "We're in the middle of an EHR migration, now is the worst time.",
+          "response": "Totally get why it feels that way, and if your team is underwater on the migration I won't add to it. The reason I raised it is the migration is the one time you're already remapping how data lands in the system, so fixing intake then is less work than bolting it on after. If after is calmer for you, we can time it for then."
+        },
+        {
+          "objection": "How is this different from the intake features our EHR already has?",
+          "response": "Good question. Most EHR intake tools assume a clean structured form going in. The mess is usually the forms that come in as PDFs, scans, or faxes that someone still hand-keys. That hand-keying is the 70% we took out. If your EHR already ingests all your intake formats cleanly, you've got it covered and this isn't a fit."
+        },
+        {
+          "objection": "Sounds interesting but we have no budget for this right now.",
+          "response": "Understood, no pressure on timing. So it's concrete when budget opens up: the pilot is $8k to build plus $2.5k a month to run. I'd rather you see whether the saved desk hours cover that before committing. Happy to send the breakdown and you can sit on it until the number makes sense."
+        },
+        {
+          "objection": "Send me some info and I'll look when I have time.",
+          "response": "Will do. I'll keep it to a short Loom of the actual intake-to-EHR handoff plus a one-page on the pilot, so it's a quick skim not homework. If a piece of it lines up with your front desk, reply and we'll go from there."
+        }
+      ],
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "id": "seq-saas-rebuild",
+      "sequenceName": "Funded SaaS rebuild / support",
+      "channel": "LinkedIn + Email",
+      "segment": "T3 post-seed scaling SaaS. Buyer is founder or head of engineering. MVP straining after a raise/launch, or a recent public post about scaling pain or losing the only builder who understood the codebase.",
+      "tier": "T3",
+      "proofRef": "proof-saas-rebuild",
+      "trigger": "Recent raise or public launch, or a public post (LinkedIn, X, Hacker News, Reddit) about scaling pain, the app falling over under real users, or losing the only engineer who understood the codebase. proof-founding-eng is a usable secondary proof when the lost-engineer signal is the trigger.",
+      "touches": [
+        {
+          "step": 1,
+          "day": 0,
+          "channel": "LinkedIn",
+          "subject": "",
+          "body": "Saw the raise and the launch post, congrats. The part nobody warns you about is the week after, when real users show up and the MVP that won the round starts falling over in front of them. Usually it is not a rewrite problem. It is a few N+1 queries and no connection pooling quietly eating every page. We hardened one post-seed app like that, P95 page load went from 4.2s to 380ms at 3x the data volume, no rewrite. Not pitching, just know the exact week you are walking into.",
+          "cta": "Want me to send the two-line checklist of what usually breaks first? No call needed.",
+          "purpose": "Open on the live raise/launch signal and name the precise 11pm fear (it breaks in public where investors and customers watch). Lead with their problem, drop one real proof number, offer value with zero ask.",
+          "status": "draft"
+        },
+        {
+          "step": 2,
+          "day": 3,
+          "channel": "Email",
+          "subject": "the week after launch, when it falls over",
+          "body": "Following the launch, so this is the timing you are likely in. The demo that won the round was built for one happy user clicking through. Real traffic hits and the slow queries that never mattered start stacking up, and it fails where everyone can see it. The fix is rarely a rewrite. On a similar post-seed build we mapped the hot paths, added a queue and pooling, fixed the worst queries, and P95 went from 4.2s to 380ms at 3x the data volume. The original code stayed. This is a good fit if you have one fragile app under sudden real load. It is not a fit if you are pre-launch with time to refactor calmly.",
+          "cta": "Worth a 20-minute look at your slow paths this week? I will tell you straight if it is a rewrite or not.",
+          "purpose": "Move to email with room to name the status fear (fails in public) and use good-fit/not-a-fit to earn the read. Same single proof number, soft diagnostic ask.",
+          "status": "draft"
+        },
+        {
+          "step": 3,
+          "day": 8,
+          "channel": "LinkedIn",
+          "subject": "",
+          "body": "One more angle, since the other thing that bites right after a raise is people. A team I worked with lost their only developer right at this stage and inherited a codebase nobody understood. The grief is real, and so is the quiet self-blame for having leaned on one person. We mapped it, stabilized it, and wrote the handoff so it was no longer in one head. Shipping resumed in 2 weeks with 0 critical incidents after. If the scaling pain on your side is really a who-understands-this pain, that is a different fix than performance.",
+          "cta": "If that is closer to your situation, reply and I will walk you through how that map gets built. No pressure either way.",
+          "purpose": "Switch to the secondary proof (proof-founding-eng) to catch the lost-engineer trigger. Admit the ugly middle and name the grief/self-blame under the workflow fear. One number, one outcome.",
+          "status": "draft"
+        },
+        {
+          "step": 4,
+          "day": 15,
+          "channel": "Email",
+          "subject": "closing the loop",
+          "body": "I will stop here so I am not cluttering your inbox during a busy stretch. Short version of what I do: stabilize post-seed apps that are buckling under real load, or untangle a codebase after the only builder who knew it left. Hardened one to 380ms P95 at 3x volume without a rewrite, got another shipping again in 2 weeks after a lost engineer. If neither is your week right now, genuinely glad, and you can ignore this. If it becomes your week later, the door is open.",
+          "cta": "Reply 'later' if you want me to check back after launch settles, otherwise I will leave you to it.",
+          "purpose": "Graceful break-up. Recap both proofs honestly, remove pressure, leave a low-friction door open and a single easy reply.",
+          "status": "draft"
+        }
+      ],
+      "replyHandlers": [
+        {
+          "objection": "We have engineers, we can handle our own scaling.",
+          "response": "You almost certainly can, and that is the right default. The reason teams bring me in right after a raise is timing, not capability. Your engineers are heads-down shipping the roadmap you just sold investors, and the hot-path fixes get triaged behind features until something fails in public. I come in for the narrow stabilization pass so your team keeps shipping. If you have spare cycles to do it yourselves this month, do that, it is cheaper."
+        },
+        {
+          "objection": "We think we just need a full rewrite.",
+          "response": "Maybe, but I would check first, because a rewrite right after a raise is the most expensive bet you can make and it stops shipping for months. On the build I keep mentioning, everyone assumed rewrite. It turned out to be N+1 queries, no pooling, and a missing queue. P95 went 4.2s to 380ms at 3x volume with the original code intact. I will tell you honestly if yours is genuinely a rewrite. Sometimes it is. Often it is not."
+        },
+        {
+          "objection": "This is bad timing, we are slammed post-launch.",
+          "response": "That is exactly the window I mean, and I get that it is the worst time to add anything. The ask is small: 20 minutes to look at your slow paths so you know whether it is a small fix or a real problem. Knowing which one it is takes the late-night dread off the table even if you do nothing this month. If now is genuinely impossible, tell me when launch settles and I will check back then."
+        },
+        {
+          "objection": "How much does this cost?",
+          "response": "For a stabilization build like the one I described it was an 18k build plus 4.5k a month to keep it healthy. The lost-engineer map-and-handoff work runs lighter. I would not quote you a real number until I have seen the slow paths, because pricing it blind is how people oversell. The free first step is me looking and telling you the size of the actual problem."
+        },
+        {
+          "objection": "We do not know you. Why should we trust this?",
+          "response": "Fair, you should not on my word alone. That is why the first step is a look at your code with a straight read, including telling you if you do not need me. The receipt I can point to is specific: 4.2s to 380ms P95 at 3x data volume without a rewrite, and another team shipping again in 2 weeks with 0 critical incidents after losing their only developer. I run a small AI delivery agency, so take the outreach with that grain of salt, but the numbers are real and I will not round them up."
+        },
+        {
+          "objection": "Our problem is not performance, our last engineer left and nobody understands the code.",
+          "response": "Then performance is not your fix, the map is. That situation is genuinely brutal, and the self-blame for having leaned on one person is the part people do not say out loud. What worked on a team in that exact spot was mapping the system, stabilizing the fragile parts, and writing a documented handoff so it lived in more than one head. Shipping resumed in 2 weeks with 0 critical incidents after. Happy to walk you through how that map gets built before you commit to anything."
+        }
+      ],
+      "status": "draft",
+      "needsApproval": true
+    },
+    {
+      "id": "seq-d2c-retention",
+      "sequenceName": "D2C post-purchase retention",
+      "channel": "Email",
+      "segment": "T3 D2C $1M-$50M, founder or head of growth, scaling ad spend on Shopify + Klaviyo with new SKU launches",
+      "tier": "T3",
+      "proofRef": "proof-d2c-retention",
+      "trigger": "Scaling ad spend, new SKU launches, and high traffic on Shopify + Klaviyo. The brand is buying more first orders while repeat-purchase stays flat, so rising CAC is exposed every time a SKU launches and acquisition has to carry the whole P&L.",
+      "touches": [
+        {
+          "step": 1,
+          "day": 1,
+          "channel": "Email",
+          "subject": "the new SKU push and repeat rate",
+          "body": "Saw you are leaning harder into paid and just put a few new SKUs live. That usually means a wave of first orders coming in this month. The quiet question that follows: how many of them come back without you paying to reacquire them. Most scaling D2C teams think this is an acquisition problem. It is usually a repeat-purchase problem hiding behind a healthy-looking traffic chart. When CAC keeps climbing and repeat rate stays flat, every new SKU launch leans on paid to carry the whole P&L, and that is the spend nobody wants to defend in the next board update. We worked with a brand in the same spot. High CAC, soft repeat-purchase. We built a Klaviyo retention and replenishment flow with Triple Whale attribution, and a human still signs off on the segments before anything sends. Repeat-purchase rate went up 14 percent. Worth a quick look at your post-purchase flow?",
+          "cta": "Want me to take a look at where your repeat-purchase curve flattens out?",
+          "purpose": "Open on the live trigger (paid scaling plus new SKUs), reframe the surface acquisition pain as a retention problem, land one proof number with the human checkpoint shown.",
+          "status": "draft"
+        },
+        {
+          "step": 2,
+          "day": 4,
+          "channel": "Email",
+          "subject": "the spend nobody defends",
+          "body": "Following up on the retention note. The part that actually keeps growth founders up is not the CAC number itself, it is the moment in the board update where someone asks why revenue only moves when spend moves. That is a hard conversation to have in public. The fix is unglamorous. The first orders you are already paying for get a replenishment and winback flow that runs on its own, with Triple Whale attribution so you can see the retention revenue separately from paid. On the brand I mentioned, that came out to about 22k a month in retention revenue that was not riding on ad spend. Same traffic you are buying right now, more of it coming back.",
+          "cta": "Open to a 20-minute look at your current flows? No deck, just your Klaviyo.",
+          "purpose": "Name the deeper status fear (revenue only moving with spend, in front of the board), add the second proof number, keep the ask soft and concrete.",
+          "status": "draft"
+        },
+        {
+          "step": 3,
+          "day": 9,
+          "channel": "Email",
+          "subject": "who this is not for",
+          "body": "Last useful thing, then I will leave the retention topic alone. To be straight about fit. This is a good fit if you are pushing paid hard, launching SKUs, and your Klaviyo flows are basically a welcome series and an abandoned cart. It is not a fit if you already have replenishment, winback, and post-purchase segments dialed in and attributed cleanly. In that case you do not need us. If you are in the first group, the build is a Klaviyo retention and replenishment agent with Triple Whale attribution and a human checkpoint on the segments. That is the whole scope. I will only flag that we keep onboarding deliberately small and may be near capacity this month, so if the timing matters it is worth a short call now rather than later.",
+          "cta": "If it is a fit, reply and I will send two times this week.",
+          "purpose": "Good fit / not a fit framing to earn credibility, restate scope plainly, state real scarcity honestly without manufacturing urgency.",
+          "status": "draft"
+        },
+        {
+          "step": 4,
+          "day": 16,
+          "channel": "Email",
+          "subject": "closing this out",
+          "body": "I will close this out so I am not cluttering your inbox while you are heads-down on the launch. The thesis was simple. You are paying more to acquire each order, and the cheapest revenue you have is the customer who already bought once. A retention and replenishment flow turns those first orders into repeat ones, attributed so you can actually see it. If repeat rate becomes the thing you want to fix after this SKU push settles, my door is open. No hard feelings if the timing is wrong. Good luck with the launch.",
+          "cta": "If it ever becomes relevant, just reply to this thread and we pick it up.",
+          "purpose": "Graceful break-up that restates the one idea, removes pressure, and leaves a clean re-entry path tied to their launch timing.",
+          "status": "draft"
+        }
+      ],
+      "replyHandlers": [
+        {
+          "objection": "We already have Klaviyo flows set up, we are covered.",
+          "response": "Fair, most scaling brands do have flows. The question is whether they are a welcome series and an abandoned cart, or actual replenishment and winback segments attributed against paid. If it is the former, there is repeat revenue sitting unclaimed. If it is the latter, you genuinely do not need us and I will say so after a quick look."
+        },
+        {
+          "objection": "Retention is not the priority right now, we are focused on growth and the SKU launch.",
+          "response": "That is exactly why I reached out now. The SKU launch is about to send you a wave of first orders. Retention is what decides whether you pay to reacquire those same people later or not. It is not a competing priority to growth, it is what makes the growth spend pay back twice."
+        },
+        {
+          "objection": "How is this different from just hiring a Klaviyo agency or an email contractor?",
+          "response": "Most email help writes campaigns. We build a replenishment and retention flow tied to Triple Whale attribution so the retention revenue shows up separately from paid, and a human signs off on the segments before anything sends. The deliverable is an attributed system you can see in the numbers, not a calendar of sends."
+        },
+        {
+          "objection": "Can you guarantee the 14 percent lift?",
+          "response": "No, and I would not trust anyone who did. The 14 percent and the 22k a month were one brand in a similar spot, high CAC and soft repeat. Your catalog, margins, and purchase cadence are different. The honest version is we build the flow and the attribution so you can see your own number, whatever it turns out to be."
+        },
+        {
+          "objection": "What does this cost?",
+          "response": "The D2C retention build runs 12k to stand up the flows and attribution, then 6k a month to run and tune it. Before any of that I would rather just look at where your repeat curve flattens and tell you whether the gap is even worth a build. If it is not, that is a free answer."
+        },
+        {
+          "objection": "Send me a deck or some case studies and I will review internally.",
+          "response": "I can, but the useful version is 20 minutes in your actual Klaviyo and Triple Whale, not a deck. In that time I can point at the specific flow gaps costing you repeat revenue. If after that you want something to forward internally, I will write it up around your numbers."
+        }
+      ],
+      "status": "draft",
+      "needsApproval": true
+    }
+  ]
+}

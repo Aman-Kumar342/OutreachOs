@@ -1,0 +1,160 @@
+{
+  "generatedAt": "2026-06-17",
+  "isSampleData": true,
+  "note": "Every sample outlier ranked, classified by hook archetype, with how to adapt it to our outcome-led style.",
+  "totalOutliers": 7,
+  "byArchetype": [
+    [
+      "teardown",
+      2
+    ],
+    [
+      "contrarian",
+      2
+    ],
+    [
+      "listicle",
+      2
+    ],
+    [
+      "proofdrop",
+      1
+    ]
+  ],
+  "archetypes": {
+    "contrarian": {
+      "label": "Contrarian",
+      "why": "Names a belief the audience holds, then flips it. Pattern interrupt earns the read.",
+      "adaptForUs": "Open with the outreach myth our buyers believe ('more volume = more meetings'), then counter with our signal-based proof."
+    },
+    "proofdrop": {
+      "label": "Proof Drop",
+      "why": "Leads with a concrete result/number. Specificity is credibility.",
+      "adaptForUs": "Lead with a real proof-library number (60% claims-review cut) — never a number we can't defend."
+    },
+    "listicle": {
+      "label": "Ranked List",
+      "why": "Numbered list of signals/steps. Skimmable, saveable, screenshot-friendly.",
+      "adaptForUs": "Rank the buying signals or outreach steps we actually use in delivery."
+    },
+    "teardown": {
+      "label": "Build-in-Public Teardown",
+      "why": "Shows the exact architecture/process. Builders reward transparency.",
+      "adaptForUs": "Show our agent architecture at a checkpoint level — honest about the human-in-the-loop."
+    }
+  },
+  "entries": [
+    {
+      "rank": 1,
+      "creator": "Aarav Shah",
+      "handle": "@aarav_builds",
+      "slug": "aarav_builds",
+      "archetype": "teardown",
+      "hook": "I replaced our entire lead-enrichment stack with one Claude agent + 3 APIs.",
+      "total": 5460,
+      "likes": 3200,
+      "replies": 240,
+      "reposts": 540,
+      "multipleOfMedian": 9.2,
+      "date": "2026-06-16",
+      "url": "https://x.com/aarav_builds/status/190000000000000012",
+      "content": "I replaced our entire lead-enrichment stack with one Claude agent + 3 APIs.\n\n$1,900/mo of tools → $140/mo.\n\nHere's the exact architecture 🧵"
+    },
+    {
+      "rank": 2,
+      "creator": "Jordan Mehta",
+      "handle": "@gtm_jordan",
+      "slug": "gtm_jordan",
+      "archetype": "contrarian",
+      "hook": "Everyone obsesses over the subject line.",
+      "total": 3540,
+      "likes": 2100,
+      "replies": 180,
+      "reposts": 340,
+      "multipleOfMedian": 5.9,
+      "date": "2026-06-15",
+      "url": "https://x.com/gtm_jordan/status/190000000000000010",
+      "content": "Everyone obsesses over the subject line.\n\nMeanwhile the actual reason your cold email dies: you sent it from a domain with no warmup and a 14% spam rate.\n\nFix deliverability first. Copy is the last 10%."
+    },
+    {
+      "rank": 3,
+      "creator": "Sasha Lindqvist",
+      "handle": "@sales_sasha",
+      "slug": "sales_sasha",
+      "archetype": "proofdrop",
+      "hook": "Booked 14 meetings last week with a 4-line email.",
+      "total": 3130,
+      "likes": 1900,
+      "replies": 210,
+      "reposts": 280,
+      "multipleOfMedian": 4.7,
+      "date": "2026-06-16",
+      "url": "https://x.com/sales_sasha/status/190000000000000011",
+      "content": "Booked 14 meetings last week with a 4-line email.\n\nNo 'hope this finds you well.'\nNo 'quick question.'\n\nJust: trigger → problem → proof → ask. That's it."
+    },
+    {
+      "rank": 4,
+      "creator": "Jordan Mehta",
+      "handle": "@gtm_jordan",
+      "slug": "gtm_jordan",
+      "archetype": "teardown",
+      "hook": "Built an AI SDR that researches a lead, finds a real trigger, and drafts a 3-line opener.",
+      "total": 2555,
+      "likes": 1640,
+      "replies": 95,
+      "reposts": 210,
+      "multipleOfMedian": 4.2,
+      "date": "2026-06-12",
+      "url": "https://x.com/gtm_jordan/status/190000000000000017",
+      "content": "Built an AI SDR that researches a lead, finds a real trigger, and drafts a 3-line opener.\n\nReply rate went from 4% to 11%.\n\nThe unlock wasn't the model. It was feeding it the right signal."
+    },
+    {
+      "rank": 5,
+      "creator": "Maya Okonkwo",
+      "handle": "@maya_signals",
+      "slug": "maya_signals",
+      "archetype": "listicle",
+      "hook": "Buying signals that actually convert, ranked:",
+      "total": 2300,
+      "likes": 1450,
+      "replies": 130,
+      "reposts": 200,
+      "multipleOfMedian": 4.4,
+      "date": "2026-06-16",
+      "url": "https://x.com/maya_signals/status/190000000000000012",
+      "content": "Buying signals that actually convert, ranked:\n\n1. New exec in a relevant role (30d)\n2. Hiring for the pain you solve\n3. Just raised funding\n4. Competitor switch\n\nVolume is dead. Timing is everything."
+    },
+    {
+      "rank": 6,
+      "creator": "Leo Castellano",
+      "handle": "@leo_pipelines",
+      "slug": "leo_pipelines",
+      "archetype": "listicle",
+      "hook": "18 months ago: cold DMing strangers, $0.",
+      "total": 1558,
+      "likes": 980,
+      "replies": 88,
+      "reposts": 130,
+      "multipleOfMedian": 3.7,
+      "date": "2026-06-15",
+      "url": "https://x.com/leo_pipelines/status/190000000000000013",
+      "content": "18 months ago: cold DMing strangers, $0.\nToday: $40k MRR, 6 clients, 2 contractors.\n\nThe single biggest lever? Saying no to anyone outside my niche. Here's the breakdown 🧵"
+    },
+    {
+      "rank": 7,
+      "creator": "Dan Whitfield",
+      "handle": "@deepwork_dan",
+      "slug": "deepwork_dan",
+      "archetype": "contrarian",
+      "hook": "The boring AI win nobody tweets about: an agent that reads every reply and routes it (interested / not now / not me) with 96% accuracy.",
+      "total": 850,
+      "likes": 540,
+      "replies": 50,
+      "reposts": 70,
+      "multipleOfMedian": 2.7,
+      "date": "2026-06-14",
+      "url": "https://x.com/deepwork_dan/status/190000000000000012",
+      "content": "The boring AI win nobody tweets about: an agent that reads every reply and routes it (interested / not now / not me) with 96% accuracy.\n\nSaved my client 6 hours a week. Unsexy. Huge."
+    }
+  ]
+}

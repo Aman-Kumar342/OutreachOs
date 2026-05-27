@@ -1,0 +1,11 @@
+{
+  "feed": [
+    { "id": "r1", "time": "09:41:02", "agent": "opportunity-ranking", "message": "scored 12 offer×segment pairs · claims-automation rank ↑1", "level": "ok" },
+    { "id": "r2", "time": "09:40:55", "agent": "competitor-pricing", "message": "voice-agent band ▼ $3.0k→$2.2k · demoting offer", "level": "warn" },
+    { "id": "r3", "time": "09:38:10", "agent": "market-signal", "message": "insurance automation demand ▲27% · freshness 2d", "level": "info" },
+    { "id": "r4", "time": "09:21:44", "agent": "buying-signal", "message": "Northwind Insurance · funding + hiring → HOT", "level": "ok" },
+    { "id": "r5", "time": "08:52:13", "agent": "outreach-composer", "message": "drafted 3 sequences · awaiting approval", "level": "info" },
+    { "id": "r6", "time": "08:30:01", "agent": "delivery-plan", "message": "Arcadia win → case study queued for approval", "level": "ok" },
+    { "id": "r7", "time": "08:02:55", "agent": "system", "message": "onboarding slot consumed · qualification bar held at normal", "level": "info" }
+  ]
+}

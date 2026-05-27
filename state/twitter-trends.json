@@ -1,0 +1,143 @@
+{
+  "generatedAt": "2026-06-18",
+  "isSampleData": false,
+  "note": "Trends derived from the REAL analyzed peer set (topic mix + tags actually used) plus niche staples, so suggestions stay in-context. Post ideas pair a real proof/signal with a live trend - built for reach and inbound.",
+  "window": "Last 55 days (real scrape)",
+  "trendingHashtags": [
+    {
+      "tag": "claudecode",
+      "posts": 14,
+      "momentum": "steady",
+      "note": "Used 14x across the analyzed peer set."
+    },
+    {
+      "tag": "automation",
+      "posts": 13,
+      "momentum": "steady",
+      "note": "Used 13x across the analyzed peer set."
+    },
+    {
+      "tag": "ai",
+      "posts": 12,
+      "momentum": "steady",
+      "note": "Used 12x across the analyzed peer set."
+    },
+    {
+      "tag": "aitools",
+      "posts": 9,
+      "momentum": "steady",
+      "note": "Used 9x across the analyzed peer set."
+    },
+    {
+      "tag": "n8n",
+      "posts": 9,
+      "momentum": "steady",
+      "note": "Used 9x across the analyzed peer set."
+    },
+    {
+      "tag": "claudecodetutorial",
+      "posts": 8,
+      "momentum": "steady",
+      "note": "Used 8x across the analyzed peer set."
+    },
+    {
+      "tag": "AIagents",
+      "posts": 4,
+      "momentum": "hot",
+      "note": "Peak attention as teams replace tool stacks with single agents."
+    },
+    {
+      "tag": "buildinpublic",
+      "posts": 1,
+      "momentum": "steady",
+      "note": "Architecture teardowns reliably get saves and reposts."
+    }
+  ],
+  "trendingTopics": [
+    {
+      "topic": "Agency Growth & Ops",
+      "why": "58% of the peer set's posts and 419 avg engagement - an active lane in our niche.",
+      "volume": "1183 posts in window",
+      "angle": "Tie a growth lever to a real capacity/retention number we hit.",
+      "relevance": "high"
+    },
+    {
+      "topic": "AI Agents & Automation",
+      "why": "30% of the peer set's posts and 478 avg engagement - an active lane in our niche.",
+      "volume": "611 posts in window",
+      "angle": "Show the checkpoint-level architecture; be honest about the human-in-the-loop.",
+      "relevance": "high"
+    },
+    {
+      "topic": "Cold Outreach",
+      "why": "5% of the peer set's posts and 84 avg engagement - an active lane in our niche.",
+      "volume": "107 posts in window",
+      "angle": "Counter the volume myth with one signal-based proof from delivery.",
+      "relevance": "medium"
+    },
+    {
+      "topic": "Sales & Closing",
+      "why": "3% of the peer set's posts and 457 avg engagement - an active lane in our niche.",
+      "volume": "59 posts in window",
+      "angle": "Reframe objection-handling as upstream qualification.",
+      "relevance": "medium"
+    },
+    {
+      "topic": "Personal Brand & Content",
+      "why": "2% of the peer set's posts and 351 avg engagement - an active lane in our niche.",
+      "volume": "50 posts in window",
+      "angle": "Document a real build; transparency is our distribution.",
+      "relevance": "medium"
+    }
+  ],
+  "postIdeas": [
+    {
+      "id": "twi-1",
+      "idea": "Rank the buying signals that actually convert for us, newest-exec first.",
+      "angle": "Ranked List",
+      "format": "single",
+      "basedOn": "Signal-based outreach we run in delivery",
+      "trendTie": "GTM"
+    },
+    {
+      "id": "twi-2",
+      "idea": "Teardown: the agent that triages every inbound (interested / not now / not me).",
+      "angle": "Build-in-Public Teardown",
+      "format": "thread",
+      "basedOn": "proof-arcadia-claims (triage agent pattern)",
+      "trendTie": "AIagents"
+    },
+    {
+      "id": "twi-3",
+      "idea": "Contrarian: 'Your agency does not have a lead problem, it has a follow-up problem.'",
+      "angle": "Contrarian",
+      "format": "single",
+      "basedOn": "Outbound follow-up gap we fix",
+      "trendTie": "outbound"
+    },
+    {
+      "id": "twi-4",
+      "idea": "Before/after: 4.2s to 380ms page load at 3x data volume.",
+      "angle": "Proof Drop",
+      "format": "single",
+      "basedOn": "proof-saas-rebuild",
+      "trendTie": "buildinpublic"
+    },
+    {
+      "id": "twi-5",
+      "idea": "The 4-question productization test, with our healthcare intake as the worked example.",
+      "angle": "Ranked List",
+      "format": "single",
+      "basedOn": "proof-healthcare-scheduling",
+      "trendTie": "productized"
+    },
+    {
+      "id": "twi-6",
+      "idea": "Why we price on outcome ('2 reviewer-days/week back'), not on the tech.",
+      "angle": "Contrarian",
+      "format": "single",
+      "basedOn": "proof-arcadia-claims",
+      "trendTie": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "approvals": [
+    { "id": "ap-1", "kind": "Pricing", "title": "Claims Automation at $3k/mo floor", "detail": "Northwind proposal — confirm monthly floor and setup of $10k.", "requestedBy": "sales-coach", "requestedAt": "12m ago", "status": "pending", "needsHumanApproval": true, "createdAt": "2026-06-15T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "ap-2", "kind": "Outreach", "title": "3 hot insurance leads — signal-triggered sequence", "detail": "Northwind, Cascade, Keystone. References hiring + funding signals.", "requestedBy": "outreach-composer", "requestedAt": "38m ago", "status": "pending", "needsHumanApproval": true, "createdAt": "2026-06-15T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "ap-3", "kind": "Proposal", "title": "Meridian Health pilot proposal", "detail": "Document Processing pilot, $8k setup. Benchmarked vs 2 competitors.", "requestedBy": "sales-coach", "requestedAt": "1h ago", "status": "pending", "needsHumanApproval": true, "createdAt": "2026-06-15T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "ap-4", "kind": "Public Claim", "title": "Case study: 60% review-time reduction", "detail": "Arcadia Underwriters result for proof library + outreach.", "requestedBy": "delivery-plan", "requestedAt": "3h ago", "status": "pending", "needsHumanApproval": true, "createdAt": "2026-06-15T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" }
+  ]
+}

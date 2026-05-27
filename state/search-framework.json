@@ -1,0 +1,50 @@
+{
+  "id": "search_framework_v1",
+  "purpose": "Step 0 Discovery: an extensive, intent-aware keyword sweep that lists competitors and surfaces market signals across platforms before Sense and Decide run. Re-runnable; data-driven.",
+  "flowStep": "0 - Discovery (front of Sense)",
+  "cadence": "Weekly full sweep; daily targeted re-runs on hot lanes (operator-creators, mvp-rescue, funding).",
+  "sourceAgent": "external-intelligence",
+  "confidence": "high",
+  "createdAt": "2026-06-15T00:00:00.000Z",
+  "updatedAt": "2026-06-15T00:00:00.000Z",
+  "icpContext": "Outcome-led AI build studio. Wedge: MVP-to-production rescue for funded startups. Plus AI automation across buyer tiers T1-T4. Reddit/content-native.",
+  "seeds": [
+    { "name": "Aryan Mahajan", "brand": "NexForge AI / INSTIG8 AI", "platforms": ["linkedin", "youtube", "gumroad"] },
+    { "name": "Aryaman Upmanyu (Aryan Upmanyu)", "brand": "LanceMart AI", "platforms": ["linkedin", "instagram"] }
+  ],
+  "platforms": ["linkedin", "instagram", "youtube", "twitter/x", "tiktok", "skool", "gumroad", "reddit", "producthunt", "ycombinator", "crunchbase", "clutch", "designrush", "g2", "google"],
+  "lanes": [
+    { "id": "seed-expansion", "name": "Seed expansion", "keywords": ["{seedName}", "{seedBrand}", "{seedName} AI automation agency", "{seedName} pricing offer", "creators similar to {seedName}", "{seedBrand} alternative"] },
+    { "id": "operator-creators-ig", "name": "Operator-creators on Instagram", "keywords": ["AI automation agency instagram reels offer", "AAA agency owner instagram {region}", "AI agency build in public instagram", "n8n automation agency instagram creator"] },
+    { "id": "operator-creators-li", "name": "Operator-creators on LinkedIn", "keywords": ["AI automation agency founder linkedin save hours", "AI systems for founders linkedin creator", "AI SDR agency linkedin post", "fractional AI automation linkedin {vertical}"] },
+    { "id": "operator-creators-yt", "name": "Operator-creators on YouTube", "keywords": ["AI automation agency youtube tutorial n8n make", "how to start AI agency youtube 2026", "AI agent builder youtube channel", "claude code agency build youtube"] },
+    { "id": "operator-creators-x", "name": "Builders on X/Twitter", "keywords": ["build in public AI automation agency twitter", "productized AI service founder twitter", "(rebuild OR refactor) (mvp OR prototype) twitter", "AI agency revenue twitter"] },
+    { "id": "mvp-rescue", "name": "MVP-to-production / no-code rescue", "keywords": ["Lovable Bolt Replit Cursor MVP to production rescue agency", "no-code to production migration studio", "vibe-coded app rescue engineering", "Bubble to real code rebuild agency"] },
+    { "id": "dev-studios", "name": "Dev studios for funded startups", "keywords": ["AI app development studio funded startup", "YC startup software studio production build", "post-seed MVP build agency", "startup CTO + engineering pod studio"] },
+    { "id": "fractional-cto", "name": "Fractional CTO firms", "keywords": ["fractional CTO firm startups 2026", "CTO as a service marketplace", "fractional CTO + dev team agency", "interim CTO rescue funded startup"] },
+    { "id": "productized-aaa", "name": "Productized AI agencies", "keywords": ["productized AI automation service fixed price retainer", "AI agency packaged offer pricing", "done-for-you AI systems retainer", "AI workflow build + monthly retainer"] },
+    { "id": "d2c-marketing", "name": "D2C AI marketing-team agencies", "keywords": ["AI marketing team agency D2C ecommerce", "Klaviyo retention agent agency", "AI creative variant ads agency", "Triple Whale attribution AI agency"] },
+    { "id": "vertical-workflow", "name": "Vertical AI workflow shops", "keywords": ["insurance claims automation agency", "FNOL intake AI {AMS}", "healthcare scheduling intake AI agency", "legal contract review AI agency"] },
+    { "id": "india", "name": "India-based agencies & creators", "keywords": ["AI automation agency India creator", "top AI automation agencies India 2026", "AI agency founder India linkedin instagram"] },
+    { "id": "directories", "name": "Agency directories harvest", "keywords": ["clutch AI automation agency", "designrush AI automation agency", "g2 AI agency", "upwork AI development agency top rated"] },
+    { "id": "info-product", "name": "AI agency course/community creators", "keywords": ["AI automation agency course blueprint", "AAA skool community", "start AI agency cohort 2026", "n8n automation course creator"] },
+    { "id": "market-signals", "name": "Market + pricing signals", "keywords": ["AI automation agency pricing 2026 retainer setup", "MVP to production rescue market size demand", "AEO GEO agency white space", "AI agency content angle traction 2026"] }
+  ],
+  "leadSignalPhrases": "See state/signal-dictionaries.json for the per-offer buying-signal phrase dictionaries used in Step 4 (Source). This framework (Step 0) discovers the competitive + market landscape; signal-dictionaries discovers individual leads.",
+  "extractionSchema": {
+    "competitor": ["name", "brand", "category", "platforms(platform:handle)", "primaryOffer", "pricing", "niche", "audience", "contentAngle", "notableClaim", "threat(high|moderate|low)", "confidence(low|medium|high)", "sources[]"]
+  },
+  "categories": ["operator-creator", "mvp-rescue", "dev-studio", "fractional-cto", "productized-aaa", "d2c-marketing", "vertical-workflow", "info-product"],
+  "rules": {
+    "dedup": "by lowercased name; merge sources + platforms; keep most-specific pricing",
+    "realOnly": "named, sourced competitors only; never fabricate names, pricing, or audience numbers",
+    "gatedProfiles": "LinkedIn/Instagram profile pages are login-walled and cannot be fetched; use public search snippets + the operator's public agency/portfolio site; mark such records confidence:low",
+    "threat": "high = same wedge/ICP; moderate = adjacent; low = info-product/tangential"
+  },
+  "writesTo": ["state/competitor-discovery.json", "state/market-benchmarks.json", "state/market-signals.json"],
+  "limits": [
+    "WebSearch is US-biased; non-US (e.g. India) coverage is partial.",
+    "Social handles from snippets are to-verify, not vetted.",
+    "Self-reported audience/revenue claims are flagged unverified."
+  ]
+}

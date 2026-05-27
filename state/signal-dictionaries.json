@@ -1,0 +1,37 @@
+{
+  "dictionaries": [
+    {
+      "id": "dict-production-rebuild",
+      "offer": "Production rebuild / prototype-to-production",
+      "positioning": "Understand the problem, commit to the outcome, build the production system.",
+      "icp": "Funded (pre-seed/seed/Series A) or revenue-bearing early-stage startups whose MVP/prototype is breaking, has tech debt, or lost its builder.",
+      "phrases": [
+        { "text": "MVP is breaking under load", "weight": 80, "platforms": ["reddit", "twitter", "communities"] },
+        { "text": "falling over post-launch", "weight": 78, "platforms": ["reddit", "twitter"] },
+        { "text": "raised our seed and the codebase is a mess", "weight": 85, "platforms": ["reddit", "twitter"] },
+        { "text": "tech debt from our prototype", "weight": 72, "platforms": ["reddit", "communities"] },
+        { "text": "need to rebuild before we scale", "weight": 75, "platforms": ["reddit", "twitter", "linkedin"] },
+        { "text": "founding engineer left", "weight": 82, "platforms": ["reddit", "twitter", "linkedin"] },
+        { "text": "inherited a codebase nobody understands", "weight": 70, "platforms": ["reddit", "communities"] },
+        { "text": "outgrew no-code / moving off Bubble", "weight": 68, "platforms": ["reddit", "twitter", "communities"] },
+        { "text": "looking for a contractor to rebuild", "weight": 76, "platforms": ["reddit", "communities", "linkedin"] },
+        { "text": "should we hire FT or contract", "weight": 60, "platforms": ["reddit", "twitter"] }
+      ],
+      "antiSignals": ["free", "equity only", "side project", "learning to code", "cheapest", "pre-product idea stage"],
+      "platformQueries": {
+        "reddit": "Quoted phrase search across r/SaaS, r/startups, r/indiehackers, r/ycombinator, sort new + top:week; qualify poster (funded/revenue, live product) before contact.",
+        "twitter": "Watch replies to YC batch / Demo Day / 'we shipped' threads; search phrases; follow founders who posted launch + later pain.",
+        "linkedin": "Filter recently-funded (pre-seed/seed) companies + job posts for 'founding engineer' or 'contract developer'; founder posts about scaling pain. Trigger feeder, not conversation.",
+        "crunchbase": "Recently funded pre-seed/seed = ICP definition; cross-reference founders' Reddit/Twitter activity.",
+        "communities": "Indie Hackers, relevant Slack/Discord help channels; same phrases, smaller volume.",
+        "launch-window": "Product Hunt launches 3-6 months old (built fast, now needs hardening)."
+      },
+      "weightingNote": "Reddit-heavy at top (proven, owned). LinkedIn/Crunchbase as funding-trigger feeders. Twitter third. Warm intros worked in parallel.",
+      "sourceAgent": "lead-intelligence",
+      "confidence": "medium",
+      "needsHumanApproval": false,
+      "createdAt": "2026-06-15T00:00:00.000Z",
+      "updatedAt": "2026-06-15T00:00:00.000Z"
+    }
+  ]
+}

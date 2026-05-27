@@ -1,0 +1,69 @@
+{
+  "id": "v5_gap_map",
+  "title": "Revenue Intelligence Engine v5.0 — gap map and plan",
+  "doc": "docs/V5-GAP-ANALYSIS-AND-PLAN.md",
+  "spec": "Revenue-Intelligence-Engine-v5.md",
+  "createdAt": "2026-06-15T00:00:00.000Z",
+  "updatedAt": "2026-06-15T00:00:00.000Z",
+  "sourceAgent": "claude",
+  "confidence": "high",
+  "needsHumanApproval": false,
+  "foundationShifts": [
+    { "from": "fixed maxActiveClients=8", "to": "capacity formula engineers x deliveryMultiplier x (1+productizationOffload)" },
+    { "from": "one goal $30k/6mo", "to": "stages S1-S4 to $100k+ over 18-24mo" },
+    { "from": "flat offers; lead.tier=Hot/Warm/Cold", "to": "buyer tiers T1-T4 + separate lead.readiness H/W/C + budgetBand" },
+    { "from": "no productization / proof / runtime skills", "to": "productization L1-L3 + proof library + 6 Claude-native skills" }
+  ],
+  "conflicts": [
+    { "id": "lead-tier-overload", "fix": "rename lead.tier->readiness; add tier(T1-T4), budgetBand", "touches": ["lib/db/types.ts","state/leads.json","app/(app)/leads","scripts/validate_state.py","state/signal-dictionaries.json"] },
+    { "id": "capacity-ceiling", "fix": "capacityModel + computed ceiling; stage-aware validator", "touches": ["state/system-state.json","scripts/validate_state.py","app/(app)/capacity"] },
+    { "id": "single-goal", "fix": "stages[] + currentStage", "touches": ["state/system-state.json","state/economics.json","state/kpis.json"] },
+    { "id": "offer-tier-collision", "fix": "offer.ladderTier + offer.targetBuyerTiers + productizationLevel", "touches": ["state/offers.json","lib/db/types.ts"] },
+    { "id": "flow-framing", "fix": "decide offer/tier focus first, then lead-first within it", "touches": ["docs/outreach/README.md"] },
+    { "id": "opportunity-tier", "fix": "offer x segment x tier", "touches": ["state/opportunities.json","skills/outreachos-opportunity-intelligence"] }
+  ],
+  "stateGaps": {
+    "change": ["system-state.json","leads.json","opportunities.json","offers.json","signal-dictionaries.json","economics.json","kpis.json"],
+    "missing": ["proof-library.json","productization.json","tiers.json","hiring-plan.json","source-platforms.json"],
+    "aligned": ["competitors.json","market-signals.json","trends.json","intel-reports.json","learning-log.json","source-weights.json","sequences.json","approvals.json","agent-fleet.json","activity-feed.json","run-log.json"]
+  },
+  "skillGaps": {
+    "change": ["outreachos-external-intelligence","outreachos-opportunity-intelligence","outreachos-lead-intelligence","outreachos-outreach-sales","outreachos-delivery-learning"],
+    "missing": ["lead-intake","tier-classifier","offer-generator","case-study-matcher","deck-builder","outreach-writer","productization"],
+    "aligned": ["outreachos-orchestrator","outreachos-state","outreachos-frontend-product","outreachos-war-room-report"]
+  },
+  "scriptGaps": ["score_opportunities.py(tier)","tier_classify","score_offers.py","score_deals.py","build_proposal.py","build_delivery_plan.py","grade_predictions.py","capacity.py","extract_proofcase.py"],
+  "frontendGaps": {
+    "change": ["capacity (formula+stage)","leads (tier+readiness cols)","opportunities (tier)"],
+    "missing": ["tiers view","productization view","proof-library view","stages/hiring view"]
+  },
+  "phases": [
+    { "id": "0", "name": "Reconcile model to v5", "horizon": "~1 week", "items": ["parse v5 canonical","stages+capacity formula","lead model fix","opportunity x tier + offer disambiguation","new state files","validator+capacity UI stage-aware","reconcile flow framing"] },
+    { "id": "0b", "name": "Proof library + 6 runtime skills", "horizon": "weeks 1-2", "items": ["backfill 6-10 ProofCases","stand up lead-intake/tier-classifier/offer-generator/case-study-matcher/deck-builder/outreach-writer + wrappers"] },
+    { "id": "A", "name": "External Intelligence MVP (tier-aware)", "horizon": "weeks 3-6" },
+    { "id": "B", "name": "Tier classifier + lead engine", "horizon": "weeks 6-10" },
+    { "id": "C", "name": "Outreach upgrades", "horizon": "weeks 10-14" },
+    { "id": "D", "name": "Sales Intelligence + decks", "horizon": "weeks 14-20" },
+    { "id": "E", "name": "Delivery + Learning", "horizon": "weeks 20-26" },
+    { "id": "S2-S4", "name": "Team, enterprise readiness, productization L1-L2, sales separation, CS, product arm", "horizon": "months 6-24" }
+  ],
+  "doFirst": [
+    "Parse v5 to docs/parsed; point AGENTS.md at it",
+    "Add stages + capacityModel + hiringTriggers to system-state.json",
+    "Fix lead model: readiness + tier(T1-T4) + budgetBand (+ types + UI)",
+    "Add tier to opportunities; disambiguate offer tiers",
+    "Create tiers.json + source-platforms.json from existing docs",
+    "Create proof-library.json + ./proof-library/; backfill 6-10 ProofCases",
+    "Create productization.json + hiring-plan.json",
+    "Stand up tier-classifier + offer-generator + case-study-matcher skills",
+    "Extend validator + capacity UI stage/formula-aware; reconcile flow framing",
+    "npm run verify; append run-log + handoff; re-stage MASTER-BUILD-PLAN to v5"
+  ],
+  "honestConstraints": [
+    "$100k in 6 months from $5k is not real; plan = 12-18 disciplined months",
+    "Do not productize before 3-4 shipments of the same workflow",
+    "Hire only when trailing MRR AND signed pipeline both clear the hire's loaded cost",
+    "Never anchor MRR on commodity voice",
+    "Sell 20 roles honestly; never promise 20 autonomous agents"
+  ]
+}

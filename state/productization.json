@@ -1,0 +1,12 @@
+{
+  "candidates": [
+    { "id": "prod-insurance-renewal", "offer": "Insurance Renewal Engine", "candidateTier": "T2", "level": "L2", "shipments": 4, "scopeVariance": "low", "retainerLtv": "$4.5k/mo x 12mo+", "status": "ready", "rationale": "Lowest scope variance once shipped 3+ times; best L2 candidate. 10 clients x $4.5k = $45k MRR with one engineer + QA.", "blockers": ["Freeze monitoring stack", "Canned onboarding deck"], "sourceAgent": "productization", "confidence": "high", "createdAt": "2026-06-15T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "prod-saas-rebuild", "offer": "MVP-to-production rebuild", "candidateTier": "T3", "level": "L1", "shipments": 3, "scopeVariance": "high", "retainerLtv": "$4.5k/mo", "status": "watch", "rationale": "High retainer LTV but high scope variance. Productize at L1 (fixed-scope rebuild package) only; not L2/L3.", "blockers": ["Variance too high for L2", "Need 1 more shipment to fix scope"], "sourceAgent": "productization", "confidence": "medium", "createdAt": "2026-06-15T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "prod-d2c-team", "offer": "AI marketing team (D2C)", "candidateTier": "T3", "level": "none", "shipments": 2, "scopeVariance": "high", "retainerLtv": "$6k/mo", "status": "watch", "rationale": "High scope variance per brand. Stay custom at S2; productize the operational scaffolding (Klaviyo agent, retention agent) into reusable modules instead of the whole package.", "blockers": ["Per-brand variance", "Productize modules not package"], "sourceAgent": "productization", "confidence": "low", "createdAt": "2026-06-15T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" }
+  ],
+  "levels": [
+    { "level": "L1", "templated": "Fixed scope, fixed price, fixed timeline for a previously-custom T2 offer", "impact": "Cuts build hours 40-60%", "when": "After 3-4 shipments" },
+    { "level": "L2", "templated": "L1 + canned onboarding deck, monthly report template, fixed monitoring stack", "impact": "Cuts ongoing hours 50%+", "when": "After 6+ months of L1" },
+    { "level": "L3", "templated": "Self-serve trial, billing, multi-tenant infra, in-app support", "impact": "Revenue decouples from headcount", "when": "Only after L2 retention proves > 80% at 12 months" }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "build_plan_revenue_intelligence_v4",
+  "title": "Outreach OS Master Build Plan",
+  "specVersion": "Revenue Intelligence Engine v4.0",
+  "doc": "docs/MASTER-BUILD-PLAN.md",
+  "createdAt": "2026-06-14T00:00:00.000Z",
+  "updatedAt": "2026-06-14T00:00:00.000Z",
+  "sourceAgent": "claude",
+  "confidence": "medium",
+  "needsHumanApproval": false,
+  "thesis": "Only Path B (raise ACV to ~$3,750/client) fits the 8-client cap. Sense and decide before more outreach spend. State is the source of truth; agent-operated first; human approves high-stakes actions.",
+  "targetEconomics": {
+    "currentMrr": 5000,
+    "targetMrr": 30000,
+    "timelineMonths": 6,
+    "defaultPath": "B",
+    "targetAverageMrrPerClient": 3750,
+    "hardCap": { "maxActiveClients": 8, "onboardingSlotsPerMonth": 2 }
+  },
+  "topGaps": [
+    "Frontend reads static lib/revenue-intelligence.ts, not state/",
+    "No enforced approval queue",
+    "External Intelligence writes nothing yet",
+    "Opportunity Intelligence is hand-seeded, not computed",
+    "No Lead/Deal/Outcome pipeline",
+    "No prediction grading",
+    "No capacity throttle enforcement"
+  ],
+  "phases": [
+    {
+      "phase": "A",
+      "name": "External Intelligence MVP + Weekly Report + Opportunity v1",
+      "weeks": "1-4",
+      "status": "now",
+      "goal": "Sense the market daily, rank (offer x segment) deterministically, ship one Weekly Revenue Intelligence Report before any outreach spend.",
+      "newFiles": [
+        "lib/state.ts",
+        "scripts/score_opportunities.py",
+        "scripts/build_weekly_report.py",
+        "state/trends.json",
+        "state/intel-reports.json",
+        "state/approvals.json"
+      ],
+      "changedFiles": [
+        "app/page.tsx",
+        "lib/revenue-intelligence.ts",
+        "state/system-state.json",
+        "scripts/validate_state.py",
+        "state/market-signals.json",
+        "state/competitors.json",
+        "state/opportunities.json"
+      ],
+      "acceptance": [
+        "validate:state passes with extended schema",
+        "Dashboard renders from state/, not the static path",
+        "Scorer reproduces spec example: claims=push, voice=de-prioritise",
+        "Current-week IntelReport has 4 summaries and >=1 measurable prediction",
+        "npm run verify green"
+      ],
+      "moatsUnlocked": ["External Intelligence", "Opportunity Intelligence", "Proprietary Data (begins)"]
+    },
+    {
+      "phase": "B",
+      "name": "Internal deepening: budget detection + Buying-Signal Agent + recomposed scoring",
+      "weeks": "4-8",
+      "status": "next",
+      "goal": "Turn market movement into ranked, capacity-aware leads with matched timing.",
+      "newFiles": ["state/offers.json", "scripts/score_offers.py"],
+      "changedFiles": [
+        "state/leads.json",
+        "skills/outreachos-lead-intelligence/SKILL.md",
+        "scripts/score_opportunities.py",
+        "lib/state.ts",
+        "scripts/validate_state.py"
+      ],
+      "acceptance": [
+        "Every lead has a budget tier (2k/5k/10k) and matched offer",
+        "Offer ranking demotes a category on competitor price drop",
+        "Opportunity rank shifts with lead supply",
+        "Validator enforces budget tier and lead->offer references"
+      ],
+      "moatsUnlocked": ["Capacity-Aware Pricing", "Signal-Based Outreach (ready)", "Competitor Pricing"]
+    },
+    {
+      "phase": "C",
+      "name": "Outreach upgrades aimed at selected offers",
+      "weeks": "8-12",
+      "status": "later",
+      "goal": "Invest in outreach aimed at selected offers, with non-saturated angles; every hot-lead send human-approved and compliant.",
+      "newFiles": ["state/sequences.json"],
+      "changedFiles": [
+        "skills/outreachos-outreach-sales/SKILL.md",
+        "state/leads.json",
+        "state/approvals.json",
+        "scripts/validate_state.py",
+        "app/page.tsx"
+      ],
+      "acceptance": [
+        "No outreach reaches 'sent' without an approved approval entry",
+        "Each message references a specific signal, not a generic gap",
+        "Compliance tag and opt-out path present on every outreach action"
+      ],
+      "moatsUnlocked": ["Signal-Based Outreach (live)", "Category Creation"]
+    },
+    {
+      "phase": "D",
+      "name": "Sales Intelligence: Call Coach + Proposal Generator + Deal Scoring",
+      "weeks": "12-18",
+      "status": "later",
+      "goal": "Convert more meetings while keeping pricing competitive and margin intact.",
+      "newFiles": [
+        "state/objections.json",
+        "scripts/score_deals.py",
+        "scripts/build_proposal.py"
+      ],
+      "changedFiles": [
+        "state/deals.json",
+        "skills/outreachos-outreach-sales/SKILL.md",
+        "scripts/validate_state.py",
+        "app/page.tsx"
+      ],
+      "acceptance": [
+        "Proposal pricing never below floor without an approved exception",
+        "Deal close-probability reproducible from inputs",
+        "Objection->response mapping exists per segment"
+      ],
+      "moatsUnlocked": ["Competitor Pricing (full)", "Embedded Retainer"]
+    },
+    {
+      "phase": "E",
+      "name": "Delivery Intelligence + Learning loops (prediction grading)",
+      "weeks": "18-22",
+      "status": "later",
+      "goal": "Make delivery repeatable and compound every outcome; grade predictions and re-weight sources.",
+      "newFiles": [
+        "scripts/grade_predictions.py",
+        "scripts/build_delivery_plan.py",
+        "state/proof-library.json",
+        "state/source-weights.json"
+      ],
+      "changedFiles": [
+        "state/learning-log.json",
+        "state/system-state.json",
+        "state/offers.json",
+        "scripts/validate_state.py"
+      ],
+      "acceptance": [
+        "Winning a deal decrements an onboarding slot and raises the qualification bar",
+        "Prediction grading respects minimum sample size",
+        "Every win produces a case-study record",
+        "Learning-driven price/positioning changes land as pending approvals"
+      ],
+      "moatsUnlocked": ["Learning Loop", "Outcome-Based Proof", "Multi-Agent Delivery", "Proprietary Data (full)"]
+    }
+  ],
+  "approvalGates": {
+    "pricing": "human_required",
+    "guarantees": "human_required",
+    "outreachSend": "human_required",
+    "proposalSend": "human_required",
+    "publicClaims": "human_required"
+  },
+  "immediateNextActions": [
+    "Add throttle{} to state/system-state.json",
+    "Create lib/state.ts adapters reading every state/*.json",
+    "Repoint app/page.tsx to lib/state.ts; revenue-intelligence.ts becomes types + fallback",
+    "Create state/approvals.json, state/trends.json, state/intel-reports.json (envelope-valid)",
+    "Write scripts/score_opportunities.py and regenerate opportunities.json",
+    "Verify spec worked example reproduces (claims=push, voice=de-prioritise)",
+    "Write scripts/build_weekly_report.py and produce current IntelReport",
+    "Extend validate_state.py with envelope + approval + capacity assertions",
+    "Build Approvals and Weekly Report views",
+    "npm run verify; append run record; add handoff"
+  ],
+  "knownLimitations": [
+    "Live external sourcing deferred until source access and compliance are confirmed; Phase A uses assisted/manual sourcing.",
+    "JSON state is the backend until multi-user durable writes are needed; SQLite/Postgres deferred."
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "version": 1,
+  "purpose": "Step 0 Discovery, X/Twitter lane. Real creators/operators in our wedge to scrape for content intel (outliers, hooks, topics). Mirrors the LinkedIn lane.",
+  "status": "scraping",
+  "createdAt": "2026-06-18",
+  "discoveredBy": "12-agent discovery swarm (one per niche), deduped",
+  "scrapeTool": {
+    "provider": "apify",
+    "actor": "apidojo~tweet-scraper",
+    "note": "Handles from real X profiles surfaced by the swarm; never invented. Followers are agent-estimated and unverified."
+  },
+  "categories": {
+    "ai-agency-operator": 6,
+    "ai-agency-coach": 6,
+    "automation-builder": 5,
+    "build-in-public-saas": 7,
+    "ai-sdr-gtm": 7,
+    "mvp-dev-studio": 4,
+    "fractional-cto": 3,
+    "d2c-ai-marketing": 4,
+    "india-ai": 6,
+    "ai-coding": 5,
+    "outcome-led-consultant": 5
+  },
+  "scrapeCount": 58,
+  "rosterOnlyCount": 23,
+  "scrapeHandles": [
+    {
+      "handle": "liamottley_",
+      "name": "Liam Ottley",
+      "category": "ai-agency-operator",
+      "followers": "~19K",
+      "positioning": "Morningside AI, coined \"AI Automation Agency\", DFY AI for enterprises"
+    },
+    {
+      "handle": "nicksaraev",
+      "name": "Nick Saraev",
+      "category": "ai-agency-operator",
+      "followers": "~2K",
+      "positioning": "Maker School + LeftClick, AI automation agency operator-educator"
+    },
+    {
+      "handle": "nateherk",
+      "name": "Nate Herk",
+      "category": "ai-agency-operator",
+      "followers": "~15K",
+      "positioning": "AI Automation Society, n8n agent builds, ex-Goldman"
+    },
+    {
+      "handle": "jonocatliff",
+      "name": "Jono Catliff",
+      "category": "ai-agency-operator",
+      "followers": "unknown",
+      "positioning": "Automatable, builds/sells AI automation workflows"
+    },
+    {
+      "handle": "codyschneiderxx",
+      "name": "Cody Schneider",
+      "category": "ai-agency-operator",
+      "followers": "~59K",
+      "positioning": "Swell AI, AI content automation, growth/distribution"
+    },
+    {
+      "handle": "hasantoxr",
+      "name": "Hasan Toor",
+      "category": "ai-agency-operator",
+      "followers": "~421K",
+      "positioning": "AI & tech educator, practical AI for business"
+    },
+    {
+      "handle": "GadzhiIman",
+      "name": "Iman Gadzhi",
+      "category": "ai-agency-coach",
+      "followers": "~818K",
+      "positioning": "Agency Navigator, agency-scaling course OG, pivoting to AI"
+    },
+    {
+      "handle": "rileybrown_ai",
+      "name": "Riley Brown",
+      "category": "automation-builder",
+      "followers": "~201K",
+      "positioning": "AI agent OS, vibe-coding educator"
+    },
+    {
+      "handle": "JulianGoldieSEO",
+      "name": "Julian Goldie",
+      "category": "automation-builder",
+      "followers": "~129K",
+      "positioning": "n8n templates, AI SEO automation, paid community"
+    },
+    {
+      "handle": "cole_medin",
+      "name": "Cole Medin",
+      "category": "automation-builder",
+      "followers": "~2K",
+      "positioning": "AI agent educator, n8n + Pydantic AI / LangGraph"
+    },
+    {
+      "handle": "leonvz",
+      "name": "Leon van Zyl",
+      "category": "automation-builder",
+      "followers": "~2K",
+      "positioning": "step-by-step AI agents + n8n tutorials"
+    },
+    {
+      "handle": "tomcrawshaw01",
+      "name": "Tom Crawshaw",
+      "category": "automation-builder",
+      "followers": "unknown",
+      "positioning": "8+ yrs automation, $25M client revenue, n8n"
+    },
+    {
+      "handle": "levelsio",
+      "name": "Pieter Levels",
+      "category": "build-in-public-saas",
+      "followers": "~892K",
+      "positioning": "solo AI builder, PhotoAI/InteriorAI, public revenue"
+    },
+    {
+      "handle": "tibo_maker",
+      "name": "Tibo Louis-Lucas",
+      "category": "build-in-public-saas",
+      "followers": "~193K",
+      "positioning": "serial AI SaaS builder, sold Taplio $8m"
+    },
+    {
+      "handle": "marc_louvion",
+      "name": "Marc Lou",
+      "category": "build-in-public-saas",
+      "followers": "~170K",
+      "positioning": "ShipFast/CodeFast, solo AI micro-SaaS"
+    },
+    {
+      "handle": "tdinh_me",
+      "name": "Tony Dinh",
+      "category": "build-in-public-saas",
+      "followers": "~186K",
+      "positioning": "TypingMind $137K/m, solo dev"
+    },
+    {
+      "handle": "arvidkahl",
+      "name": "Arvid Kahl",
+      "category": "build-in-public-saas",
+      "followers": "~125K",
+      "positioning": "Zero to Sold author, Podscan, build-in-public"
+    },
+    {
+      "handle": "dannypostmaa",
+      "name": "Danny Postma",
+      "category": "build-in-public-saas",
+      "followers": "~158K",
+      "positioning": "HeadshotPro $1M+, AI SaaS distribution"
+    },
+    {
+      "handle": "pbteja1998",
+      "name": "Bhanu Teja P",
+      "category": "build-in-public-saas",
+      "followers": "~53K",
+      "positioning": "SiteGPT, AI support chatbot for B2B"
+    },
+    {
+      "handle": "NickAbraham12",
+      "name": "Nick Abraham",
+      "category": "ai-sdr-gtm",
+      "followers": "~28K",
+      "positioning": "Leadbird, pay-per-meeting cold outreach agency"
+    },
+    {
+      "handle": "itsalexvacca",
+      "name": "Alex Vacca",
+      "category": "ai-sdr-gtm",
+      "followers": "~31K",
+      "positioning": "ColdIQ, $7M ARR GTM agency, Clay partner"
+    },
+    {
+      "handle": "vxanand",
+      "name": "Varun Anand",
+      "category": "ai-sdr-gtm",
+      "followers": "~9K",
+      "positioning": "co-founder Clay, coined \"GTM engineer\""
+    },
+    {
+      "handle": "ENowoslawski",
+      "name": "Eric Nowoslawski",
+      "category": "ai-sdr-gtm",
+      "followers": "~4K",
+      "positioning": "Growth Engine X, largest Clay agency by volume"
+    },
+    {
+      "handle": "gtmskool",
+      "name": "Naufal Nugroho",
+      "category": "ai-sdr-gtm",
+      "followers": "unknown",
+      "positioning": "GTM engineer, Clay + Make builds, teardowns"
+    },
+    {
+      "handle": "yassin_baum",
+      "name": "Yassin Baum",
+      "category": "ai-sdr-gtm",
+      "followers": "~14K",
+      "positioning": "Mailscale, cold email infra for 3000+ agencies"
+    },
+    {
+      "handle": "jasparcjack",
+      "name": "Jaspar Carmichael-Jack",
+      "category": "ai-sdr-gtm",
+      "followers": "~2K",
+      "positioning": "Artisan AI, autonomous AI BDR, YC, $35M raised"
+    },
+    {
+      "handle": "awilkinson",
+      "name": "Andrew Wilkinson",
+      "category": "mvp-dev-studio",
+      "followers": "~368K",
+      "positioning": "Tiny / MetaLab, original design-build studio"
+    },
+    {
+      "handle": "volodarik",
+      "name": "Aleksandr Volodarsky",
+      "category": "mvp-dev-studio",
+      "followers": "~67K",
+      "positioning": "Lemon.io, vetted dev marketplace for startups"
+    },
+    {
+      "handle": "johnrushx",
+      "name": "John Rush",
+      "category": "mvp-dev-studio",
+      "followers": "~117K",
+      "positioning": "30 startups, MVP Wizards directory, holdco of AI tools"
+    },
+    {
+      "handle": "dasjoshua",
+      "name": "Joshua Davidson",
+      "category": "mvp-dev-studio",
+      "followers": "~12K",
+      "positioning": "Chop Dawg Studios, 350+ apps shipped"
+    },
+    {
+      "handle": "SergioRocks",
+      "name": "Sergio Pereira",
+      "category": "fractional-cto",
+      "followers": "~45K",
+      "positioning": "fractional CTO, startup teams, salvaging AI MVPs"
+    },
+    {
+      "handle": "michael_rispoli",
+      "name": "Michael Rispoli",
+      "category": "fractional-cto",
+      "followers": "unknown",
+      "positioning": "\"no bullsh*t CTO\", fractional CTO + product dev agency"
+    },
+    {
+      "handle": "AmazingCTO",
+      "name": "Stephan Schmidt",
+      "category": "fractional-cto",
+      "followers": "unknown",
+      "positioning": "CTO coach 40+ yrs, interim/fractional CTO"
+    },
+    {
+      "handle": "rom1trs",
+      "name": "Romain Torres",
+      "category": "d2c-ai-marketing",
+      "followers": "~33K",
+      "positioning": "Arcads, AI UGC video ads for D2C"
+    },
+    {
+      "handle": "foreplayzach",
+      "name": "Zachary Murray",
+      "category": "d2c-ai-marketing",
+      "followers": "~7K",
+      "positioning": "Foreplay, ad creative swipe + AI brief builder"
+    },
+    {
+      "handle": "iamshackelford",
+      "name": "Nick Shackelford",
+      "category": "d2c-ai-marketing",
+      "followers": "~74K",
+      "positioning": "127+ D2C brands, AI ad tooling, Structured Agency"
+    },
+    {
+      "handle": "codyplof",
+      "name": "Cody Plofker",
+      "category": "d2c-ai-marketing",
+      "followers": "~67K",
+      "positioning": "CEO Jones Road Beauty, AI Meta creative strategy"
+    },
+    {
+      "handle": "alxberman",
+      "name": "Alex Berman",
+      "category": "ai-agency-coach",
+      "followers": "~75K",
+      "positioning": "Cold Email King, agency-growth + cold email"
+    },
+    {
+      "handle": "CharlieImperium",
+      "name": "Charlie Morgan",
+      "category": "ai-agency-coach",
+      "followers": "~30K",
+      "positioning": "$40M info, Acquisition OS for agencies/coaches"
+    },
+    {
+      "handle": "JordanPlatten",
+      "name": "Jordan Platten",
+      "category": "ai-agency-coach",
+      "followers": "~6K",
+      "positioning": "Affluent Academy, mentor to 4500+ agency owners"
+    },
+    {
+      "handle": "thebrettway",
+      "name": "Brett Malinowski",
+      "category": "ai-agency-coach",
+      "followers": "~182K",
+      "positioning": "voice AI agency courses, trends/futurist"
+    },
+    {
+      "handle": "ravi_abuvala",
+      "name": "Ravi Abuvala",
+      "category": "ai-agency-coach",
+      "followers": "~1K",
+      "positioning": "Scaling With Systems, eliminate-delegate-automate"
+    },
+    {
+      "handle": "aryanXmahajan",
+      "name": "Aryan Mahajan",
+      "category": "india-ai",
+      "followers": "unknown",
+      "positioning": "INSTIG8 AI / NexForge, AI architect for B2B (your seed)"
+    },
+    {
+      "handle": "VaibhavSisinty",
+      "name": "Vaibhav Sisinty",
+      "category": "india-ai",
+      "followers": "~153K",
+      "positioning": "GrowthSchool, AI community, ex-Uber"
+    },
+    {
+      "handle": "waitin4agi_",
+      "name": "Varun Mayya",
+      "category": "india-ai",
+      "followers": "~312K",
+      "positioning": "Aeos Labs, AI content at scale"
+    },
+    {
+      "handle": "Ishansharma7390",
+      "name": "Ishan Sharma",
+      "category": "india-ai",
+      "followers": "~224K",
+      "positioning": "MarkitUp agency + AI education"
+    },
+    {
+      "handle": "iuditg",
+      "name": "Udit Goenka",
+      "category": "india-ai",
+      "followers": "~60K",
+      "positioning": "TinyCheque, India AI-SaaS venture studio"
+    },
+    {
+      "handle": "Hiteshdotcom",
+      "name": "Hitesh Choudhary",
+      "category": "india-ai",
+      "followers": "~76K",
+      "positioning": "ChaiCode, coding education, AI tools"
+    },
+    {
+      "handle": "theo",
+      "name": "Theo Browne",
+      "category": "ai-coding",
+      "followers": "~243K",
+      "positioning": "T3 stack/chat, Cursor investor, ships products"
+    },
+    {
+      "handle": "leerob",
+      "name": "Lee Robinson",
+      "category": "ai-coding",
+      "followers": "~234K",
+      "positioning": "VP DevEx at Cursor, agent-native dev"
+    },
+    {
+      "handle": "swyx",
+      "name": "Shawn Wang",
+      "category": "ai-coding",
+      "followers": "~121K",
+      "positioning": "AI Engineer, Latent Space, defines \"AI engineer\""
+    },
+    {
+      "handle": "NickADobos",
+      "name": "Nick Dobos",
+      "category": "ai-coding",
+      "followers": "~52K",
+      "positioning": "indie dev, benchmarks Cursor/Claude Code/Bolt"
+    },
+    {
+      "handle": "gregisenberg",
+      "name": "Greg Isenberg",
+      "category": "ai-coding",
+      "followers": "~667K",
+      "positioning": "Late Checkout, AI-native startup ideas + builds (cross-platform seed)"
+    },
+    {
+      "handle": "danmartell",
+      "name": "Dan Martell",
+      "category": "outcome-led-consultant",
+      "followers": "~99K",
+      "positioning": "Buy Back Your Time, AI automations without new hires"
+    },
+    {
+      "handle": "searchbrat",
+      "name": "Kieran Flanagan",
+      "category": "outcome-led-consultant",
+      "followers": "~21K",
+      "positioning": "agentic GTM systems, ex-Zapier CMO"
+    },
+    {
+      "handle": "jakezward",
+      "name": "Jake Ward",
+      "category": "outcome-led-consultant",
+      "followers": "~30K",
+      "positioning": "AI-powered organic growth, $20M client revenue"
+    },
+    {
+      "handle": "coreyhainesco",
+      "name": "Corey Haines",
+      "category": "outcome-led-consultant",
+      "followers": "unknown",
+      "positioning": "AI marketing consultant, ConversionFactory"
+    },
+    {
+      "handle": "EverydayAI_",
+      "name": "Jordan Wilson",
+      "category": "outcome-led-consultant",
+      "followers": "~3K",
+      "positioning": "Everyday AI, enterprise AI consulting + media"
+    }
+  ],
+  "rosterOnly": [
+    {
+      "handle": "n8n_io",
+      "name": "n8n.io",
+      "category": "platform",
+      "reason": "platform account, not a creator"
+    },
+    {
+      "handle": "N8nBuilder",
+      "name": "N8N Builder",
+      "category": "platform",
+      "reason": "community brand account"
+    },
+    {
+      "handle": "AutomateItAI",
+      "name": "AutomateIt",
+      "category": "platform",
+      "reason": "multi-tool brand account"
+    },
+    {
+      "handle": "unifygtm",
+      "name": "Unify",
+      "category": "platform",
+      "reason": "product/company account"
+    },
+    {
+      "handle": "elise_ai",
+      "name": "EliseAI",
+      "category": "platform",
+      "reason": "product/company account"
+    },
+    {
+      "handle": "motionapp_",
+      "name": "Motion",
+      "category": "platform",
+      "reason": "product/company account"
+    },
+    {
+      "handle": "foreplay_co",
+      "name": "Foreplay.co",
+      "category": "platform",
+      "reason": "product/company account"
+    },
+    {
+      "handle": "Creatify_AI",
+      "name": "Creatify AI",
+      "category": "platform",
+      "reason": "product/company account"
+    },
+    {
+      "handle": "metalab",
+      "name": "MetaLab",
+      "category": "dev-studio-brand",
+      "reason": "studio brand account, personal @awilkinson scraped"
+    },
+    {
+      "handle": "thoughtbot",
+      "name": "thoughtbot",
+      "category": "dev-studio-brand",
+      "reason": "studio brand account"
+    },
+    {
+      "handle": "RootstrapInc",
+      "name": "Rootstrap",
+      "category": "dev-studio-brand",
+      "reason": "studio brand account"
+    },
+    {
+      "handle": "nearform",
+      "name": "NearForm",
+      "category": "dev-studio-brand",
+      "reason": "studio brand account"
+    },
+    {
+      "handle": "altar_tech",
+      "name": "Altar.io",
+      "category": "dev-studio-brand",
+      "reason": "MVP studio brand account"
+    },
+    {
+      "handle": "lemoneyeo",
+      "name": "Lemon.io",
+      "category": "dev-studio-brand",
+      "reason": "brand account, personal @volodarik scraped"
+    },
+    {
+      "handle": "HealthcareAIGuy",
+      "name": "Healthcare AI Guy",
+      "category": "news",
+      "reason": "newsletter/news account"
+    },
+    {
+      "handle": "karpathy",
+      "name": "Andrej Karpathy",
+      "category": "mega-context",
+      "reason": "coined \"vibe coding\", context not competitor"
+    },
+    {
+      "handle": "kunalb11",
+      "name": "Kunal Shah",
+      "category": "mega-context",
+      "reason": "CRED founder, India ecosystem context"
+    },
+    {
+      "handle": "ShivdevRao",
+      "name": "Shiv Rao",
+      "category": "vertical-ai-founder",
+      "reason": "Abridge (healthcare AI), enterprise founder"
+    },
+    {
+      "handle": "punitsoni",
+      "name": "Punit Soni",
+      "category": "vertical-ai-founder",
+      "reason": "Suki AI (healthcare), enterprise founder"
+    },
+    {
+      "handle": "minnasong",
+      "name": "Minna Song",
+      "category": "vertical-ai-founder",
+      "reason": "EliseAI, enterprise founder"
+    },
+    {
+      "handle": "winstonweinberg",
+      "name": "Winston Weinberg",
+      "category": "vertical-ai-founder",
+      "reason": "Harvey (legal AI), enterprise founder"
+    },
+    {
+      "handle": "mitch_troy",
+      "name": "Mitchell Troyanovsky",
+      "category": "vertical-ai-founder",
+      "reason": "Basis (accounting AI), enterprise founder"
+    },
+    {
+      "handle": "nickromito",
+      "name": "Nick Romito",
+      "category": "vertical-ai-founder",
+      "reason": "VTS (CRE AI), enterprise founder"
+    }
+  ]
+}

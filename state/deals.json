@@ -1,0 +1,9 @@
+{
+  "deals": [
+    { "id": "dl-northwind", "company": "Northwind Insurance", "offer": "Claims Automation", "value": 13000, "stage": "Proposal", "closeProbability": 64, "owner": "You", "nextStep": "Send benchmarked proposal (pending approval)", "ageDays": 9, "needsHumanApproval": true, "sourceAgent": "sales-coach", "confidence": "medium", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "dl-cascade", "company": "Cascade Claims TPA", "offer": "Claims Automation", "value": 11000, "stage": "Discovery", "closeProbability": 41, "owner": "You", "nextStep": "Discovery call Thu", "ageDays": 4, "needsHumanApproval": false, "sourceAgent": "sales-coach", "confidence": "medium", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "dl-keystone", "company": "Keystone Mutual", "offer": "Claims Automation", "value": 8500, "stage": "Negotiation", "closeProbability": 72, "owner": "You", "nextStep": "Align on milestone scope", "ageDays": 14, "needsHumanApproval": false, "sourceAgent": "sales-coach", "confidence": "high", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "dl-meridian", "company": "Meridian Health Group", "offer": "Document Processing Copilot", "value": 9000, "stage": "Discovery", "closeProbability": 38, "owner": "You", "nextStep": "Pilot scoping", "ageDays": 2, "needsHumanApproval": false, "sourceAgent": "sales-coach", "confidence": "low", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "dl-arcadia", "company": "Arcadia Underwriters", "offer": "Claims Automation", "value": 12000, "stage": "Won", "closeProbability": 100, "owner": "You", "nextStep": "Onboarding (slot consumed)", "ageDays": 21, "needsHumanApproval": false, "sourceAgent": "sales-coach", "confidence": "high", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" }
+  ]
+}

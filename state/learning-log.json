@@ -1,0 +1,8 @@
+{
+  "learning": [
+    { "id": "le-1", "prediction": "Insurance demand ↑27%", "predicted": "+27%", "actual": "+22%", "accuracy": 81, "source": "Job boards", "weightDelta": 6, "sourceAgent": "learning-loop", "confidence": "medium", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "le-2", "prediction": "Voice pricing falls", "predicted": "-40%", "actual": "-38%", "accuracy": 95, "source": "Competitor pricing", "weightDelta": 9, "sourceAgent": "learning-loop", "confidence": "high", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "le-3", "prediction": "Healthcare doc demand ↑14%", "predicted": "+14%", "actual": "+6%", "accuracy": 43, "source": "Crunchbase", "weightDelta": -7, "sourceAgent": "learning-loop", "confidence": "low", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" },
+    { "id": "le-4", "prediction": "Real estate cooling", "predicted": "-12%", "actual": "-15%", "accuracy": 80, "source": "Product Hunt", "weightDelta": 3, "sourceAgent": "learning-loop", "confidence": "medium", "createdAt": "2026-06-14T00:00:00.000Z", "updatedAt": "2026-06-15T00:00:00.000Z" }
+  ]
+}

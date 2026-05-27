@@ -1,0 +1,2765 @@
+[{
+  "type": "post",
+  "id": "7471669887795441664",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_rip-fable-5-this-ai-sdr-booked-a-20b-activity-7471669887795441664-kpZM",
+  "content": "R.I.P. Fable 5.\nThis AI SDR booked a $20B fund in < 4 hours.\nWhat used to take 4 people and 100+ hours...\n\nNow runs fully on autopilot.\n\nMost companies burn $200K/year on SDRs:\n\n→ 10,000 cold emails for a 1% reply\n→ Bought lists going stale in weeks\n→ 0 signal on who's actually ready to buy\n\nThis system flips that.\n\nI built this around one rule: never depend on a single model to run. \nOpus 4.8, GPT 5.5, Mythos, Fable 5 — there will always be a new LLM to hop on. Today the US government proved why. \n\nThe system didn't notice. Results:\n\n→ Reply rate from 1% to 38%\n→ 30 qualified meetings a month, 0 SDRs hired\n→ A $20B hedge fund and a $15B fund booked\n→ $340K in new pipeline last quarter\n\nHow it works:\n\n1️⃣ ICP Intelligence: Perplexity does a month of buyer research in 15 minutes.\n2️⃣ Account Radar: reads 1,000+ companies every morning, keeps only the matches.\n3️⃣ Buying Window: 3 live triggers per account — a raise, a key hire, a launch.\n4️⃣ Buyer Language: lifts your buyer's exact phrases off Reddit, nothing reads like a template.\n5️⃣ Voice Match: drafts a 3-line opener off that signal, in your voice.\n6️⃣ Orchestration: runs the whole pass on whatever model is strongest today. Hands me the 30 to call.\n\nWant the complete build - the prompts, the daily run, the exact setup?\n\n1️⃣ Connect with me\n2️⃣ Comment \"RECON\" below\n(I'll DM you the system once we're connected.)\n\nTaking this down in 48 hours — before it moves behind the client wall.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1781384918164,
+    "date": "2026-06-13T21:08:38.164Z",
+    "postedAgoShort": "1d",
+    "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [],
+  "postVideo": {
+    "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQGRMCmfhy_8gA/videocover-low/B4EZ7C0IvBKwBI-/0/1781384909413?e=1782144000&v=beta&t=xzdYtbY-Ga3Mza9TBHRwKPPrhLxjpZLWvnOwMAlHEoc",
+    "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGRMCmfhy_8gA/mp4-720p-30fp-crf28/B4EZ7C0IvBKwB8-/0/1781384911309?e=1782144000&v=beta&t=siMo2DEPJItuHDMT8JwAwnEM3m5rsXy9eMQJ2Qpl0Zc"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_rip-fable-5-this-ai-sdr-booked-a-20b-activity-7471669887795441664-kpZM?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7471669887795441664",
+  "shareUrn": "urn:li:ugcPost:7471669715468378112",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7471669715468378112",
+  "engagement": {
+    "id": "7471669715468378112",
+    "likes": 82,
+    "comments": 201,
+    "shares": 3,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 78
+      },
+      {
+        "type": "PRAISE",
+        "count": 2
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      },
+      {
+        "type": "INTEREST",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7462933062335569920",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_i-just-built-a-fully-working-ai-voice-agent-activity-7462933062335569920-Cx6s",
+  "content": "I just built a fully working AI voice agent for my company.\n\nIn 5 minutes.\n\nNo code. No sales call. No 6-month enterprise deployment.\n\nJust pasted my website URL and watched it build itself.\n\nI got early access to PolyAI's agent wizard and tested it on our company, Gerra (we build AI + robotics training data infrastructure).\n\nI entered our website. Agent Wizard scraped the entire site, FAQs, product info, company details, and auto-built a voice agent. Then I called it, and it was way more conversational than I expected.\n\n→ Explained what Gerra does and the types of data we provide\n→ Answered technical questions about our multimodal datasets\n→ Offered to book a demo when it didn't have an answer\n→ Pulled up actual time slots and walked me through scheduling\n→ Natural back-and-forth, no robotic pauses\n\n5-minute setup is the obvious part. What's actually interesting is what it turned the website into. A static page became a live voice interface someone could call.\n\nThat is the shift. Not \"\"read our website.\"\"\n\n• Talk to the business.\n• Ask it questions.\n• Get routed.\n• Book the next step.\n\nPolyAI has been running this at enterprise scale for years (Forrester TEI: 391% ROI, $10.3M in agent labor savings). The wizard just made the first version self-serve for any operator with a website.\n\nI recorded the build and the live call. Watch what that actually looks like.\n\nWhat's the first call you'd want your agent to handle?",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1779301896652,
+    "date": "2026-05-20T18:31:36.652Z",
+    "postedAgoShort": "3w",
+    "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [],
+  "postVideo": {
+    "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQEyACQ-SMgUUA/videocover-low/B4DZ5Gp9StHgBI-/0/1779301871073?e=1782144000&v=beta&t=pIXdADsOwaiIvaOCthdaaYT3dI1gl1PDKsLmNjGvxQg",
+    "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEyACQ-SMgUUA/mp4-720p-30fp-crf28/B4DZ5Gp9StHgB8-/0/1779301890368?e=1782144000&v=beta&t=ajKd-KpvQxV8o8bGALeOtZ_qjgrziAwVbEN0yjEG0wM"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_i-just-built-a-fully-working-ai-voice-agent-activity-7462933062335569920-Cx6s?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7462933062335569920",
+  "shareUrn": "urn:li:ugcPost:7462932880659202048",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462932880659202048",
+  "engagement": {
+    "id": "7462932880659202048",
+    "likes": 51,
+    "comments": 7,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 47
+      },
+      {
+        "type": "PRAISE",
+        "count": 2
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7463980124753838080",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_never-use-ai-to-generate-brand-images-again-activity-7463980124753838080-lNdH",
+  "content": "NEVER use AI to generate brand images again.\n\nGPT Images 2.0 just hit the market and has already replaced the $200K/year design retainer\n\nMost companies do not have an image generation problem.\n\nThey have a brand memory problem.\n\nThey can create one clean product shot. But the moment they need 50 assets across ads, landing pages, email, product pages, and social, everything drifts\n\n→ packaging shifts\n→ typography changes\n→ lighting breaks\n→ the customer in the shot changes\n→ every output feels touched by a different team\n\nThat is the part we systemized.\n\nWe built it inside Claude Code so the company context loads before a single image is made:\n\n• buyer profile\n• product positioning\n• visual taste\n• packaging rules\n• typography rules\n• offer angles\n\nThen GPT Images 2.0 creates from that memory instead of starting from a blank prompt.\n\nThat is what the grid above is showing.\n\nNot random AI images. A controlled creative production flow.\n\nSame product. Same customer. Same visual standard. Multiple campaign angles.\n\nI packaged the full setup:\n\n→ Claude Code brand memory schema\n→ GPT Images 2.0 creative workflow\n→ asset variation prompts\n→ consistency review checklist\n→ terminal deployment guide\n\nWant it?\n\nComment \"\"MEMORY\"\" and I’ll send it over.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1779551535786,
+    "date": "2026-05-23T15:52:15.786Z",
+    "postedAgoShort": "3w",
+    "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQEj9pLAXwOJew/feedshare-image-high-res/B4EZ5ViXvaH8AU-/0/1779551534333?e=1782950400&v=beta&t=mfc1Ik98YPBGGbfWewEUjnnd3Q8vEdWQxD0aeLwyWj4",
+      "width": 1200,
+      "height": 1200
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_never-use-ai-to-generate-brand-images-again-activity-7463980124753838080-lNdH?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7463980124753838080",
+  "shareUrn": "urn:li:share:7463980122220478465",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7463980122220478465",
+  "engagement": {
+    "id": "7463980124753838080",
+    "likes": 336,
+    "comments": 1291,
+    "shares": 7,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 313
+      },
+      {
+        "type": "INTEREST",
+        "count": 11
+      },
+      {
+        "type": "EMPATHY",
+        "count": 9
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 2
+      },
+      {
+        "type": "PRAISE",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7467597429735866368",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_this-is-what-runs-my-linkedin-content-not-activity-7467597429735866368-AvGU",
+  "content": "This is what runs my LinkedIn content.\n\nNot ChatGPT in a browser. Not Canva templates. Not a $5K/month agency.\n\nA repo on my laptop with the operating layer of my business inside it. The image in the video is the layer loading before a single word gets drafted.\n\n𝗪𝗵𝗮𝘁 𝘆𝗼𝘂'𝗿𝗲 𝘄𝗮𝘁𝗰𝗵𝗶𝗻𝗴:\nThe memory layer loading on Claude Code. Then a draft coming out.\n\n1/ Sales call transcripts, indexed\n2/ Buyer language extracted from real conversations\n3/ Objection bank, tagged and searchable\n4/ Hook library, logged with engagement data\n5/ Proof bank with screenshots, numbers, named clients\n6/ Voice rules, locked\n\nEvery output starts from this layer. Not from a blank ChatGPT window.\n\n𝗛𝗼𝘄 𝗶𝘁 𝗮𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝘄𝗼𝗿𝗸𝘀:\nI do not type \"\"write me a LinkedIn post.\"\"\n\nI open Claude Code. The repo is already loaded. I name the topic. The system pulls:\n\n• The buyer pain from the indexed call closest to the topic\n• The hook from the logged winners on this angle\n• The proof from the bank that fits the claim\n• The voice from the locked rules\n• The CTA pattern from the posts that converted on this lane\n\nThe draft comes out in my voice, with buyer language I actually heard, with proof I can defend. The whole loop is 45 seconds.\n\n𝗧𝗵𝗲 𝗽𝗮𝗿𝘁 𝗺𝗼𝘀𝘁 𝗽𝗲𝗼𝗽𝗹𝗲 𝗱𝗼 𝗻𝗼𝘁 𝘀𝗲𝗲:\nThe system gets sharper every week because nothing dies in a chat window.\n\n→ Sales call from Monday becomes the post angle for Wednesday\n→ The objection a buyer raised on Tuesday becomes next month's hook\n→ The proof a client surfaced gets bookmarked for the next deck\n\nThe compounding is the moat. A blank ChatGPT prompt cannot do this. A ghostwriter cannot do this. They start at zero every week.\n\nZero paid ads. Zero cold outreach. Zero SDR team.\n\nEvery post on the same memory.\n\nIf you want this installed in your business, DM me \"\"ENGINE.\"\"",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1780413968500,
+    "date": "2026-06-02T15:26:08.500Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [],
+  "postVideo": {
+    "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQEH_cZ1-akdTA/videocover-high/B4EZ6I8KTQHsBQ-/0/1780413940895?e=1782144000&v=beta&t=7k6755hfWVfsnW-mhIVM8MwE2QatBZdsHYmcC5aPfPM",
+    "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEH_cZ1-akdTA/mp4-720p-30fp-crf28/B4EZ6I8KTQHsCA-/0/1780413964210?e=1782144000&v=beta&t=u5nWWYctUraD230jTaLAJqzrjkwEKmbks_ovNJploB0"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_this-is-what-runs-my-linkedin-content-not-activity-7467597429735866368-AvGU?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7467597429735866368",
+  "shareUrn": "urn:li:ugcPost:7467596392832585728",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7467596392832585728",
+  "engagement": {
+    "id": "7467596392832585728",
+    "likes": 85,
+    "comments": 56,
+    "shares": 3,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 81
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      },
+      {
+        "type": "PRAISE",
+        "count": 1
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 1
+      },
+      {
+        "type": "INTEREST",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7466549158938812416",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_opus-48-just-turned-claude-code-into-a-200k-activity-7466549158938812416-Etyu",
+  "content": "Opus 4.8 just turned Claude Code into a $200K content team.\n\nWhat took 5 people and 40 hours now takes one Claude Code session.\n\nMost founders still run AI like this:\n\n\"Write me a post.\"\n\"Rewrite the hook.\"\n\"Make it sound better.\"\n\nThat is not a system. It dies after 5 posts. The voice drifts and nothing turns into pipeline.\n\nThe problem was never writing quality. The model forgets your business the second you close the chat.\n\nSo I fixed the memory and ran the agents in parallel. Ideation, draft, review, all in one session.\n\nThis is the same infrastructure we engineer for Fortune 500 firms, pointed at my own content:\n\n→ 30M+ views\n→ 90K collective followers\n→ 30 AI agents running in parallel\n→ zero ghostwriters, zero burnout\n\nMost LinkedIn \"experts\" sell follower growth. I built revenue infrastructure that generates attention as a byproduct. I optimize for pipeline, not vanity metrics.\n\nBefore any agent writes a word, it loads your voice, your buyer's exact words from real sales calls, and the hooks that already pulled. Then one drafts, one audits every line, one mines buyer language for your next 10 angles.\n\nThis isn't theory from someone teaching what they don't run. It's my actual system, live right now.\n\nI packaged the full build into one guide:\n\n→ the 5 parallel workflows, full prompts and operating rules\n→ the memory templates that lock your voice and ICP before any agent fires\n→ the exact setup I run every day\n\nComment \"OPUS\" + Like and I'll send it over.\n\n♻️ Repost to help founders in your network generate more leads from LinkedIn.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1780164041266,
+    "date": "2026-05-30T18:00:41.266Z",
+    "postedAgoShort": "2w",
+    "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQFveWgcvgueXg/feedshare-image-high-res/B4EZ56C5SiKAAU-/0/1780164040132?e=1782950400&v=beta&t=0lyzOuOsi4F3zs5u_AgIz-X_oxjKcVI7_b1qR7Qto9Y",
+      "width": 1600,
+      "height": 900
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_opus-48-just-turned-claude-code-into-a-200k-activity-7466549158938812416-Etyu?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7466549158938812416",
+  "shareUrn": "urn:li:share:7466549155956498432",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7466549155956498432",
+  "engagement": {
+    "id": "7466549158938812416",
+    "likes": 122,
+    "comments": 272,
+    "shares": 2,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 114
+      },
+      {
+        "type": "EMPATHY",
+        "count": 3
+      },
+      {
+        "type": "INTEREST",
+        "count": 3
+      },
+      {
+        "type": "PRAISE",
+        "count": 2
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7464484029518610432",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_your-post-goes-viral-you-still-wake-up-activity-7464484029518610432-uQLi",
+  "content": "Your post goes viral.\n\nYou still wake up to 0 booked calls.\n\nMost companies treat LinkedIn like a posting channel. Post more, chase higher engagement, push another free resource.\n\nAnd wonder why the account looks active but the pipeline hasn't moved.\n\nHad a client recently. Established business. Agency-run content. They rode a viral AI trend and turned it into a giveaway.\n\n2,000+ comments.\n0 serious calls.\n0 revenue.\n\nThe hook worked. But the rest of his profile made him look like another AI tips guy.\n\nThe free resource was something anyone with ChatGPT open could build in 20 minutes. So the people who downloaded it were curious, not qualified.\n\nNothing on his profile spoke to his actual buyer. No pain points. None of the internal conversation his buyer runs through at 7am before deciding who to trust with the problem.\n\nAnd no proof he was the only one who could solve it.\n\nThis is what I look at first when someone says \"LinkedIn isn't converting.\" Not the content. The system underneath it.\n\nA content calendar asks, \"What should we post this week?\"\n\nA revenue system asks, \"What does the buyer need to believe before they trust us with the problem?\"\n\nThen it builds those beliefs into the profile, the proof, and the path from post to conversation.\n\nWe fixed the positioning layer on three accounts this quarter. Same posting frequency. The inbound went from content consumers to enterprise buyers booking calls.\n\nThe post is just the entry point.\n\nIf the profile, the proof, and the path aren't built, the reach converts to nothing.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1779671676044,
+    "date": "2026-05-25T01:14:36.044Z",
+    "postedAgoShort": "3w",
+    "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQFT0JPsdmz2rQ/feedshare-shrink_1280/B4EZ5csquaIIAM-/0/1779671674355?e=1782950400&v=beta&t=tmBUmZzZu8sBotqv1INpRBU0rtp_0dqeVk6QE5xK5HY",
+      "width": 958,
+      "height": 1282
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_your-post-goes-viral-you-still-wake-up-activity-7464484029518610432-uQLi?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7464484029518610432",
+  "shareUrn": "urn:li:share:7464484026393853952",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7464484026393853952",
+  "engagement": {
+    "id": "7464484029518610432",
+    "likes": 41,
+    "comments": 2,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 40
+      },
+      {
+        "type": "PRAISE",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7462472205478645760",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_this-is-what-ai-infrastracture-looks-like-activity-7462472205478645760--7v5",
+  "content": "This is what AI Infrastracture looks like inside my company.\n\nNew AI capabilities do not become tools we test.\n\nThey become functions inside the business.\n\nThe 12-second ad creatives generated might seem impressive. \n\nBut, the part I care about is upstream of the output.\n\nBefore anything gets made, the system already has the context:\n\n• the deck\n• the buyer context\n• the proof\n• the brand taste\n• the reason the asset exists\n\nThat is the difference between testing a model and operating a business through AI.\n\nOn screen, you see Airtable, a CLI, agents, and the Seedance API.\n\nBut the real system is the layer behind it:\n\n→ Sales calls become memory.\n→ Proposals become context.\n→ Decks become source material.\n→ Finished work becomes new distribution.\n\nSo when we take a Q2 board brief, DD report, or pitch deck and turn it into creative, the model is not starting from a blank prompt.\n\nIt is working from the same operating layer we use to sell, package, review, and ship the business internally.\n\nSeedance is just the API layer.\n\nThe asset is only useful because the company memory behind it is useful.\n\nThis is how our business operates internally.\n \nA company memory layer that turns finished work into the next thing we can sell, explain, or distribute.\n\nI’m linking the setup doc in the comments if you want to test the same build with a CLI, Airtable CMS, and Seedance API.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1779192019815,
+    "date": "2026-05-19T12:00:19.815Z",
+    "postedAgoShort": "3w",
+    "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [],
+  "postVideo": {
+    "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQGH7YUHIjtgHg/videocover-low/B4EZ4_yW_UJABQ-/0/1779186633907?e=1782144000&v=beta&t=I-PihJlRlaEDRq1hjCuAuoRPerY-Pj1S3Wdwx6ysKWw",
+    "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGH7YUHIjtgHg/mp4-720p-30fp-crf28/B4EZ4_yW_UJACE-/0/1779186652113?e=1782144000&v=beta&t=VSvL8yR7WsbjbEookSYqyUa9jBLljZPdvwXyqWTZDR4"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_this-is-what-ai-infrastracture-looks-like-activity-7462472205478645760--7v5?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7462472205478645760",
+  "shareUrn": "urn:li:ugcPost:7462448649390714880",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462448649390714880",
+  "engagement": {
+    "id": "7462448649390714880",
+    "likes": 57,
+    "comments": 6,
+    "shares": 3,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 52
+      },
+      {
+        "type": "INTEREST",
+        "count": 3
+      },
+      {
+        "type": "EMPATHY",
+        "count": 2
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7469519937242566656",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_i-replaced-a-14500month-content-team-with-activity-7469519937242566656-X6Zr",
+  "content": "I replaced a $14,500/month content team with 6 Claude skills.\n\n→ 48K followers. 500+ booked calls. $387K in attributed revenue.\n\nMost founders hire four people to keep content moving.\n\nWriter. Strategist. Researcher. Scheduler.\n\nThe posts that book calls? Never the ones you'd predict.\n\nSo I built the guessing out.\n\nI'm calling it 𝗧𝗵𝗲 𝗟𝗶𝗻𝗸𝗲𝗱𝗜𝗻 𝗖𝗼𝗻𝘁𝗲𝗻𝘁 𝗢𝗦.\n\nHere's what each skill does:\n\n1️⃣ 𝗕𝗿𝗮𝗻𝗱 𝗠𝗲𝗺𝗼𝗿𝘆: your voice, proof, and exact buyer in one file. Every skill runs off it, so nothing generic ships.\n\n2️⃣ 𝗥𝗲𝗱𝗱𝗶𝘁 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲: mines your ICP's subreddits for the exact phrases they use to describe the problem. Every post starts from real words, not a blank page.\n\n3️⃣ 𝗟𝗶𝗻𝗸𝗲𝗱𝗜𝗻 𝗩𝗶𝗿𝗮𝗹 𝗦𝗶𝗴𝗻𝗮𝗹: the hooks already stopping the scroll in your niche, last 30 days, ranked by real engagement, not reach.\n\n4️⃣ 𝗙𝗼𝘂𝗿 𝗖𝗮𝗹𝗶𝗯𝗿𝗮𝘁𝗲𝗱 𝗪𝗿𝗶𝘁𝗲𝗿𝘀: thought leadership, lead magnet, story, value. One per stage of the buyer journey.\n\n5️⃣ 𝗩𝗼𝗶𝗰𝗲 𝗙𝗶𝗿𝗲𝘄𝗮𝗹𝗹: 7-dimension QA that scores and rewrites every draft before it ships under your name.\n\n6️⃣ 𝗙𝗶𝗻𝗶𝘀𝗵𝗲𝗱 𝗕𝗼𝗮𝗿𝗱: every post handed over with its visual and first comment, ready to approve. 1 topic in. A month out.\n\nThis is the exact system I run my business on.\n\nAnd for the first time, I'm giving it away.\n\nWant the complete 6-skill build?\n\n1️⃣ Connect with me\n2️⃣ Comment \"𝗢𝗦\" below + repost\n\n(I'll DM you the full system once we're connected)\n\nTaking this down in 48 hours, before it moves behind the client wall.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1780872330008,
+    "date": "2026-06-07T22:45:30.008Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [],
+  "postVideo": {
+    "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQGHpNT8EOwcpw/videocover-high/B4EZ6kQxVhI0BM-/0/1780872322081?e=1782144000&v=beta&t=abSUBYRRtEhpUnonCsvSyxrWAUptfAWnmwIFRB2v5RM",
+    "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGHpNT8EOwcpw/mp4-720p-30fp-crf28/B4EZ6kQxVhI0B8-/0/1780872323752?e=1782144000&v=beta&t=EYfTabTEKb1CfqTJ4uvTrpiFqFUvVy5kgxHZjiL5LXQ"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_i-replaced-a-14500month-content-team-with-activity-7469519937242566656-X6Zr?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7469519937242566656",
+  "shareUrn": "urn:li:ugcPost:7469519897467842560",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7469519897467842560",
+  "engagement": {
+    "id": "7469519897467842560",
+    "likes": 112,
+    "comments": 314,
+    "shares": 12,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 109
+      },
+      {
+        "type": "INTEREST",
+        "count": 2
+      },
+      {
+        "type": "PRAISE",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7465371410295685120",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_after-13000-hours-of-testing-i-built-the-activity-7465371410295685120-_REb",
+  "content": "After 13,000+ hours of testing, I built the LinkedIn Revenue Infrastructure.\n\nThe exact system behind 70K+ leads, 30M+ views, and a $140K/month business.\n\nI started using LinkedIn because the business needed distribution. Then it became the front door of the company.\n\nThe posts were the surface. The money came from the layer around them:\n\n→ Profile architecture\n→ Proof a buyer understands fast\n→ Buyer-intent assets\n→ Comments that open private qualification\n→ DMs that move without sounding like a pitch\n→ Follow-up memory that keeps warm leads alive\n\nMost people try to fix the post. But the post is rarely the whole problem.\n\nThe leaks happen after attention shows up:\n\n→ Profile views with no next step\n→ Comments with no DM path\n→ Warm replies with no follow-up\n→ Downloads with no qualification\n\nSo I documented the full system. Inside the LinkedIn Revenue Infrastructure:\n\n1. Profile Architecture Map: turn your profile from a resume into a trust path.\n2. Proof-Led Content Lanes: post types that create trust, proof, and buyer intent.\n3. Buyer-Intent Asset Architecture: lead magnets that feel expensive and create intent before the DM.\n4. Public Signal to Private Qualification: the path from comment to real sales conversation.\n5. Buyer Signal Scoring: know which views, comments, replies, and saves are worth acting on.\n6. Follow-Up Memory: stay present with warm leads without sounding scripted.\n\nThis is not a content calendar. It is the revenue layer around the content.\n\nThe doc gives you the operating map. The walkthrough shows how the handoffs connect.\n\nWant it?\n\nComment \"CLIENTS\" + Repost and I'll send it over.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1779883244108,
+    "date": "2026-05-27T12:00:44.108Z",
+    "postedAgoShort": "2w",
+    "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [],
+  "postVideo": {
+    "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQH-IZBS3H_1sw/videocover-high/B4EZ5pTs5QIwBM-/0/1779883234173?e=1782144000&v=beta&t=rQNPqAe62vkZx37qx3KYvOmdfAdAUcm9-JvHDq5-vb8",
+    "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E05AQH-IZBS3H_1sw/mp4-720p-30fp-crf28/B4EZ5pTs5QIwB8-/0/1779883234759?e=1782144000&v=beta&t=sHiDvDLm9Q5kg2tdwOTt2LveQVUIKDQhJRcgQBQMbZ8"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_after-13000-hours-of-testing-i-built-the-activity-7465371410295685120-_REb?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7465371410295685120",
+  "shareUrn": "urn:li:ugcPost:7465371363906875392",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7465371363906875392",
+  "engagement": {
+    "id": "7465371363906875392",
+    "likes": 58,
+    "comments": 186,
+    "shares": 5,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 58
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7462189243352793088",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryanxmahajan_ive-been-on-countless-calls-with-execs-at-activity-7462189243352793088-SMfa",
+  "content": "I've been on countless calls with execs at billion-dollar companies double my age.\n\nAnd honestly, it's forced me to grow up and mature really quick.\n\nAt 22, speaking to people who have spent more time in business than you've spent alive, you don't get the luxury of slowly figuring out how to carry yourself.\n\nYou learn while the call is happening.\n\nThe clearest example was late last year.\n\nI was sitting in my apartment on a call with ten senior people on the other side. Managing partners, directors, people who had seen entire business cycles before I had properly entered the industry.\n\nIt was a major enterprise delivery, and I knew parts of it were not where they needed to be yet.\n\nThat is a very specific type of pressure. Not loud, not cinematic, just the quiet realization that if the work does not land, it is your name attached to it.\n\nI remember getting off that call and knowing I could not wait for someone more senior to translate the moment for me.\n\nI had already been moving solo for almost two years by then. After a while, you learn how to fend for yourself without making it some dramatic story.\n\nI pulled back the parts that were not working, took back what I had to own, made the calls I needed to make with the team, and got it shipped.\n\nAfter that stretch, I was not managing the same way.\n\nThe way I communicate changed. The way I carry myself on calls changed. The way I manage people changed. Even the way I think about my health changed, because you realize your body is part of the business when the business runs through your judgment.\n\nThe more I think about it, Dubai was the same pattern in a more chaotic form. The first chatbot was another version. Different chapter, same thing: the work put me in situations before I had time to slowly become the person they required.\n\nI don't think maturity has come from age for me.\n\nIt has come from doing work where real people are depending on your judgment before you feel fully ready.\n\nThat's the part I keep coming back to.\n\nThe rooms did not make me feel older.\n\nThey just made staying the same impossible.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "universalName": null,
+    "publicIdentifier": "aryanxmahajan",
+    "type": "profile",
+    "name": "Aryan Mahajan",
+    "linkedinUrl": "https://www.linkedin.com/in/aryanxmahajan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADBScHIBHlVagjs1Am31hkpMUUmaeifoWKw",
+    "info": "AI Architect for B2B & Capital-Intensive Firms | Fortune 500 Growth & Capital Efficiency",
+    "website": "https://cal.link/aryan-call",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D4D03AQFdLwaxgRv14w/profile-displayphoto-crop_800_800/B4DZ1.wyGaKsAI-/0/1775948212145?e=1782950400&v=beta&t=Gibjo-bFytCdmBIil9xrVTrQZYORdjGDQrTzJseSRUg",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "810709106"
+  },
+  "postedAt": {
+    "timestamp": 1779124556387,
+    "date": "2026-05-18T17:15:56.387Z",
+    "postedAgoShort": "3w",
+    "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQEg1P7VtH7mow/feedshare-shrink_1280/B4EZ48FkdiKUAM-/0/1779124554132?e=1782950400&v=beta&t=wxrQPtmQeHJGuelhhmcTvARzsUeO7BOGMqSGfwvCKxE",
+      "width": 998,
+      "height": 1170
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryanxmahajan_ive-been-on-countless-calls-with-execs-at-activity-7462189243352793088-SMfa?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7462189243352793088",
+  "shareUrn": "urn:li:share:7462189238462218243",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7462189238462218243",
+  "engagement": {
+    "id": "7462189243352793088",
+    "likes": 57,
+    "comments": 1,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 52
+      },
+      {
+        "type": "EMPATHY",
+        "count": 3
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 2
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryanmahajaninstig8/",
+    "sessionId": "6d02c385-043f-4b4a-ac22-ae10bce71adf"
+  }
+},
+{
+  "type": "post",
+  "id": "7472223360769253378",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_hausofintelligence-indiaai-activity-7471207185704824832-Tci4",
+  "content": "I started a paid AI community because I was tired of watching smart people fail with AI. \n\nNot because they didn't know enough. \n\nBecause they couldn't execute. \n\nHere's what I learned about the difference between knowing AI and building with it.\n\nI started Haus of Intelligence for one reason.\n\nAfter 100+ conversations with founders and operators, every single one had the same problem: They knew what AI could do. They had no idea how to make it work inside a real business.\n\nThis isn't an information gap. \n\nEveryone has access to AI information; the internet is full of it. \n\nThis is an execution gap. And it's the most expensive gap in business right now.\n\nHere's what I kept seeing:\n\nFounders who'd watched 40 hours of AI tutorials but still hadn't changed a single operational workflow.\n\nOperators who'd signed up for 5 different AI tools but were still doing the same manual tasks.\n\nSmart people who understood AI conceptually but remained completely stuck on what to actually build.\n\nThe gap isn't knowledge. The gap is systems thinking.\n\nKnowing that AI agents exist is not the same as designing a 3-agent architecture for your D2C brand. \n\nKnowing about LLMs is not the same as building a pipeline that connects your Shopify store to your CRM and your WhatsApp API so everything runs without you.\n\nMost AI communities are built around content consumption tutorials, tool roundups, and news drops.\n\n All information. Zero systems.\n\nHaus of Intelligence was built for one kind of person: Not the person who wants to know more about AI, but the person who wants to build faster with it.\n\nThe word \"operator\" matters more than people realize.\n\n\"I use AI tools\" and \"I build AI systems\" have completely different positioning. One makes you a better user. \n\nThe other makes you irreplaceable. \n\nAn operator doesn't just use AI; an operator designs systems where AI does the work without needing a human to trigger every step.\n\nThat's the shift Haus of Intelligence is built around.\n\nIndia has 16% of global AI talent.\n\n We produce world-class engineers at OpenAI, DeepMind, and Anthropic. \n\nBut we haven't had a community dedicated to Indian operators building AI systems for Indian markets.\n\nNot until now.\n\nIf you're building with AI in India, this is your community.\n\nJoin the Haus of Intelligence link in bio. 🔗\n\nThis is where operators build.\n\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n\n#HausOfIntelligence #IndiaAI",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1781516876404,
+    "date": "2026-06-15T09:47:56.404Z",
+    "postedAgoShort": "3d",
+    "postedAgoText": "3 days ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQE-TAVMphaaZg/feedshare-shrink_1280/B56Z661PttHEAM-/0/1781250982335?e=1782950400&v=beta&t=MjgPBDvnosukY8pI8_WWVdw8NE27RDiL1eMolJT0ZE8",
+      "width": 1280,
+      "height": 1707
+    }
+  ],
+  "repostedBy": {
+    "name": "Aryaman Upmanyu",
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "universalName": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw"
+  },
+  "repostedAt": {
+    "timestamp": 1781516876404,
+    "date": "2026-06-15T09:47:56.404Z"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_hausofintelligence-indiaai-activity-7471207185704824832-Tci4?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "image": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7472223360769253378?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7472223360769253378%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=OWuEjnXYWqtWOm2gyx9Kqw%3D%3D",
+    "imageLink": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "text": "Aryaman Upmanyu reposted this"
+  },
+  "entityId": "7472223360769253378",
+  "shareUrn": "urn:li:share:7471108123886256128",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7471108123886256128",
+  "engagement": {
+    "id": "7471207185704824832",
+    "likes": 21,
+    "comments": 2,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 18
+      },
+      {
+        "type": "EMPATHY",
+        "count": 2
+      },
+      {
+        "type": "INTEREST",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7472294376476422144",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-aiinfrastructure-activity-7472294376476422144-Q1Ie",
+  "content": "Most Indian founders have no idea what their AI deployment costs at 10x current volume.\n\nThat is not a knowledge gap.\n\nThat is a business risk sitting inside every AI deployment running in production right now.\n\nI'll be honest.\n\nSix months ago I would not have flagged this as urgent.\n\nThis week I cannot stop thinking about it.\n\nUber, one of the most sophisticated engineering organisations in the world, burned through its entire 2026 AI budget by April.\n\nNot through mismanagement.\n\nThrough engineers using Claude Code exactly as it was designed autonomously, continuously, at full capability.\n\n$500 to $2,000 per developer per month.\n\nAnnual budget gone in four months.\n\nThe same week this became public, two AI companies filed for IPO simultaneously.\n\nAnthropic on June 1. OpenAI on June 8.\n\nBoth of them will answer to public market shareholders within 12 months.\n\nThe pricing designed to capture market share during the private company era will be redesigned to generate returns during the public company era.\n\nAnd DeepSeek is running comparable models at $0.14 per million tokens building the case to every CFO in the world that frontier model pricing from Western labs is a premium, not a requirement.\n\nHere is the three-step cost architecture audit every operator should run this week:\n\nStep 1: Calculate actual token cost at 10x current volume. → Real number. Real margin. Today. \n\n✔ If it breaks the architecture changes now, not after scale proves it\nStep 2: Map every workflow to the minimum viable model tier. → Not every task needs GPT-5.5 → Most D2C automation runs fine on a fraction of that cost \n\n✔ Task-to-tier matching cuts costs 60-80% without touching quality\nStep 3: Build before the IPO pricing restructuring arrives. → Private company pricing = designed for adoption → Public company pricing = designed for shareholder returns → The deployment built on swappable model layers survives both eras. \n\n✔ The model is a variable. The architecture is the moat.\nThe Uber story is not a cautionary tale about one company.\nIt is the preview of what happens when deployment volume meets IPO-era pricing inside every Indian D2C brand that scaled AI without running the cost architecture first.\n\nRun it now.\n\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n#agenticAI #AIInfrastructure",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1781533807868,
+    "date": "2026-06-15T14:30:07.868Z",
+    "postedAgoShort": "1h",
+    "postedAgoText": "1 hour ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQGfZAkt2jraog/feedshare-shrink_1280/B56Z7LPTZZHUAM-/0/1781526247348?e=1782950400&v=beta&t=u4ATWXFbnkUIGob_f5BDMIYMflhfrJzpaqSizCxtmiw",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-aiinfrastructure-activity-7472294376476422144-Q1Ie?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7472294376476422144",
+  "shareUrn": "urn:li:share:7472262670407057408",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7472262670407057408",
+  "engagement": {
+    "id": "7472294376476422144",
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "reactions": []
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7470482431700008960",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_indiaai-d2cindia-activity-7470482431700008960-_Zjl",
+  "content": "In 18 months, every serious D2C brand in India will have an AI ops layer. \nOr they won't compete. 👇\n\nThis isn't a prediction anymore. It's already starting.\n\nThis week, Apollo and Blackstone finalized a $35 billion deal.\n\nNot for a new model. Not for a new AI tool.\n\nIt was for compute infrastructure. Google TPUs. Leased to Anthropic. All to run agents at scale.\n\nThe smartest institutional money on the planet $35 billion just bet on AI infrastructure, not AI products.\n\nRead that again.\n\nHere's what operators see when they look at this:\n\nThe AI model war is loud. It's also a distraction.\n\nThe real battle, the one that compounds, is happening one layer below.\n\nWho controls the orchestration infrastructure?\n\nWho owns the data pipelines?\n\nWho builds the agent architecture that runs businesses autonomously?\n\nThat's where the next decade's winners are being determined. And in India's ₹4.5 lakh crore D2C market? That layer barely exists.\n\nHere's the math nobody wants to run: A brand running on AI infrastructure operates with 30–40% lower operational overhead.\n\nWhen your competitor does this and you don't, the gap shows up in their ad budget first. Then in their price flexibility. \n\nThen in their speed to launch new SKUs. \n\nThen in their ability to offer what you can't.\n\n\nYou don't lose suddenly. \n\nYou lose slowly. \nThen all at once.\n\nThe brands that aren't thinking about AI infrastructure yet will say this in 2027: \"We should have started earlier.\" They always do.\n\nIndia's D2C market has 6 months, maybe 12, where this is still an early-mover advantage. After that, it becomes the cost of staying competitive.\n\nThe window is open. Not for long.\n\nComment INFRA I'll send the D2C AI readiness checklist.\n\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n#IndiaAI #D2CIndia",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1781101806569,
+    "date": "2026-06-10T14:30:06.569Z",
+    "postedAgoShort": "5d",
+    "postedAgoText": "5 days ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQGFRPKr_qT-RQ/feedshare-shrink_1280/B56Z6wwsv7GoAM-/0/1781082017270?e=1782950400&v=beta&t=PFi5ih8mAAZfLw6ah0oznlk7ieZ3COCT8o-oZXzH_Mc",
+      "width": 1170,
+      "height": 2058
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_indiaai-d2cindia-activity-7470482431700008960-_Zjl?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7470482431700008960",
+  "shareUrn": "urn:li:share:7470399435047493632",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7470399435047493632",
+  "engagement": {
+    "id": "7470482431700008960",
+    "likes": 21,
+    "comments": 10,
+    "shares": 4,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 14
+      },
+      {
+        "type": "INTEREST",
+        "count": 3
+      },
+      {
+        "type": "EMPATHY",
+        "count": 2
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 2
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7471099435687628800",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_indiaai-d2cindia-activity-7470482431700008960-_Zjl",
+  "content": "In 18 months, every serious D2C brand in India will have an AI ops layer. \nOr they won't compete. 👇\n\nThis isn't a prediction anymore. It's already starting.\n\nThis week, Apollo and Blackstone finalized a $35 billion deal.\n\nNot for a new model. Not for a new AI tool.\n\nIt was for compute infrastructure. Google TPUs. Leased to Anthropic. All to run agents at scale.\n\nThe smartest institutional money on the planet $35 billion just bet on AI infrastructure, not AI products.\n\nRead that again.\n\nHere's what operators see when they look at this:\n\nThe AI model war is loud. It's also a distraction.\n\nThe real battle, the one that compounds, is happening one layer below.\n\nWho controls the orchestration infrastructure?\n\nWho owns the data pipelines?\n\nWho builds the agent architecture that runs businesses autonomously?\n\nThat's where the next decade's winners are being determined. And in India's ₹4.5 lakh crore D2C market? That layer barely exists.\n\nHere's the math nobody wants to run: A brand running on AI infrastructure operates with 30–40% lower operational overhead.\n\nWhen your competitor does this and you don't, the gap shows up in their ad budget first. Then in their price flexibility. \n\nThen in their speed to launch new SKUs. \n\nThen in their ability to offer what you can't.\n\n\nYou don't lose suddenly. \n\nYou lose slowly. \nThen all at once.\n\nThe brands that aren't thinking about AI infrastructure yet will say this in 2027: \"We should have started earlier.\" They always do.\n\nIndia's D2C market has 6 months, maybe 12, where this is still an early-mover advantage. After that, it becomes the cost of staying competitive.\n\nThe window is open. Not for long.\n\nComment INFRA I'll send the D2C AI readiness checklist.\n\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n#IndiaAI #D2CIndia",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1781248911783,
+    "date": "2026-06-12T07:21:51.783Z",
+    "postedAgoShort": "5d",
+    "postedAgoText": "5 days ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQGFRPKr_qT-RQ/feedshare-shrink_1280/B56Z6wwsv7GoAM-/0/1781082017270?e=1782950400&v=beta&t=PFi5ih8mAAZfLw6ah0oznlk7ieZ3COCT8o-oZXzH_Mc",
+      "width": 1170,
+      "height": 2058
+    }
+  ],
+  "repostedBy": {
+    "name": "Aryaman Upmanyu",
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "universalName": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw"
+  },
+  "repostedAt": {
+    "timestamp": 1781248911783,
+    "date": "2026-06-12T07:21:51.783Z"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_indiaai-d2cindia-activity-7470482431700008960-_Zjl?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "image": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7471099435687628800?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7471099435687628800%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=T1JePO6bMA8PQzW4Qdq%2FjQ%3D%3D",
+    "imageLink": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "text": "Aryaman Upmanyu reposted this"
+  },
+  "entityId": "7471099435687628800",
+  "shareUrn": "urn:li:share:7470399435047493632",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7470399435047493632",
+  "engagement": {
+    "id": "7470482431700008960",
+    "likes": 21,
+    "comments": 10,
+    "shares": 4,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 14
+      },
+      {
+        "type": "INTEREST",
+        "count": 3
+      },
+      {
+        "type": "EMPATHY",
+        "count": 2
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 2
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7471207185704824832",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_hausofintelligence-indiaai-activity-7471207185704824832-Tci4",
+  "content": "I started a paid AI community because I was tired of watching smart people fail with AI. \n\nNot because they didn't know enough. \n\nBecause they couldn't execute. \n\nHere's what I learned about the difference between knowing AI and building with it.\n\nI started Haus of Intelligence for one reason.\n\nAfter 100+ conversations with founders and operators, every single one had the same problem: They knew what AI could do. They had no idea how to make it work inside a real business.\n\nThis isn't an information gap. \n\nEveryone has access to AI information; the internet is full of it. \n\nThis is an execution gap. And it's the most expensive gap in business right now.\n\nHere's what I kept seeing:\n\nFounders who'd watched 40 hours of AI tutorials but still hadn't changed a single operational workflow.\n\nOperators who'd signed up for 5 different AI tools but were still doing the same manual tasks.\n\nSmart people who understood AI conceptually but remained completely stuck on what to actually build.\n\nThe gap isn't knowledge. The gap is systems thinking.\n\nKnowing that AI agents exist is not the same as designing a 3-agent architecture for your D2C brand. \n\nKnowing about LLMs is not the same as building a pipeline that connects your Shopify store to your CRM and your WhatsApp API so everything runs without you.\n\nMost AI communities are built around content consumption tutorials, tool roundups, and news drops.\n\n All information. Zero systems.\n\nHaus of Intelligence was built for one kind of person: Not the person who wants to know more about AI, but the person who wants to build faster with it.\n\nThe word \"operator\" matters more than people realize.\n\n\"I use AI tools\" and \"I build AI systems\" have completely different positioning. One makes you a better user. \n\nThe other makes you irreplaceable. \n\nAn operator doesn't just use AI; an operator designs systems where AI does the work without needing a human to trigger every step.\n\nThat's the shift Haus of Intelligence is built around.\n\nIndia has 16% of global AI talent.\n\n We produce world-class engineers at OpenAI, DeepMind, and Anthropic. \n\nBut we haven't had a community dedicated to Indian operators building AI systems for Indian markets.\n\nNot until now.\n\nIf you're building with AI in India, this is your community.\n\nJoin the Haus of Intelligence link in bio. 🔗\n\nThis is where operators build.\n\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n\n#HausOfIntelligence #IndiaAI",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1781274601389,
+    "date": "2026-06-12T14:30:01.389Z",
+    "postedAgoShort": "3d",
+    "postedAgoText": "3 days ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQE-TAVMphaaZg/feedshare-shrink_1280/B56Z661PttHEAM-/0/1781250982335?e=1782950400&v=beta&t=MjgPBDvnosukY8pI8_WWVdw8NE27RDiL1eMolJT0ZE8",
+      "width": 1280,
+      "height": 1707
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_hausofintelligence-indiaai-activity-7471207185704824832-Tci4?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7471207185704824832",
+  "shareUrn": "urn:li:share:7471108123886256128",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7471108123886256128",
+  "engagement": {
+    "id": "7471207185704824832",
+    "likes": 21,
+    "comments": 2,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 18
+      },
+      {
+        "type": "EMPATHY",
+        "count": 2
+      },
+      {
+        "type": "INTEREST",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7468891335379300352",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-aiinfrastructure-activity-7468670493894549504-vQ5D",
+  "content": "I need to say something that is going to make a lot of AI builders deeply\nuncomfortable.\n\nEverything you are charging for right now .\n\nEvery workflow you are automating. ️\n\nEvery client you are pitching.\n\nMeta just built a free version of it.\n\nAnd the scary part is not that Meta built it.\n\nThe scary part is how many people reading this are still building the version Meta\njust replaced.\n\nMeta Business Agent launched June 3.\n\nPlatform-native AI agents across Instagram, Messenger, and WhatsApp.\nOne billion users connect with business accounts daily.\n\nOne million businesses are already piloting before the launch.\n\nShopify, Zendesk, and Shopee integrations confirmed. Commerce completion,\nlead qualification, and support resolution all inside the native app.\n\nFree today.\n\nPaid subscription model incoming.\n\nMicrosoft launched the same week.\n\nMicrosoft Scout is a persistent AI autopilot running 24/7 across Teams, Outlook,\nand SharePoint.\n\nAlways on.\n\nLearning continuously.\n\nActing without being prompted.\n\nTwo of the largest technology companies in the world validated agentic AI\ninfrastructure in the same week.\n\nBoth of them commoditised the shallow version of what Indian AI builders are\nselling.\n\nHere is the structural prediction I am making for the next 18 months.\nThe AI market in India will not shrink because Meta and Microsoft entered it.\nIt will bifurcate.\n\nThe operators who built deep proprietary data, trained personalisation models,\nworkflow infrastructure that took 18 months to build and cannot be replicated by a free platform feature will have the most defensible businesses in the market.\n\nThe builders who charge for surface automation FAQ bots, basic scripts,\ntemplated chat flows will be replaced by a free default before the year ends.\nThis is not a threat to the right kind of AI business.\n\nIt is the moment the market finally separates the infrastructure layer from the\nautomation layer permanently.\n\nBuild infrastructure.\n\nEverything else is a feature someone else will ship for free.\n\n(Written by me. Refined by Sonnet 4.6)\n\n#agenticAI #AIInfrastructure",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1780722459645,
+    "date": "2026-06-06T05:07:39.645Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQEiBZJF5MbirA/feedshare-shrink_1280/B56Z6X_TLJI4AQ-/0/1780666415347?e=1782950400&v=beta&t=DAnZGXui07hkzhnEfCDr894pfcizy46PL1hMNkH48jo",
+      "width": 1280,
+      "height": 1707
+    }
+  ],
+  "repostedBy": {
+    "name": "Aryaman Upmanyu",
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "universalName": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw"
+  },
+  "repostedAt": {
+    "timestamp": 1780722459645,
+    "date": "2026-06-06T05:07:39.645Z"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-aiinfrastructure-activity-7468670493894549504-vQ5D?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "image": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7468891335379300352?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7468891335379300352%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=0JvM444xBIlyP%2Bddw2O0cQ%3D%3D",
+    "imageLink": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "text": "Aryaman Upmanyu reposted this"
+  },
+  "entityId": "7468891335379300352",
+  "shareUrn": "urn:li:share:7468656270904827904",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7468656270904827904",
+  "engagement": {
+    "id": "7468670493894549504",
+    "likes": 29,
+    "comments": 6,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 25
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 2
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      },
+      {
+        "type": "PRAISE",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7469032861149351936",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-activity-7469032861149351936-3i3q",
+  "content": "Anthropic just became the most valuable AI startup in the world at $965 billion.\n\nMost people read that as proof that AI is winning.\n\nI read it as the moment AI infrastructure stopped being designed for you and started being designed for shareholders.\n\nHere is the thing nobody is saying out loud:\n\nEvery company that goes public at near-trillion dollar valuations has one conversation with its new investors within 12 months:\n\n\"Why are we subsidising access for small businesses and startups?\"\nThe answer to that question always looks the same.\n\nPricing tiers get restructured. Free tiers get reviewed. Startup-friendly rates get renegotiated upward.\n\nThe founders who built their AI infrastructure before that conversation happens will look unfairly advantaged in 2027.\n\nThe founders who are still running evaluations will pay the post-IPO price.\nThis is not pessimism about AI.\n\nThis is how every infrastructure company in history has behaved after going public.\n\nAWS did it. Salesforce did it. Stripe did it.\n\nAnthropic will do it too.\n\nThe window to lock in infrastructure at private company pricing closed on Monday.\n\n♻️ Repost so your network stops waiting on future that was once a rumour\n#agenticAI",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1780756202018,
+    "date": "2026-06-06T14:30:02.018Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQHnJR8XUQmsNw/feedshare-shrink_1280/B56Z6bVkp1GgAM-/0/1780722584641?e=1782950400&v=beta&t=e-d05TUENjnkeoQmdODnwSNWTH09ap5Z2zrNCShla2c",
+      "width": 1170,
+      "height": 2061
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-activity-7469032861149351936-3i3q?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7469032861149351936",
+  "shareUrn": "urn:li:share:7468891863509389313",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7468891863509389313",
+  "engagement": {
+    "id": "7469032861149351936",
+    "likes": 14,
+    "comments": 4,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 14
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7469988246689759233",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_aiinfrastructure-d2cindia-activity-7469757659718635520-PiLC",
+  "content": "There are two kinds of AI builders right now. \n\nOne will be obsolete in 18 months. One will build a moat nobody can copy. \nMost Indian founders are on the wrong side.\n\n\nThe breakdown is simple:\nLayer 1 builders: Use AI tools. Automate a task. Prompt → output → done. Useful today. Replaceable tomorrow when a better tool ships.\n\nLayer 2 builders: Build the infrastructure AI runs on. The data pipelines. The agent orchestration. The proprietary logic that tells AI what to do for a specific business.\n\nLayer 2 is where the moat lives.\n\nHere's what nobody in India is saying out loud: OpenAI just told the world \"Chat is dead.\" Their own team. Their own words. \n\nThey're moving to agents, orchestration layers, and integrated systems, not better chatbots.\n\nWhat does that mean for Indian D2C founders? \n\nIt means the AI tools you're using today are becoming table stakes, not advantages.\n\nThe real question is: who owns the orchestration layer for your business?\n\nIn India's D2C market set to hit ₹4.5 lakh crore by 2028 that Layer 2 barely exists. The infrastructure stack for Indian workflows, Indian payment rails, Indian return rates, and Indian languages is almost entirely unclaimed.\n\nThat's not a problem. That's the opportunity.\n\nEvery D2C founder I speak to in Surat, Jaipur, and Bengaluru has the same conversation:\n\nThey're using AI tools.\n\nThey don't have AI infrastructure.\n\nThe difference is costing them 30–40% in operational overhead.\n\nLayer 1 makes you more productive. Layer 2 makes your competitor irrelevant.\n\nThe silent battle happening right now isn't OpenAI vs Anthropic. \nIt's figuring out which D2C brands will build Layer 2 before the window closes.\n\nThat window is right now.\n\n♻️ Repost so your network stops waiting on a future that was once a rumor.\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n\n#AIInfrastructure #D2CIndia",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1780983983681,
+    "date": "2026-06-09T05:46:23.681Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQEmYA3DK05-Ug/feedshare-shrink_1280/B56Z6njFniJwAQ-/0/1780927454223?e=1782950400&v=beta&t=bXte9glSKhqPNgk4I0ogx8sfvxwXQaavqWch_C84wzo",
+      "width": 1170,
+      "height": 2022
+    }
+  ],
+  "repostedBy": {
+    "name": "Aryaman Upmanyu",
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "universalName": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw"
+  },
+  "repostedAt": {
+    "timestamp": 1780983983681,
+    "date": "2026-06-09T05:46:23.681Z"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_aiinfrastructure-d2cindia-activity-7469757659718635520-PiLC?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "image": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7469988246689759233?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7469988246689759233%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=RlP92dhK3WUkeDBZKNbU2g%3D%3D",
+    "imageLink": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "text": "Aryaman Upmanyu reposted this"
+  },
+  "entityId": "7469988246689759233",
+  "shareUrn": "urn:li:share:7469751150607552512",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7469751150607552512",
+  "engagement": {
+    "id": "7469757659718635520",
+    "likes": 17,
+    "comments": 3,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 14
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 1
+      },
+      {
+        "type": "INTEREST",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7469642294296707072",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-activity-7469032861149351936-3i3q",
+  "content": "Anthropic just became the most valuable AI startup in the world at $965 billion.\n\nMost people read that as proof that AI is winning.\n\nI read it as the moment AI infrastructure stopped being designed for you and started being designed for shareholders.\n\nHere is the thing nobody is saying out loud:\n\nEvery company that goes public at near-trillion dollar valuations has one conversation with its new investors within 12 months:\n\n\"Why are we subsidising access for small businesses and startups?\"\nThe answer to that question always looks the same.\n\nPricing tiers get restructured. Free tiers get reviewed. Startup-friendly rates get renegotiated upward.\n\nThe founders who built their AI infrastructure before that conversation happens will look unfairly advantaged in 2027.\n\nThe founders who are still running evaluations will pay the post-IPO price.\nThis is not pessimism about AI.\n\nThis is how every infrastructure company in history has behaved after going public.\n\nAWS did it. Salesforce did it. Stripe did it.\n\nAnthropic will do it too.\n\nThe window to lock in infrastructure at private company pricing closed on Monday.\n\n♻️ Repost so your network stops waiting on future that was once a rumour\n#agenticAI",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1780901502203,
+    "date": "2026-06-08T06:51:42.203Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQHnJR8XUQmsNw/feedshare-shrink_1280/B56Z6bVkp1GgAM-/0/1780722584641?e=1782950400&v=beta&t=e-d05TUENjnkeoQmdODnwSNWTH09ap5Z2zrNCShla2c",
+      "width": 1170,
+      "height": 2061
+    }
+  ],
+  "repostedBy": {
+    "name": "Aryaman Upmanyu",
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "universalName": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw"
+  },
+  "repostedAt": {
+    "timestamp": 1780901502203,
+    "date": "2026-06-08T06:51:42.203Z"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_agenticai-activity-7469032861149351936-3i3q?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "image": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7469642294296707072?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7469642294296707072%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=dpRQmPcKmlMB3RSN6rOrYw%3D%3D",
+    "imageLink": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "text": "Aryaman Upmanyu reposted this"
+  },
+  "entityId": "7469642294296707072",
+  "shareUrn": "urn:li:share:7468891863509389313",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7468891863509389313",
+  "engagement": {
+    "id": "7469032861149351936",
+    "likes": 14,
+    "comments": 4,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 14
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7469757659718635520",
+  "linkedinUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_aiinfrastructure-d2cindia-activity-7469757659718635520-PiLC",
+  "content": "There are two kinds of AI builders right now. \n\nOne will be obsolete in 18 months. One will build a moat nobody can copy. \nMost Indian founders are on the wrong side.\n\n\nThe breakdown is simple:\nLayer 1 builders: Use AI tools. Automate a task. Prompt → output → done. Useful today. Replaceable tomorrow when a better tool ships.\n\nLayer 2 builders: Build the infrastructure AI runs on. The data pipelines. The agent orchestration. The proprietary logic that tells AI what to do for a specific business.\n\nLayer 2 is where the moat lives.\n\nHere's what nobody in India is saying out loud: OpenAI just told the world \"Chat is dead.\" Their own team. Their own words. \n\nThey're moving to agents, orchestration layers, and integrated systems, not better chatbots.\n\nWhat does that mean for Indian D2C founders? \n\nIt means the AI tools you're using today are becoming table stakes, not advantages.\n\nThe real question is: who owns the orchestration layer for your business?\n\nIn India's D2C market set to hit ₹4.5 lakh crore by 2028 that Layer 2 barely exists. The infrastructure stack for Indian workflows, Indian payment rails, Indian return rates, and Indian languages is almost entirely unclaimed.\n\nThat's not a problem. That's the opportunity.\n\nEvery D2C founder I speak to in Surat, Jaipur, and Bengaluru has the same conversation:\n\nThey're using AI tools.\n\nThey don't have AI infrastructure.\n\nThe difference is costing them 30–40% in operational overhead.\n\nLayer 1 makes you more productive. Layer 2 makes your competitor irrelevant.\n\nThe silent battle happening right now isn't OpenAI vs Anthropic. \nIt's figuring out which D2C brands will build Layer 2 before the window closes.\n\nThat window is right now.\n\n♻️ Repost so your network stops waiting on a future that was once a rumor.\n(Written by me. Refined by Sonnet 4.6) 🥷🏻\n\n#AIInfrastructure #D2CIndia",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "universalName": null,
+    "publicIdentifier": "aryaman-upmanyu-29617b22a",
+    "type": "profile",
+    "name": "Aryaman Upmanyu",
+    "linkedinUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADlVbtIBTqrQHuD5oTH5VnzKhzCcJr3Jjyw",
+    "info": "Founder & CEO at LanceMart AI & Haus of Intelligence | We Consult & Automate $100M+ D2C & B2C Businesses | AI EdTech for Real-World AI Operators, Builders & Architects |",
+    "website": null,
+    "websiteLabel": null,
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQEesHL90Axv_g/profile-displayphoto-crop_800_800/B56ZpqvmphJoAI-/0/1762727455940?e=1782950400&v=beta&t=LY3UWxjbmOLTDg4oAqNZPEtcw0a88fs4uqvnPR2_eAY",
+      "width": 800,
+      "height": 800
+    },
+    "urn": "961900242"
+  },
+  "postedAt": {
+    "timestamp": 1780929007463,
+    "date": "2026-06-08T14:30:07.463Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQEmYA3DK05-Ug/feedshare-shrink_1280/B56Z6njFniJwAQ-/0/1780927454223?e=1782950400&v=beta&t=bXte9glSKhqPNgk4I0ogx8sfvxwXQaavqWch_C84wzo",
+      "width": 1170,
+      "height": 2022
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/aryaman-upmanyu-29617b22a_aiinfrastructure-d2cindia-activity-7469757659718635520-PiLC?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7469757659718635520",
+  "shareUrn": "urn:li:share:7469751150607552512",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7469751150607552512",
+  "engagement": {
+    "id": "7469757659718635520",
+    "likes": 17,
+    "comments": 3,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 14
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      },
+      {
+        "type": "APPRECIATION",
+        "count": 1
+      },
+      {
+        "type": "INTEREST",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/aryaman-upmanyu-29617b22a/",
+    "sessionId": "b9093274-aabc-43cb-897a-d82c4ec32779"
+  }
+},
+{
+  "type": "post",
+  "id": "7469855377099255809",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_media-attachment-activity-7469855377099255809-MRWY",
+  "content": "My client was losing sales every night after her store closed.\n\nCustomers showed up at 1am with questions.\n\nNobody was there to answer.\n\nBy morning they'd already bought from someone else.\n\nSo we built her an after-hours agent.\n\nIt answers every product question in seconds.\n\nRecommends the right item.\n\nDrops the exact link to buy.\n\nWhile the team sleeps.\n\nThe orders that used to vanish overnight now close on their own.\n\nHere's the thing every founder misses:\n\nEvery customer hands you a buying signal.\n\nThe money is lost in the gap between their signal and your response.\n\nThe slower you answer, the more you lose.\n\nAI closes that gap to zero.\n\nThe moment a buyer raises their hand, it acts. Answers, recommends, sells. Every hour of every day.\n\nThat's why we built an entire system around it. Signal to Revenue.\n\nSo a lean team can run marketing and sales that reacts to the market in real time, instead of hours or days too late.\n\nEvery team has a leak like this.\n\nA buying signal comes in, nobody's there to catch it, the sale walks.\n\nMost never even see it happen.\n\nSo I mapped them. Every spot in sales and marketing where a signal leaks out before it becomes revenue.\n\nLike + Comment REPORT and I'll send you the map.\n\nFind yours before it costs you another sale.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1780952305102,
+    "date": "2026-06-08T20:58:25.102Z",
+    "postedAgoShort": "6d",
+    "postedAgoText": "6 days ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [],
+  "postVideo": {
+    "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E10AQExG2IT3mV7NQ/videocover-high/B4EZ6pB1XTK8Ao-/0/1780952293357?e=1782144000&v=beta&t=6wrlI5Fw8C1LOGpDJD-gjHPnee11NdmT6NgsII3qtNM",
+    "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E10AQExG2IT3mV7NQ/mp4-720p-30fp-crf28/B4EZ6pB1XTK8Bk-/0/1780952298201?e=1782144000&v=beta&t=eZFyNZojn93hNhOZyhX4iZLpS723Br0t14HvhZybq68"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_media-attachment-activity-7469855377099255809-MRWY?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7469855377099255809",
+  "shareUrn": "urn:li:ugcPost:7469855317686919168",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7469855317686919168",
+  "engagement": {
+    "id": "7469855317686919168",
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7469414195999055872",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_every-founder-needs-a-company-brain-one-activity-7469414195999055872-hbHj",
+  "content": "Every founder needs a company brain.\n\nOne folder that remembers every decision, deal, and mistake you don't have time to.\n\nHere's why I built mine.\n\nI'm pulled in ten directions at once. A sales call in one app. A decision buried in a Slack thread. A mistake I swore I'd never repeat, in a note I'll never find again.\n\nMy best ideas and lessons were scattered across a dozen tools. And I forgot them. All of them.\n\nSo I stopped trusting my memory and built one folder my Claude agents can read.\n\nTwo tools, both free: Obsidian to write, Claude Code to read.\n\n~/company-brain\n  /decisions   what I chose, why, what broke\n  /clients     every account, call, commitment\n  /playbooks   how I actually run the work\n  /market      competitors, positioning, signals\n\nEvery note, decision, and doc lands in one place, then feeds the agents that run my business.\n\nThe unlock is /decisions. Three lines after every call: what, why, risk. Next time I face that call, Claude surfaces the last one. I stop repeating mistakes.\n\nTwo hours to build. Compounds every week. After 50 notes it knows my business better than I do.\n\nThis isn't a productivity hack. It's the substrate my whole operation runs on.\n\nThe full build is in one guide: the folder schema, the prompt that scaffolds it in Claude Code, and the weekly command that keeps it clean.\n\nWant it?\nLike this post\nComment \"BRAIN\"\nConnect with me\n\nI'll DM you the setup guide. (Must be connected.)\n\nThe company brain is one tile of the Signal-to-Revenue System: find the signal, make the content, reach the buyer, know which signal closed the deal.\n\nBuild it with us: https://lnkd.in/ekfbpEdg\nHave our team install it: https://lnkd.in/eR3GANiS\nYouTube: https://lnkd.in/eYS4ARfy",
+  "contentAttributes": [
+    {
+      "start": 1609,
+      "length": 24,
+      "type": "TEXT_LINK",
+      "hyperlink": null,
+      "textLink": "https://lnkd.in/ekfbpEdg"
+    },
+    {
+      "start": 1660,
+      "length": 24,
+      "type": "TEXT_LINK",
+      "hyperlink": null,
+      "textLink": "https://lnkd.in/eR3GANiS"
+    },
+    {
+      "start": 1694,
+      "length": 24,
+      "type": "TEXT_LINK",
+      "hyperlink": null,
+      "textLink": "https://lnkd.in/eYS4ARfy"
+    }
+  ],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1780847119331,
+    "date": "2026-06-07T15:45:19.331Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E10AQGMBjHpdS5imQ/image-shrink_1280/B4EZ6iwohkKkAc-/0/1780847118889?e=1782144000&v=beta&t=S9Ylz7L2uwc6okxNNExaJ6NmEX3Pl68iRSTySRGzztM",
+      "width": 1280,
+      "height": 512
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_every-founder-needs-a-company-brain-one-activity-7469414195999055872-hbHj?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7469414195999055872",
+  "shareUrn": "urn:li:share:7469414192807309312",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7469414192807309312",
+  "engagement": {
+    "id": "7469414195999055872",
+    "likes": 18,
+    "comments": 40,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 17
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7470148151748866050",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_we-built-our-entire-sales-team-inside-claude-activity-7470148151748866050-CQXH",
+  "content": "We built our entire sales team inside Claude.\n\nIt never messages anyone who isn't ready to buy.\n\nHere's why that one line matters.\n\nBy the time most founders find a lead, research them, and write the message, the moment is gone. The buyer already moved. Or forgot they had the problem.\n\nThat timing gap is why your reply rate sits at 1 to 3%. It was never your copy.\n\nSo we built the team around one idea. Catch the buyer the second they show intent.\n\n→ Someone posts about hiring for the role you sell into\n→ A target account just raised\n→ A prospect complains about the tool you replace\n\nMost founders never see those signals. Ours watches for them 24/7, before competitors do.\n\nThen it moves:\n\n→ Signal Detector: catches the buying signal the moment it happens\n→ Lead Scorer: ranks by real fit, kills the noise\n→ Message Writer: writes off the signal, not a template\n→ Reply Handler: qualifies and routes the warm ones\n→ Meeting Qualifier: filters time-wasters before they hit your calendar\n→ Performance Analyst: tells you which signals actually close\n→ Master Director: runs it all, one morning review\n\nRight person. Right pain. Right moment.\n\nThat's the whole game. Everything else is noise.\n\nWe run it on Claude Code and Sales Navigator. 2 tools. Not 8.\n\nWant the full team? 7 copy-paste prompts, straight into Claude Code as skills.\n\n1. Like this post\n2. Comment \"SDR\"\n3. Connect with me so I can DM you the build\n\nRepost if your outbound times out before it converts.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1781022108018,
+    "date": "2026-06-09T16:21:48.018Z",
+    "postedAgoShort": "5d",
+    "postedAgoText": "5 days ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E10AQHtHvnbO3VHEA/image-shrink_1280/B4EZ6tMKekIwAc-/0/1781022107904?e=1782144000&v=beta&t=eM-zs7BiEIAfvNkVx1b0xiGMgjZPLsLbUt1xJmN4kFY",
+      "width": 1086,
+      "height": 1448
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_we-built-our-entire-sales-team-inside-claude-activity-7470148151748866050-CQXH?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7470148151748866050",
+  "shareUrn": "urn:li:share:7470148150251560960",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7470148150251560960",
+  "engagement": {
+    "id": "7470148151748866050",
+    "likes": 7,
+    "comments": 7,
+    "shares": 0,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 5
+      },
+      {
+        "type": "PRAISE",
+        "count": 1
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7468453530861776896",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_how-to-turn-1-youtube-video-into-30-days-activity-7468278489503420417-qTxA",
+  "content": "How to turn 1 YouTube video into 30 days of SEO traffic with Claude.\n\nSteal the exact pipeline.\n\nEvery YouTube video you post is a buying signal you already paid for. You said the exact thing your buyers wanted to hear. Then the feed buried it in 48 hours and it was gone.\n\nSearch doesn't work like the feed. A blog ranks for months and pulls in the buyer searching for the thing your video already answered.\n\nSo the move isn't more videos. It's catching the signal you already sent and compounding it in Google with Claude.\n\nHere's the full pipeline:\n\n1. Pull the transcript. Your raw material, so you never write from a blank page.\n\n2. Find the search angle. Not the video title. The one question your video answers and what people actually type to find it.\n\n3. Build the outline. Every H2 maps to a real search intent, not to how you talked.\n\n4. Write the sections with Claude. Answer-first, grounded in the transcript so nothing is invented.\n\n5. Make it rank. Run the 9-point SEO and AEO checklist: FAQ, table, entities, citation hooks, internal links, schema.\n\n6. Publish and repeat.\n\nI packaged the whole thing into one Claude prompt.\n\nLike this post and comment \"SIGNAL\" and I'll send you the full pipeline and the prompt.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1780618078914,
+    "date": "2026-06-05T00:07:58.914Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E10AQF6my7vNDAjRA/image-shrink_1280/B4EZ6SnsWbHsAc-/0/1780576339669?e=1782144000&v=beta&t=rKbhTcBhEMIv9MBSxfTjLI05Ge48J4Q_XCOu20XhJ3g",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "repostedBy": {
+    "name": "Joonhyeok Ahn",
+    "publicIdentifier": "joonhyeok-ahn",
+    "universalName": null,
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k"
+  },
+  "repostedAt": {
+    "timestamp": 1780618078914,
+    "date": "2026-06-05T00:07:58.914Z"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_how-to-turn-1-youtube-video-into-30-days-activity-7468278489503420417-qTxA?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "image": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7468453530861776896?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7468453530861776896%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=V%2FbB%2F0R0r%2FvzUvYTHy5NEw%3D%3D",
+    "imageLink": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "text": "Joonhyeok Ahn reposted this"
+  },
+  "entityId": "7468453530861776896",
+  "shareUrn": "urn:li:share:7468278462928044032",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7468278462928044032",
+  "engagement": {
+    "id": "7468278489503420417",
+    "likes": 14,
+    "comments": 42,
+    "shares": 2,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 13
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7469757755810107392",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_breaking-claude-opus-48-just-dropped-i-activity-7466496159549882368-Alp3",
+  "content": "BREAKING: Claude Opus 4.8 just dropped. I rebuilt my entire outbound SDR with it. Get it free below.\r\n\r\nClaude Code and Sales Navigator only.\r\n\r\nMost founders run 4-5 outbound tools glued together with spreadsheets.\r\n$300-$1,000/mo. Reply rate stays at 1-3%.\r\n\r\nThe tools aren't broken. The architecture is.\r\n\r\nSo I rebuilt the entire SDR motion as drop-in Claude Code skills.\r\nClaude runs outbound from signal to booked meeting.\r\n\r\nThe 7 agents, each with one job ↓\r\n\r\n→ Signal Detector: finds buying signals before competitors see them\r\n→ Lead Scorer: ranks by fit, not just job title\r\n→ Message Writer: pain-led, value-led, or authority-led by signal type\r\n→ Reply Handler: qualifies interest, routes warm replies automatically\r\n→ Meeting Qualifier: filters time-wasters before they hit your calendar\r\n→ Performance Analyst: tells you what's working and why\r\n→ Master Director: coordinates the full system, one morning review\r\n\r\nOne thing no tool in your stack does:\r\nEvery generator gets a separate evaluator that never wrote the work.\r\n\r\n7 copy-paste prompts. Straight into Claude Code as skills.\r\n\r\nWant the full playbook:\r\n1. Connect with me\r\n2. Comment \"SDR\" below\r\n3. I'll DM you the link\r\n\r\n♻️ Repost if your outbound stack costs more than it converts",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1780929030373,
+    "date": "2026-06-08T14:30:30.373Z",
+    "postedAgoShort": "2w",
+    "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQFYPabAqLzqZQ/feedshare-image-high-res/B4EZ55SsWzIwAU-/0/1780151404295?e=1782950400&v=beta&t=tIc_r6J4-lM_OUMgYiIoQbxncefcwwfud5Xx38n__Js",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "repostedBy": {
+    "name": "Joonhyeok Ahn",
+    "publicIdentifier": "joonhyeok-ahn",
+    "universalName": null,
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k"
+  },
+  "repostedAt": {
+    "timestamp": 1780929030373,
+    "date": "2026-06-08T14:30:30.373Z"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_breaking-claude-opus-48-just-dropped-i-activity-7466496159549882368-Alp3?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "image": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7469757755810107392?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7469757755810107392%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=UqiF%2FrtFHuhHT9zf3xAl5g%3D%3D",
+    "imageLink": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "text": "Joonhyeok Ahn reposted this"
+  },
+  "entityId": "7469757755810107392",
+  "shareUrn": "urn:li:share:7466496158543007744",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7466496158543007744",
+  "engagement": {
+    "id": "7466496159549882368",
+    "likes": 30,
+    "comments": 69,
+    "shares": 2,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 27
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      },
+      {
+        "type": "PRAISE",
+        "count": 1
+      },
+      {
+        "type": "INTEREST",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7468679562982363136",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_with-claude-workflows-one-sentence-ran-my-activity-7468679562982363136-0ixR",
+  "content": "With Claude Workflows, one sentence ran my whole GTM overnight.\n\nEmpty calendar at midnight. A week of marketing built by 7am.\n\nWhile I slept, agents did the work. This is the system my company actually runs on.\n\nMost founders use Claude Code to write code. The real leverage is GTM.\n\nHere's why this matters.\n\nA workflow isn't one assistant doing one task. You describe the whole job once, starting with \"Build a workflow that...\"\n\nClaude stops acting like one assistant. It splits the work across agents, they argue, and hand you one answer.\n\nThe skeptic is the feature. One agent finds a signal. Another tries to kill it. Only what survives reaches your pipeline.\n\nHere's how I use it. I point that one engine at competitor research, content, and lead scoring. Three jobs that used to eat my week.\n\nIt's the front door to how we turn signals into revenue, end to end.\n\nI broke the whole thing down in an 8-minute video, plus the exact prompts you can copy.\n\nWant both?\n\nLike + Comment WORKFLOW and I'll send the video and the playbook.\n(Connect first so it goes through)",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1780671969171,
+    "date": "2026-06-05T15:06:09.171Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E10AQF1g0kIw_n-Zg/image-shrink_1280/B4EZ6YUeQ6JIAc-/0/1780671964542?e=1782144000&v=beta&t=TnJWoGq4qFZm69X4qXP4h-jvBhLLW4n8DScT4FSq0gw",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_with-claude-workflows-one-sentence-ran-my-activity-7468679562982363136-0ixR?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7468679562982363136",
+  "shareUrn": "urn:li:share:7468679542669484032",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7468679542669484032",
+  "engagement": {
+    "id": "7468679562982363136",
+    "likes": 16,
+    "comments": 27,
+    "shares": 0,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 14
+      },
+      {
+        "type": "EMPATHY",
+        "count": 2
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7470522351378677761",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_anthropic-just-dropped-claude-fable-5-their-activity-7470522351378677761-t-pI",
+  "content": "Anthropic just dropped Claude Fable 5, their most powerful model ever.\n\nSo I turned it into a system that flips LinkedIn content into qualified leads. 5 prompts, zero tools.\n\nHere is the thing nobody tells you about Fable 5.\n\nIt is not a model you poke once for a quick answer. It is built to run long, connected work.\nMost people are using it like a vending machine and wasting the most capable thing Anthropic has ever shipped.\n\nI built the opposite. Not 20 random prompts. 5 that connect into one loop you can run by hand today:\n\n-> Scout the signal\n-> Draft the post\n-> Score it before you post\n-> Turn the winner into a lead magnet\n-> DM and qualify the people who engage\n\nEach output feeds the next. Signal in, leads out. Repeatable.\n\nIt also settles the question everyone is asking this week: when to use Fable 5 vs Opus 4.8, so you stop burning money running the wrong model for the job.\n\nWant it?\n\n1. Like this post\n2. Comment \"LOOP\"\n\nRepost so a founder who needs this sees it.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1781111324162,
+    "date": "2026-06-10T17:08:44.162Z",
+    "postedAgoShort": "4d",
+    "postedAgoText": "4 days ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E10AQEKXqbI_daUwQ/image-shrink_1280/B4EZ6ygfqFJUAk-/0/1781111323595?e=1782144000&v=beta&t=VEVhQXiSRmacHGGF81R3aAg5IEVC9R5jGLn5y5FInE8",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_anthropic-just-dropped-claude-fable-5-their-activity-7470522351378677761-t-pI?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7470522351378677761",
+  "shareUrn": "urn:li:share:7470522348161478657",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7470522348161478657",
+  "engagement": {
+    "id": "7470522351378677761",
+    "likes": 23,
+    "comments": 50,
+    "shares": 0,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 19
+      },
+      {
+        "type": "EMPATHY",
+        "count": 2
+      },
+      {
+        "type": "INTEREST",
+        "count": 2
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7468278489503420417",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_how-to-turn-1-youtube-video-into-30-days-activity-7468278489503420417-qTxA",
+  "content": "How to turn 1 YouTube video into 30 days of SEO traffic with Claude.\n\nSteal the exact pipeline.\n\nEvery YouTube video you post is a buying signal you already paid for. You said the exact thing your buyers wanted to hear. Then the feed buried it in 48 hours and it was gone.\n\nSearch doesn't work like the feed. A blog ranks for months and pulls in the buyer searching for the thing your video already answered.\n\nSo the move isn't more videos. It's catching the signal you already sent and compounding it in Google with Claude.\n\nHere's the full pipeline:\n\n1. Pull the transcript. Your raw material, so you never write from a blank page.\n\n2. Find the search angle. Not the video title. The one question your video answers and what people actually type to find it.\n\n3. Build the outline. Every H2 maps to a real search intent, not to how you talked.\n\n4. Write the sections with Claude. Answer-first, grounded in the transcript so nothing is invented.\n\n5. Make it rank. Run the 9-point SEO and AEO checklist: FAQ, table, entities, citation hooks, internal links, schema.\n\n6. Publish and repeat.\n\nI packaged the whole thing into one Claude prompt.\n\nLike this post and comment \"SIGNAL\" and I'll send you the full pipeline and the prompt.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1780576345802,
+    "date": "2026-06-04T12:32:25.802Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E10AQF6my7vNDAjRA/image-shrink_1280/B4EZ6SnsWbHsAc-/0/1780576339669?e=1782144000&v=beta&t=rKbhTcBhEMIv9MBSxfTjLI05Ge48J4Q_XCOu20XhJ3g",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_how-to-turn-1-youtube-video-into-30-days-activity-7468278489503420417-qTxA?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7468278489503420417",
+  "shareUrn": "urn:li:share:7468278462928044032",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7468278462928044032",
+  "engagement": {
+    "id": "7468278489503420417",
+    "likes": 14,
+    "comments": 42,
+    "shares": 2,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 13
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7467605766225498112",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_we-run-our-entire-go-to-market-with-a-small-activity-7467605766225498112-aLdD",
+  "content": "We run our entire go-to-market with a small team and 24 AI agents.\n\nInbound and outbound. At the same time. Every day.\n\nIn the last 3 months it brought us 200+ qualified leads and 100+ pieces of content a month. Same small team.\n\nHere is the setup.\n\nDEMAND (inbound, our CMO)\nscout listens across 5 platforms and scores signals\nresearch finds what will rank and get cited\nwrite ships articles, posts, newsletters in our voice\ndesign makes the carousels and covers\npublish cross-posts 7 channels\nperformance tracks it weekly\n\nPIPELINE (outbound, our SDR team)\nicp-search pulls the right accounts\nenrich layers email, intent, company intel\nqualify scores every lead on fit x intent\ncampaign runs the sequences\nengagement warms before the pitch\ncomment-watcher turns a comment into a booked call\n\nREVENUE (where both meet)\ninbox-triage ranks replies by heat\nfollow-up drafts the next move\nattribution tells us which post closed the deal\n\nThis is the same stack our clients run. One operator runs a full marketing agency on it.\n\nComment STACK and I will send you the full map. Click any agent, see what it does.",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1780415956074,
+    "date": "2026-06-02T15:59:16.074Z",
+    "postedAgoShort": "1w",
+    "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E10AQGr1Ckxc9EW-Q/image-shrink_1280/B4EZ6JD4JUKIAg-/0/1780415955926?e=1782144000&v=beta&t=2zutLkj8l6P7Z-5fXJslqktGfX9yB1pTiSPyK5F0dJY",
+      "width": 1280,
+      "height": 1109
+    }
+  ],
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_we-run-our-entire-go-to-market-with-a-small-activity-7467605766225498112-aLdD?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "text": null
+  },
+  "entityId": "7467605766225498112",
+  "shareUrn": "urn:li:share:7467605765004935168",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7467605765004935168",
+  "engagement": {
+    "id": "7467605766225498112",
+    "likes": 14,
+    "comments": 29,
+    "shares": 1,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 13
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+},
+{
+  "type": "post",
+  "id": "7467368442992504832",
+  "linkedinUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_breaking-claude-opus-48-just-dropped-i-activity-7466496159549882368-Alp3",
+  "content": "BREAKING: Claude Opus 4.8 just dropped. I rebuilt my entire outbound SDR with it. Get it free below.\r\n\r\nClaude Code and Sales Navigator only.\r\n\r\nMost founders run 4-5 outbound tools glued together with spreadsheets.\r\n$300-$1,000/mo. Reply rate stays at 1-3%.\r\n\r\nThe tools aren't broken. The architecture is.\r\n\r\nSo I rebuilt the entire SDR motion as drop-in Claude Code skills.\r\nClaude runs outbound from signal to booked meeting.\r\n\r\nThe 7 agents, each with one job ↓\r\n\r\n→ Signal Detector: finds buying signals before competitors see them\r\n→ Lead Scorer: ranks by fit, not just job title\r\n→ Message Writer: pain-led, value-led, or authority-led by signal type\r\n→ Reply Handler: qualifies interest, routes warm replies automatically\r\n→ Meeting Qualifier: filters time-wasters before they hit your calendar\r\n→ Performance Analyst: tells you what's working and why\r\n→ Master Director: coordinates the full system, one morning review\r\n\r\nOne thing no tool in your stack does:\r\nEvery generator gets a separate evaluator that never wrote the work.\r\n\r\n7 copy-paste prompts. Straight into Claude Code as skills.\r\n\r\nWant the full playbook:\r\n1. Connect with me\r\n2. Comment \"SDR\" below\r\n3. I'll DM you the link\r\n\r\n♻️ Repost if your outbound stack costs more than it converts",
+  "contentAttributes": [],
+  "author": {
+    "id": "ACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "universalName": null,
+    "publicIdentifier": "joonhyeok-ahn",
+    "type": "profile",
+    "name": "Joonhyeok Ahn",
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "info": "AI-native systems that turn buying signals into revenue for lean B2B teams | Inbound + outbound | Founder of AI Topia",
+    "website": "https://calendly.com/joon-getaitopia/30min",
+    "websiteLabel": "Book an appointment",
+    "avatar": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "urn": "641996826"
+  },
+  "postedAt": {
+    "timestamp": 1780359373806,
+    "date": "2026-06-02T00:16:13.806Z",
+    "postedAgoShort": "2w",
+    "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+  },
+  "postImages": [
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQFYPabAqLzqZQ/feedshare-image-high-res/B4EZ55SsWzIwAU-/0/1780151404295?e=1782950400&v=beta&t=tIc_r6J4-lM_OUMgYiIoQbxncefcwwfud5Xx38n__Js",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "repostedBy": {
+    "name": "Joonhyeok Ahn",
+    "publicIdentifier": "joonhyeok-ahn",
+    "universalName": null,
+    "linkedinUrl": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k"
+  },
+  "repostedAt": {
+    "timestamp": 1780359373806,
+    "date": "2026-06-02T00:16:13.806Z"
+  },
+  "socialContent": {
+    "hideCommentsCount": false,
+    "hideReactionsCount": false,
+    "hideSocialActivityCounts": false,
+    "hideShareAction": true,
+    "hideSendAction": true,
+    "hideRepostsCount": false,
+    "hideViewsCount": false,
+    "trustInterventionBanner": null,
+    "hideReactAction": false,
+    "hideCommentAction": false,
+    "shareUrl": "https://www.linkedin.com/posts/joonhyeok-ahn_breaking-claude-opus-48-just-dropped-i-activity-7466496159549882368-Alp3?",
+    "showContributionExperience": false,
+    "showSocialDetail": true
+  },
+  "comments": [],
+  "header": {
+    "image": {
+      "url": "https://media.licdn.com/dms/image/v2/D5603AQF9uYZRzFGmbg/profile-displayphoto-shrink_800_800/B56ZYbxgb9H0Ak-/0/1744222686270?e=1782950400&v=beta&t=7z7n0YzPBoVuKCpMF1NXYcAcM-s2FXnXeEEQ1rg-tOg",
+      "width": 799,
+      "height": 800
+    },
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7467368442992504832?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7467368442992504832%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=Xo%2BN2BR83gCArVZu0Ubjgw%3D%3D",
+    "imageLink": "https://www.linkedin.com/in/joonhyeok-ahn?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACZEGBoB0OJrWTRSi9yD6wlyZeKg-7ccd2k",
+    "text": "Joonhyeok Ahn reposted this"
+  },
+  "entityId": "7467368442992504832",
+  "shareUrn": "urn:li:share:7466496158543007744",
+  "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7466496158543007744",
+  "engagement": {
+    "id": "7466496159549882368",
+    "likes": 30,
+    "comments": 69,
+    "shares": 2,
+    "reactions": [
+      {
+        "type": "LIKE",
+        "count": 27
+      },
+      {
+        "type": "EMPATHY",
+        "count": 1
+      },
+      {
+        "type": "PRAISE",
+        "count": 1
+      },
+      {
+        "type": "INTEREST",
+        "count": 1
+      }
+    ]
+  },
+  "reactions": [],
+  "reactionIds": [],
+  "commentIds": [],
+  "query": {
+    "sortBy": "date",
+    "page": "1",
+    "targetUrl": "https://www.linkedin.com/in/joonhyeok-ahn/",
+    "sessionId": "11358987-10d8-4354-b100-9bd55bfcbe9c"
+  }
+}]
