@@ -1,0 +1,31 @@
+{
+  "name": "@atlas/ui",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tier-selector": "./src/tier-selector.tsx",
+    "./score-pill": "./src/score-pill.tsx",
+    "./tier-badge": "./src/tier-badge.tsx",
+    "./cn": "./src/cn.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4"
+  },
+  "peerDependencies": {
+    "@atlas/core": "workspace:*",
+    "react": "^18.3.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
