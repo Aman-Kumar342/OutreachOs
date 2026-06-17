@@ -1,0 +1,161 @@
+{
+  "chosenPrompt": {
+    "name": "personalize-v2-proof-anchored",
+    "framing": "Personalization is the wrapper around the proof, not the substance. The strongest matched proof case (4.2s→380ms for SaaS-MVP-rebuild, 60% review-time cut for multi-agent-ops) carries the email. Personalization earns the right to drop that proof by quoting ONE verified signal from the lead's enrichment payload — never a fabricated one. The opener anchors on a timeline or numbers hook (highest-replying for CTO/Founder ICPs per The Digital Bloom benchmarks), the middle drops the matched proof verbatim, and the close is a single-word reply-bait artifact ask (\"reply HOTPATH\") that mirrors our LinkedIn comment-magnet CTA pattern. Claude's job is to make the email sound like it was texted by a founder who has receipts, not assembled by a list-spraying SDR — using a strict facts-whitelist, XML-tagged context-above-instruction layout, and a self-validating output that refuses to ship when the input lacks a real personalization hook.",
+    "structure": {
+      "layout": "XML-tagged, context-above-instruction. Order: <facts_whitelist>, <lead_dossier>, <proof_bank>, <voice_rules>, <banned_phrases>, <output_contract>, <task>.",
+      "factsWhitelist": "Only these lead fields may appear in body/subject: contactName, firstName, title, company, industry, employeeRange, topOpportunity (verbatim or light paraphrase), suggestedAsset (as artifact ask only), icp_classification (used to pick proof, not quoted). Proof fields allowed: proof.id, proof.quantifiedResult, proof.companyArchetype. Everything else is OUT OF BOUNDS.",
+      "proofBank": "Structured array: [{id: 'proof-saas-rebuild', archetype: 'saas-mvp-rebuild', quantifiedResult: 'p95 4.2s → 380ms at 3x data volume', artifactAsk: 'reply HOTPATH for the diagnostic script'}, {id: 'proof-arcadia-claims', archetype: 'multi-agent-ops', quantifiedResult: '60% reduction in review time, 2 reviewer-days/week reclaimed', artifactAsk: 'reply TRIAGE for the 1-page architecture sketch'}]. Selector rule: match by icp_classification → archetype; if no match, omit proof and refuse.",
+      "hookTaxonomy": "Default to TIMELINE hook for CTO/Founder ICPs (timeline reply rate 10.47% vs problem 4.80% per Digital Bloom). Fallback to NUMBERS hook. Forbid PROBLEM-statement openers ('Are you struggling with…').",
+      "lengthBounds": "Subject 4–7 words referencing the signal (not the offer). Body 50–125 words, target 80, max 4 short paragraphs.",
+      "voiceRules": "Lowercase by default, contractions, founder-voice. No em-dashes mid-sentence in body/subject (em-dashes allowed only in reasoning metadata). At least one mild informality. Never open the body with 'I' or 'Hope'.",
+      "bannedPhrases": [
+        "I hope this finds you well",
+        "I noticed you",
+        "I was impressed by",
+        "quick question",
+        "10x",
+        "revolutionary",
+        "seamless",
+        "transformation",
+        "leverage",
+        "unleash",
+        "unlock",
+        "transform",
+        "game-changer"
+      ],
+      "outputContract": "Return JSON: {subject: string, body: string, personalizationReasoning: string, claimsCited: string[]}. claimsCited MUST use exact dotted field paths from the input (e.g. 'lead.topOpportunity', 'lead.contactName', 'proof.quantifiedResult') — auditable against the whitelist. Self-validate before emitting: if no Tier-1 signal (topOpportunity OR suggestedAsset OR a public-post artifact) AND no matched proof, return {subject: 'refused', body: JSON.stringify({refused: true, reason: '<which fields were null>'})}.",
+      "proofMethodologyRule": "ONLY proof.quantifiedResult may be quoted verbatim. No invented mechanism, architecture, or descriptor (e.g. 'funded SaaS', 'no rewrite, just X') unless that exact phrasing is in proof_bank. This closes the one open audit finding."
+    }
+  },
+  "chosenRationale": "The proof-anchored framing scored 8/9 across the adversarial panel (happy-path SaaS 2/3, sparse-data 3/3, multi-agent-ops 3/3). It's the only framing that simultaneously (a) bakes in the Digital Bloom timeline-hook data for our exact ICPs, (b) enforces a facts-whitelist that prevents the AI-spam-classifier fingerprints Gmail/Outlook now flag, (c) has a working refusal path proven by the sparse-data fixture, and (d) embeds the proof-bank selection rule that Phase 1 already structurally supports via leads.icp_classification. The single failed verdict (happy-path proof-methodology fabrication: 'no rewrite, just moving the hot paths to a worker queue') is closed by one prompt addition — restricting verbatim proof quotes to proof.quantifiedResult only and requiring claimsCited to cite exact dotted input paths. That fix is cheap and surgical; rewriting the whole framing would lose the 8 other passes.",
+  "apiDesign": {
+    "endpoint": "POST /api/atlas/personalize",
+    "request": {
+      "shape": "{ leadId?: string, draftId?: string, model?: string, dryRun?: boolean, force?: boolean }",
+      "rules": "Exactly one of leadId or draftId required. If leadId, server loads the latest pending draft for that lead from Atlas; if draftId, server loads that specific draft + its lead enrichment. model defaults to env ANTHROPIC_MODEL. dryRun=true returns the would-be output without persisting. force=true skips the 'already personalized within 24h' guard.",
+      "auth": "Bridge service-account token (same shared-Supabase pattern as existing /api/atlas/* routes)."
+    },
+    "response": {
+      "shape": "{ ok: boolean, applied: boolean, aiEnabled: boolean, draft: { id: string, subject: string, body: string }, original: { subject: string, body: string }, reasoning?: string, claimsCited?: string[], refused?: boolean, refusalReason?: string, usage?: { inputTokens: number, outputTokens: number, costUsd: number }, model?: string, fallback?: 'no_key' | 'budget_exceeded' | 'refused' | 'invalid_output' | null }",
+      "successCase": "applied=true, aiEnabled=true, draft has new subject/body, original preserved for diff UI, usage populated.",
+      "refusalCase": "applied=false, refused=true, refusalReason names the missing fields, draft echoes original (UI shows 'Not enough signal — kept template').",
+      "errorCase": "ok=false with HTTP 4xx/5xx and { error: string } body."
+    },
+    "gracefulDegradation": "If ANTHROPIC_API_KEY is missing or empty: the route returns 200 with { ok: true, applied: false, aiEnabled: false, draft: <original draft unchanged>, original: <same>, fallback: 'no_key' }. UI inspects aiEnabled and renders a yellow 'AI not configured — using template draft' badge instead of an error toast. Same shape is used when the daily budget cap is hit (fallback: 'budget_exceeded'), when Claude's output fails JSON schema validation after one retry (fallback: 'invalid_output'), or when the self-validator refuses (fallback: 'refused'). Atlas sequence sender always has a valid draft to send — personalization is strictly additive."
+  },
+  "uiChanges": [
+    {
+      "where": "/mail Inbox — MailDashboard.tsx line ~352, the 'Draft reply (Phase 2)' button currently disabled with title 'Coming in Phase 2'",
+      "change": "Enable the button. On click, POST to /api/atlas/personalize with the inbound thread's leadId and intent='reply'. Show inline diff (original draft vs AI draft) in a slide-over with Accept / Edit / Discard. Surface aiEnabled=false as a yellow inline notice, not an error.",
+      "priority": "must"
+    },
+    {
+      "where": "/outreach OutreachReview.tsx — each draft card",
+      "change": "Add 'Re-personalize' button next to existing Edit/Approve. Calls /api/atlas/personalize with draftId. Shows a diff modal with claimsCited as a collapsible 'why these words' panel. Re-personalize is rate-limited client-side to 1 call per draft per 60s.",
+      "priority": "must"
+    },
+    {
+      "where": "/leads LeadsTable.tsx — bulk action bar",
+      "change": "Add 'Personalize selected (N)' action. Hits /api/atlas/personalize in a server-side batch loop with concurrency=3, streams progress via Server-Sent Events to a toast. Caps the batch at the remaining daily budget (server computes max-N from spend and returns it; UI greys out the action when 0).",
+      "priority": "should"
+    },
+    {
+      "where": "/settings page — new 'AI Personalization' card",
+      "change": "Read-only status card: shows ANTHROPIC_API_KEY status (configured / missing — never echo the key), current ANTHROPIC_MODEL, today's spend vs daily cap, last 10 personalize calls (lead, tokens, cost, refused?). Link to docs/atlas-integration.md for setup.",
+      "priority": "must"
+    },
+    {
+      "where": "/outreach OutreachReview.tsx — page header",
+      "change": "Global banner when aiEnabled=false: 'Personalization is in template-only mode. Set ANTHROPIC_API_KEY to enable per-lead AI drafting.' Dismissible per-session.",
+      "priority": "should"
+    },
+    {
+      "where": "/mail Inbox + /outreach draft cards",
+      "change": "Render a small 'AI' chip on drafts whose body came from a successful personalize call (server stores draft.personalizedAt + draft.personalizationModel). Hovering reveals claimsCited.",
+      "priority": "nice"
+    },
+    {
+      "where": "components/shell/nav.tsx",
+      "change": "Tiny dot indicator on the Mail nav item when there are >0 actions in the Action Board AND aiEnabled=true (signals 'AI replies ready to draft').",
+      "priority": "nice"
+    },
+    {
+      "where": "/leads LeadsTable.tsx — row-level kebab",
+      "change": "Single-lead 'Personalize draft' shortcut for the current pending draft. Mirrors the bulk action for one row.",
+      "priority": "nice"
+    }
+  ],
+  "settingsRequired": [
+    {
+      "envVar": "ANTHROPIC_API_KEY",
+      "purpose": "Authenticates Claude API calls from /api/atlas/personalize. Stored only in OutreachOS env (Atlas does not need it — personalization is a UI-side enrichment that writes back drafts to shared Supabase).",
+      "ifMissing": "Route returns aiEnabled=false with fallback='no_key' and the original draft unchanged. UI shows the yellow 'AI not configured' banner on /outreach and the settings card. No errors, no sends blocked — Atlas continues sending whatever template draft already exists."
+    },
+    {
+      "envVar": "ANTHROPIC_MODEL",
+      "purpose": "Model id used for personalization calls. Lets ops switch between Sonnet (default, cheaper) and Opus (higher-stakes accounts) without a code deploy.",
+      "ifMissing": "Falls back to hard-coded default 'claude-sonnet-4-6'. Logged once at boot."
+    },
+    {
+      "envVar": "PERSONALIZE_DAILY_BUDGET_USD",
+      "purpose": "Daily spend cap across all personalize calls. Computed server-side from usage telemetry; new calls past cap short-circuit to fallback='budget_exceeded'.",
+      "ifMissing": "Falls back to $5.00/day. Logged at boot and shown in the settings card so it's never surprising."
+    },
+    {
+      "envVar": "PERSONALIZE_MAX_OUTPUT_TOKENS",
+      "purpose": "Per-call output ceiling. Hard guardrail against runaway generations.",
+      "ifMissing": "Falls back to 600 (covers 125-word body + subject + reasoning + claimsCited with headroom)."
+    },
+    {
+      "envVar": "PERSONALIZE_DISABLE",
+      "purpose": "Kill switch. Forces aiEnabled=false even if a key is set — useful during incidents or deliverability regressions.",
+      "ifMissing": "Treated as off (personalization active when key is present)."
+    }
+  ],
+  "costGuardrails": [
+    "Per-call: max_tokens=600 output, ~4k input (enrichment dossier + proof bank fit comfortably). Estimated worst-case ~$0.018/call on Sonnet 4.6.",
+    "Per-day budget: PERSONALIZE_DAILY_BUDGET_USD defaulting to $5.00. Atomic check-and-increment in a Supabase row (personalize_spend_daily { date, cost_usd_cents }) before each call; over-cap calls return fallback='budget_exceeded' with the original draft.",
+    "Per-lead dedupe: 24h cooldown unless force=true. Prevents accidental bulk loops from re-spending on the same lead.",
+    "Bulk caps: server enforces max 50 personalize calls in a single /leads bulk action AND caps batch size to remaining-budget/avg-cost. UI greys out 'Personalize selected' when remaining budget < ~5 calls.",
+    "Telemetry: every call inserts a personalize_calls row { id, leadId, draftId, model, inputTokens, outputTokens, costUsd, refused, fallback, claimsCited, createdAt }. Settings card reads from this; daily roll-up powers the cap.",
+    "Cost alarm: if a single day crosses 80% of cap, the settings card surfaces a red 'Approaching daily budget' banner; at 100% the bulk action disables and a Slack-bound webhook (optional env PERSONALIZE_ALERT_WEBHOOK) fires once."
+  ],
+  "rolloutPhases": [
+    "Phase 2.0 — Rails passthrough (1 day). Create POST /api/atlas/personalize route at app/api/atlas/personalize/route.ts. Implement request validation, lead+draft load, claims response shape, and the no_key fallback. Skip Claude entirely — always return { applied: false, aiEnabled: !!process.env.ANTHROPIC_API_KEY, draft: original }. Add personalize_calls + personalize_spend_daily tables in shared Supabase. Wire settings card (read-only status). Acceptance: /outreach 'Re-personalize' button calls the endpoint and the diff modal opens with original==new (no-op). UI plumbing is fully exercised before any spend happens.",
+    "Phase 2.1 — Live Claude on single-draft re-personalize (2 days). Add lib/atlas/personalize/claude.ts with the chosen prompt (XML-tagged, facts-whitelist, proof bank, refusal path). Wire into the route behind aiEnabled. Implement JSON-schema validation of Claude's output with one retry, then fallback='invalid_output'. Telemetry writes on every call. Acceptance: /outreach 'Re-personalize' on a single draft produces a real AI body, diff visible, claimsCited rendered, refusal path tested on a sparse lead, cost ledger increments.",
+    "Phase 2.2 — Mail Inbox reply drafting (1 day). Enable the disabled 'Draft reply (Phase 2)' button in MailDashboard.tsx. Add intent='reply' branch to the prompt that quotes ONE sentence of the inbound message instead of topOpportunity. Slide-over diff UI mirrors /outreach. Acceptance: a real inbox action with a reply produces a Claude-drafted response with the inbound quoted-snippet citation in claimsCited.",
+    "Phase 2.3 — Bulk + leads grid (2 days). Add 'Personalize selected (N)' to LeadsTable.tsx, SSE progress stream, server-side concurrency=3, budget-aware cap. Add row-level kebab shortcut. Acceptance: bulk-personalize 20 leads in staging, budget meter ticks live, mid-run budget exhaustion gracefully halts with a toast and the remaining drafts untouched.",
+    "Phase 2.4 — Hardening (1 day). Voice-rule self-check (regex pass over body for banned phrases/em-dashes before persisting; one re-prompt then fallback). Daily budget alarm webhook. Ops doc update in docs/atlas-integration.md covering the new env vars, settings card, and the four fallback modes. Acceptance: kill-switch (PERSONALIZE_DISABLE=1) immediately puts the system into template-only mode without restart."
+  ],
+  "risksAndMitigations": [
+    {
+      "risk": "Cost blowup from a runaway bulk action or a stuck retry loop (worst case: thousands of leads × Opus pricing).",
+      "mitigation": "Hard daily cap with atomic Supabase counter checked BEFORE each call; per-call max_tokens=600; bulk action server-capped at 50 and budget-aware; single retry on invalid output then fallback (no infinite retry); PERSONALIZE_DISABLE kill switch; webhook alarm at 80% of daily cap."
+    },
+    {
+      "risk": "Prompt regression — a future edit silently breaks the 8/9 adversarial score (e.g. someone removes the facts-whitelist or refusal clause).",
+      "mitigation": "Commit the three adversarial fixtures (happy-path-saas, sparse-data-edge, multi-agent-ops) and the panel checks into the repo. Add a CI step `npm run test:personalize` that runs the prompt against the fixtures with a recorded-response Claude mock and a live-key opt-in mode. Block merges on regression. Pin the model id (claude-sonnet-4-6) in env so Anthropic-side model updates don't silently shift behavior."
+    },
+    {
+      "risk": "Deliverability shifts — AI-flavored prose triggers Gmail/Outlook spam classifiers (the Mailbird/Salesforge finding: >50% of 2025 spam is AI-generated, telltale phrases are now spam features).",
+      "mitigation": "Banned-phrases list baked into the prompt AND enforced again server-side via a regex post-validator before persisting (prompt-only enforcement leaks). Lowercase founder-voice required. Open-tracking pixel off by default for $10k+ deals (Digital Bloom: pixels cost 10–15% reply rate). Track reply-rate-per-cohort (template vs AI) in the existing OutreachOS dashboard; if AI cohort drops below template baseline for 7 days, auto-flip PERSONALIZE_DISABLE."
+    },
+    {
+      "risk": "Voice drift — prompt produces technically valid but off-brand copy (e.g. corporate tone, em-dashes, fabricated proof methodology — the one failed adversarial verdict).",
+      "mitigation": "Closed in the chosen prompt: only proof.quantifiedResult may be quoted verbatim; claimsCited must use real dotted input paths and is validated server-side against the actual lead/proof object before persist. Settings card surfaces last 10 calls with claimsCited so a human can spot drift fast. Voice-rule regex post-check rejects em-dashes, banned phrases, and body-opens-with-'I'/'Hope'."
+    },
+    {
+      "risk": "Refusal storms — a malformed enrichment pipeline upstream produces sparse leads at scale and every call refuses, hiding a data bug behind a 'graceful' UX.",
+      "mitigation": "Telemetry distinguishes refused vs fallback='no_key' vs success. Settings card shows the 24h refusal rate; >25% triggers a banner pointing at the enrichment pipeline. Bulk action surfaces refusal count in the completion toast so it's never silently absorbed."
+    },
+    {
+      "risk": "Atlas-side sequence sender races the personalize write and sends the template before the AI draft persists.",
+      "mitigation": "Personalize endpoint writes draft updates inside the same Supabase transaction that Atlas's sender reads with a SELECT FOR UPDATE on draft rows. Add a draft.personalizedAt timestamp; Atlas sender already respects draft.status='ready' — personalize only flips to 'ready' AFTER write, never before. Existing bridge service account pattern (docs/atlas-integration.md) covers the auth surface."
+    },
+    {
+      "risk": "Key exposure — ANTHROPIC_API_KEY accidentally logged or echoed to the settings card.",
+      "mitigation": "Settings card shows only a boolean (configured / missing) and never the key. Centralize key access in lib/atlas/personalize/claude.ts; route handler never sees the raw key. Add a lint rule banning process.env.ANTHROPIC_API_KEY references outside that one module."
+    }
+  ]
+}

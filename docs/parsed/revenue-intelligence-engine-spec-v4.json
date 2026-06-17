@@ -1,0 +1,1470 @@
+{
+  "source": "docs/Revenue-Intelligence-Engine-Spec-v4.docx",
+  "paragraph_count": 126,
+  "table_count": 7,
+  "items": [
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "AI Lead Generation &",
+      "section_path": []
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Revenue Intelligence Engine",
+      "section_path": []
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Complete System Specification \u2014 Dual-Intelligence Architecture",
+      "section_path": []
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Document version 4.0  \u00b7  June 2026  \u00b7  Confidential",
+      "section_path": []
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Supersedes v3.0. Adds an External Intelligence layer that continuously senses the market and competitors, and restructures the system into four tiers: External Intelligence, Internal Intelligence, Execution, and Learning.",
+      "section_path": []
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "The core idea of v4.0:",
+      "section_path": []
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Internal intelligence tells you what your agency can sell. External intelligence tells you what the market wants. The highest-revenue opportunities live at the intersection.",
+      "section_path": []
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "Contents",
+      "section_path": [
+        "Contents"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "1.  Executive Summary",
+      "section_path": [
+        "1.  Executive Summary"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Version 3.0 organised the system around an internal intelligence stack \u2014 what the agency can sell, and to whom. It had one blind spot: the market itself. Most agencies operate on stale assumptions \u2014 \u201cwe sell AI Voice Agents\u201d \u2014 while, over any given 60 days, competitors crowd in, prices fall 40%, buyers start asking for something new, and a different offer quietly starts converting three times better. The system should detect that before the team does.",
+      "section_path": [
+        "1.  Executive Summary"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Version 4.0 adds an External Intelligence layer of permanent background systems that sense the market and competitors daily, and restructures the whole engine into four tiers.",
+      "section_path": [
+        "1.  Executive Summary"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "The four-tier architecture",
+      "section_path": [
+        "1.  Executive Summary",
+        "The four-tier architecture"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Tier",
+          "Engines",
+          "What it does"
+        ],
+        [
+          "External Intelligence",
+          "Market \u00b7 Competitor \u00b7 Trend \u00b7 Hiring \u00b7 Funding",
+          "Sense what the market wants and what rivals are doing"
+        ],
+        [
+          "Internal Intelligence",
+          "Business \u00b7 Offer \u00b7 Lead \u00b7 Opportunity",
+          "Decide what we should sell, to whom, at what price"
+        ],
+        [
+          "Execution",
+          "Outreach \u00b7 Sales \u00b7 Delivery",
+          "Win the deal and deliver the result"
+        ],
+        [
+          "Learning",
+          "Feedback loops",
+          "Improve every layer above from real outcomes"
+        ]
+      ],
+      "section_path": [
+        "1.  Executive Summary",
+        "The four-tier architecture"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Where the money is: External Intelligence narrows the field to what the market is actively buying; Internal Intelligence narrows it to what the agency can profitably deliver. Opportunity Intelligence (\u00a74.4) sits on the overlap and ranks what to sell next.",
+      "section_path": [
+        "1.  Executive Summary",
+        "The four-tier architecture"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "Why external intelligence comes first",
+      "section_path": [
+        "1.  Executive Summary",
+        "Why external intelligence comes first"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "For an agency moving from $5k to $30k MRR, building Market and Competitor Intelligence returns more than adding another outreach channel. A better offer in the right, less-saturated market beats a 10% lift in email reply rate \u2014 and it is the most reliable way to raise average contract value enough to clear the eight-client ceiling identified in \u00a78. The roadmap in \u00a79 sequences these engines before any further outreach investment.",
+      "section_path": [
+        "1.  Executive Summary",
+        "Why external intelligence comes first"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "Effort allocation",
+      "section_path": [
+        "1.  Executive Summary",
+        "Effort allocation"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Tier",
+          "Focus",
+          "v4.0 effort"
+        ],
+        [
+          "External Intelligence",
+          "Market, competitor, trend, hiring, funding sensing",
+          "20%"
+        ],
+        [
+          "Internal Intelligence",
+          "Business, offer, lead, opportunity",
+          "40%"
+        ],
+        [
+          "Execution",
+          "Outreach, sales, delivery",
+          "30%"
+        ],
+        [
+          "Learning & operations",
+          "Feedback loops, CRM, infrastructure",
+          "10%"
+        ]
+      ],
+      "section_path": [
+        "1.  Executive Summary",
+        "Effort allocation"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "2.  System Architecture",
+      "section_path": [
+        "2.  System Architecture"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "Design principles",
+      "section_path": [
+        "2.  System Architecture",
+        "Design principles"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Sense continuously, decide at the intersection \u2014 External engines run as daily background jobs; Opportunity Intelligence converts what they see into ranked pushes.",
+      "section_path": [
+        "2.  System Architecture",
+        "Design principles"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Treat pricing as a live signal, not a fixed list \u2014 Competitor pricing flows into the pricing model, offer ranking, and proposal generation.",
+      "section_path": [
+        "2.  System Architecture",
+        "Design principles"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Speed-to-revenue is the optimisation target \u2014 Offers, opportunities, leads, and deals are ranked by expected cash and time-to-cash.",
+      "section_path": [
+        "2.  System Architecture",
+        "Design principles"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Capacity-aware by construction \u2014 Delivery capacity is a hard input to throttling, qualification, and which opportunities are even worth pursuing.",
+      "section_path": [
+        "2.  System Architecture",
+        "Design principles"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Closed-loop learning \u2014 Every outcome \u2014 and every external prediction \u2014 is graded and fed back.",
+      "section_path": [
+        "2.  System Architecture",
+        "Design principles"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Human-in-the-loop at high-stakes points \u2014 The system drafts and recommends; a human approves pricing, positioning, and messages to hot leads.",
+      "section_path": [
+        "2.  System Architecture",
+        "Design principles"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "Data flow",
+      "section_path": [
+        "2.  System Architecture",
+        "Data flow"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "External Intelligence senses the market and writes signals into Opportunity Intelligence. Opportunity Intelligence intersects those signals with Business, Offer, and Lead Intelligence to rank what to sell, to whom, and at what price. Execution acts on that ranking; Delivery turns wins into new proof. The Learning Layer captures every outcome and grades every external prediction, updating all layers above.",
+      "section_path": [
+        "2.  System Architecture",
+        "Data flow"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "3.  External Intelligence Layer",
+      "section_path": [
+        "3.  External Intelligence Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "SENSE  \u00b7  permanent daily background systems  \u00b7  new in v4.0",
+      "section_path": [
+        "3.  External Intelligence Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "These engines do not wait to be asked. Their job is to notice \u2014 before the team does \u2014 when demand moves, competitors crowd in, prices fall, or a new category appears. They feed Opportunity Intelligence and the Learning Layer.",
+      "section_path": [
+        "3.  External Intelligence Layer"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "3.1  Market Intelligence Engine",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.1  Market Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Daily jobs monitor the public surfaces where demand reveals itself, each answering a specific question.",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.1  Market Intelligence Engine"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Source",
+          "Tracks",
+          "Question it answers"
+        ],
+        [
+          "LinkedIn",
+          "Viral automation posts, founders posting wins, hiring trends, operational complaints",
+          "What are businesses struggling with this month?"
+        ],
+        [
+          "Reddit",
+          "Agency discussions; SMB, insurance, and healthcare pain points",
+          "What are people complaining about?"
+        ],
+        [
+          "Product Hunt",
+          "New AI products; categories gaining traction",
+          "What solutions are entering the market?"
+        ],
+        [
+          "G2",
+          "Fastest-growing software categories; review trends",
+          "What tools are businesses adopting?"
+        ],
+        [
+          "Crunchbase",
+          "Funding rounds, new startups, expansion signals",
+          "Who suddenly has money?"
+        ],
+        [
+          "Job boards",
+          "LinkedIn Jobs, Indeed, Greenhouse \u2014 roles for manual work: support, claims reviewers, schedulers",
+          "Who is hiring for work we can automate?"
+        ]
+      ],
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.1  Market Intelligence Engine"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "3.2  Competitor Intelligence Engine",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.2  Competitor Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Runs every day against direct and adjacent competitors.",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.2  Competitor Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Agency competitors \u2014 Services, offers, pricing, case studies, industries, guarantees, and positioning \u2014 answering \u201cwhat are competitors selling, and how?\u201d",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.2  Competitor Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "AI startups \u2014 Y Combinator, Product Hunt, TechCrunch \u2014 \u201cwhat are startups productising that agencies still do by hand?\u201d",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.2  Competitor Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Outreach analysis \u2014 Capture competitor cold emails and store subject lines, hooks, offers, pricing, and guarantees \u2014 \u201cwhich outreach angles are becoming common, and therefore losing their edge?\u201d",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.2  Competitor Intelligence Engine"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "3.3  Trend Intelligence Engine",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.3  Trend Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Cross-source synthesis \u2014 Combines the signals above into named demand shifts \u2014 e.g. buyers moving from \u201cvoice agents\u201d to \u201cAI employees\u201d \u2014 and flags categories that are rising or cooling.",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.3  Trend Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Feeds offer creation \u2014 Emerging categories become candidate offers in Offer Intelligence before competitors saturate them.",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.3  Trend Intelligence Engine"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "3.4  Hiring Intelligence Engine",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.4  Hiring Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Demand from job postings \u2014 Aggregates job-board signals into automation-demand indicators by vertical and role (support, claims, scheduling).",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.4  Hiring Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Two altitudes, one feed \u2014 At market level it sizes demand; at company level the same postings feed the lead-level Buying-Signal Agent (\u00a74.3.6).",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.4  Hiring Intelligence Engine"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "3.5  Funding Intelligence Engine",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.5  Funding Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Fresh budget detection \u2014 Tracks who just raised or expanded \u2014 new money is new buying capacity.",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.5  Funding Intelligence Engine"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Routes to opportunity & leads \u2014 Feeds Opportunity Intelligence (where money is moving) and the lead-level Buying-Signal Agent.",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.5  Funding Intelligence Engine"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "3.6  Weekly Revenue Intelligence Report",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.6  Weekly Revenue Intelligence Report"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "the layer's primary output",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.6  Weekly Revenue Intelligence Report"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "The point is not to collect data; it is to decide. Each week the external and opportunity engines produce one report the team acts on, delivered through the notification system (\u00a77).",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.6  Weekly Revenue Intelligence Report"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Market summary\nInsurance automation demand \u2191 27%\nHealthcare demand stable\nReal-estate demand \u2193"
+        ],
+        [
+          "Competitor summary\n7 competitors launched AI Voice Agent offers\nAverage voice-agent pricing fell from ~$3.0k to ~$2.2k"
+        ],
+        [
+          "Opportunity summary\nClaims Automation: demand \u2191, competition moderate, pricing stable \u2014 recommended push"
+        ],
+        [
+          "Threat summary\nAI SDR agencies becoming saturated \u2014 lower priority"
+        ]
+      ],
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.6  Weekly Revenue Intelligence Report"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Example only \u2014 populated from live external data. The numbers above mirror the kind of shift the engine is built to catch.",
+      "section_path": [
+        "3.  External Intelligence Layer",
+        "3.6  Weekly Revenue Intelligence Report"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "4.  Internal Intelligence Layer",
+      "section_path": [
+        "4.  Internal Intelligence Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "DECIDE  \u00b7  what the agency should sell, to whom, at what price",
+      "section_path": [
+        "4.  Internal Intelligence Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "The internal stack from v3.0, now fed by the external layer. Business, Offer, and Lead Intelligence are retained in full; Opportunity Intelligence (\u00a74.4) is new and sits at the intersection.",
+      "section_path": [
+        "4.  Internal Intelligence Layer"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "4.1  Business Intelligence",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.1  Business Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "A structured, queryable model of the agency \u2014 the foundation every layer reads from.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.1  Business Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Service catalogue & capability registry \u2014 Offered services (voice agents, support agents, claims automation, copilots, document processing, CRM automation) and the stack that builds them (Azure, OpenAI, Claude, LangGraph, Next.js, Python, Twilio).",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.1  Business Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Pricing & margin model \u2014 Per-service pricing (e.g. Voice Agent $5k/$2k; Claims Automation $10k/$3k), now benchmarked continuously against Competitor Intelligence pricing.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.1  Business Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Proof & case-study library \u2014 Quantified, tagged wins (insurance 60% review reduction; HOA maintenance; healthcare scheduling), auto-populated by Delivery (\u00a75.3).",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.1  Business Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Delivery capacity model \u2014 2 engineers, max 8 clients, ~2 onboardings/month, with live utilisation exposed to the throttle (\u00a78).",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.1  Business Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Financial goals \u2014 Current MRR $5k, target $30k, six-month timeline \u2014 the objective the whole system serves.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.1  Business Intelligence"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "4.2  Offer Intelligence",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.2  Offer Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Offer generation & scoring \u2014 Up to twenty ranked offers scored on ROI, ease of sale, delivery effort, competition, and margin.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.2  Offer Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Now externally informed \u2014 Demand and pricing from the external layer reshape the ranking \u2014 a cooling, price-eroding category is demoted automatically.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.2  Offer Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Lifecycle & productisation \u2014 Test \u2192 validate \u2192 scale \u2192 retire; flags bespoke offers to productise so delivery capacity rises.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.2  Offer Intelligence"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "4.3  Lead Intelligence",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.3  Lead Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Retained from v3.0: ICP configuration and learning loop; multi-platform sourcing (Maps, LinkedIn, Apollo, Twitter/X, Clutch/G2/Crunchbase, search); the simple/complex query engine; multi-source enrichment with a decision-maker finder; the multi-signal gap engine with a pre-outreach live-scanner; expected-value scoring and Hot/Warm/Cold tiering; central storage, negative filters, competitor detection, and compliance tagging.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.3  Lead Intelligence"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "style": "Heading 3",
+      "text": "4.3.6  Buying-Signal Agent (wired to External Intelligence)",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.3  Lead Intelligence",
+        "4.3.6  Buying-Signal Agent (wired to External Intelligence)"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Lead-level intent \u2014 Recently hired an ops manager, raised funding, expanded, posted an AI job, changed CRM, or drew poor reviews \u2014 recency-weighted.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.3  Lead Intelligence",
+        "4.3.6  Buying-Signal Agent (wired to External Intelligence)"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Shared feed with the market engines \u2014 Consumes the same raw postings and funding events that Hiring (\u00a73.4) and Funding Intelligence (\u00a73.5) aggregate at market level, so timing matches intent.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.3  Lead Intelligence",
+        "4.3.6  Buying-Signal Agent (wired to External Intelligence)"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Budget detection \u2014 Classifies each lead into a payable band (~$2k / ~$5k / ~$10k per month) to set the qualification bar and proposal pricing.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.3  Lead Intelligence",
+        "4.3.6  Buying-Signal Agent (wired to External Intelligence)"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "4.4  Opportunity Intelligence",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.4  Opportunity Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "NEW  \u00b7  the intersection engine",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.4  Opportunity Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "This is where external and internal intelligence meet. It scores every (offer \u00d7 market segment) pair on live external demand, competitor density and pricing, internal capability and margin, and remaining delivery capacity \u2014 and returns a ranked list of pushes. It turns \u201cthe market wants X\u201d plus \u201cwe can build X profitably\u201d into \u201csell X to this segment, at this price, now.\u201d",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.4  Opportunity Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Inputs \u2014 External demand, competitor pricing/positioning, agency capabilities and margins, the offer portfolio, the live pipeline, and current capacity.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.4  Opportunity Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Output \u2014 Ranked opportunities that drive Offer Intelligence reprioritisation, ICP updates, and the Opportunity and Threat summaries of the Weekly Report.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.4  Opportunity Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Worked example \u2014 Voice agents \u2014 demand up, but competition up and pricing down ~40% \u2192 de-prioritise. Claims automation \u2014 demand up, competition moderate, pricing stable \u2192 push.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.4  Opportunity Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Relationship to v3.0: the lead-level Offer-Matching Engine (one lead \u2192 best offer) stays in Lead Intelligence. Opportunity Intelligence operates one level up \u2014 deciding which offer-and-segment combinations are worth pursuing at all.",
+      "section_path": [
+        "4.  Internal Intelligence Layer",
+        "4.4  Opportunity Intelligence"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "5.  Execution Layer",
+      "section_path": [
+        "5.  Execution Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "EXECUTE  \u00b7  win the deal and deliver the result",
+      "section_path": [
+        "5.  Execution Layer"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "5.1  Outreach",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.1  Outreach"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Retained from v3.0: multi-channel sequences with conditional branching; gap-aware personalised messaging; proof-of-value engine; deliverability (warm-up, send-time, A/B, LinkedIn guardrails, opt-out, multi-language); cold-call prep and bulk operations.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.1  Outreach"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Website Personalisation Agent \u2014 References the prospect's actual workflow, not a generic gap.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.1  Outreach"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Prototype / Loom teasers \u2014 A 2-minute working prototype and personalised video audit for Hot leads \u2014 the biggest reply-rate levers.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.1  Outreach"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Social-trigger outreach \u2014 Fires within hours of a Buying-Signal event, with angles informed by Competitor Outreach Analysis (\u00a73.2) so messaging avoids saturated hooks.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.1  Outreach"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Multi-dimensional personalisation \u2014 Composes pain, matched offer, closest case study, ROI, and a current industry trend into one message.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.1  Outreach"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "5.2  Sales Intelligence",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.2  Sales Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Reply intelligence \u2014 Sentiment classification, AI reply drafting, and out-of-office/bounce handling (consolidated from v3.0).",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.2  Sales Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Call Coach \u2014 Likely objections, winning angles, questions, and close strategy from the objection library.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.2  Sales Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Proposal Generator \u2014 Scope, timeline, ROI, and pricing \u2014 now benchmarked against live competitor pricing and guarantees so proposals stay competitive without undercutting margin.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.2  Sales Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Deal Scoring \u2014 Live close-probability so the team focuses on winnable, capacity-fitting deals.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.2  Sales Intelligence"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "style": "Heading 2",
+      "text": "5.3  Delivery Intelligence",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.3  Delivery Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Auto delivery plan \u2014 Project plan, milestones, architecture, tasks, and risk register from the signed scope.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.3  Delivery Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Capacity-linked onboarding \u2014 Each project consumes an onboarding slot; the throttle reacts immediately.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.3  Delivery Intelligence"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Case-study generation \u2014 Writes a structured, quantified case study back to the proof library on every win.",
+      "section_path": [
+        "5.  Execution Layer",
+        "5.3  Delivery Intelligence"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "6.  Learning Layer",
+      "section_path": [
+        "6.  Learning Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "LEARN  \u00b7  improve every layer from real outcomes",
+      "section_path": [
+        "6.  Learning Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Outcome capture \u2014 Every close, loss, proposal, objection, and reply is logged and attributed.",
+      "section_path": [
+        "6.  Learning Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Automatic updates \u2014 Conversion and velocity data rewrite the ICP, re-rank offers, retire weak sequences, and propose price/positioning changes (human-approved).",
+      "section_path": [
+        "6.  Learning Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "External-prediction grading \u2014 Compares what External Intelligence predicted (e.g. \u201cinsurance demand \u2191 27%\u201d) against realised closes, then re-weights each source. Sources that predict revenue gain influence; noisy ones lose it.",
+      "section_path": [
+        "6.  Learning Layer"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Experiment discipline \u2014 Changes are gated behind minimum sample sizes so the system does not overfit to a handful of deals.",
+      "section_path": [
+        "6.  Learning Layer"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "7.  Cross-Cutting Systems",
+      "section_path": [
+        "7.  Cross-Cutting Systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "The operational backbone shared by every layer, retained from v3.0 and extended for external data.",
+      "section_path": [
+        "7.  Cross-Cutting Systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Unified CRM & pipeline \u2014 Single-pane dashboard, full lead records, timestamped pipeline stages, full-text search.",
+      "section_path": [
+        "7.  Cross-Cutting Systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Email integration & follow-up \u2014 Gmail/Outlook connectors, reply parsing, multi-account rotation, contextually varied automated follow-ups.",
+      "section_path": [
+        "7.  Cross-Cutting Systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "External-data ingestion [new] \u2014 Connectors and storage for the daily market/competitor jobs, with source-health and data-freshness monitoring so decisions never run on stale feeds.",
+      "section_path": [
+        "7.  Cross-Cutting Systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Reporting & analytics \u2014 Funnel, gap, offer, and expected-value reporting; capacity-utilisation dashboards; automated distribution of the Weekly Revenue Intelligence Report.",
+      "section_path": [
+        "7.  Cross-Cutting Systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Team, integrations & infrastructure \u2014 RBAC (Admin/Operator/Closer), scheduler and call-recording integrations, webhooks/Zapier, audit trail, backup & recovery, rate-limit management, and retry-with-backoff error handling.",
+      "section_path": [
+        "7.  Cross-Cutting Systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Compliance engine \u2014 GDPR, CAN-SPAM, and CASL enforced on every outreach action.",
+      "section_path": [
+        "7.  Cross-Cutting Systems"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "8.  Capacity-Aware Economics",
+      "section_path": [
+        "8.  Capacity-Aware Economics"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "The goal is $30k MRR within six months; the constraint is eight active clients and two onboardings per month. Those facts are in tension, and the system surfaces it rather than hiding it behind lead volume.",
+      "section_path": [
+        "8.  Capacity-Aware Economics"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Path to $30k MRR",
+          "Clients",
+          "Avg MRR/client",
+          "Total MRR",
+          "Fit"
+        ],
+        [
+          "A \u2014 current pricing, full cap",
+          "8",
+          "$3,000",
+          "$24,000",
+          "Short"
+        ],
+        [
+          "B \u2014 raise ACV (price / scope up)",
+          "8",
+          "$3,750",
+          "$30,000",
+          "Within cap"
+        ],
+        [
+          "C \u2014 raise the cap (hire a 3rd engineer)",
+          "10",
+          "$3,000",
+          "$30,000",
+          "Needs hire"
+        ]
+      ],
+      "section_path": [
+        "8.  Capacity-Aware Economics"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "External Intelligence is the practical lever for Path B. The voice-agent market shows why: if competitor pricing has fallen from ~$3.0k to ~$2.2k, chasing it harder lowers ACV and widens the gap to $30k. The same engine points to claims automation \u2014 higher ROI, moderate competition, stable pricing \u2014 as the offer that lifts average contract value toward the ~$3,750/client that clears the eight-client ceiling. Finding higher-value, less-saturated niches is exactly what the external layer is for.",
+      "section_path": [
+        "8.  Capacity-Aware Economics"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Dynamic qualification bar \u2014 As onboarding slots fill, minimum lead score, budget tier, and price floor all rise automatically.",
+      "section_path": [
+        "8.  Capacity-Aware Economics"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Top-of-funnel throttle & WIP limits \u2014 Outreach volume is paced to deliverable demand; concurrent proposals and onboardings are capped.",
+      "section_path": [
+        "8.  Capacity-Aware Economics"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "9.  Build Roadmap & Sequencing",
+      "section_path": [
+        "9.  Build Roadmap & Sequencing"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Because v3.0's lead-generation and outreach machinery is largely built, the fastest path to revenue is to add sensing and decision-making first \u2014 and explicitly to build Market and Competitor Intelligence before any further outreach investment. A better offer in the right market outperforms a marginal reply-rate gain.",
+      "section_path": [
+        "9.  Build Roadmap & Sequencing"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Phase",
+          "Weeks",
+          "Build",
+          "Why now"
+        ],
+        [
+          "A",
+          "1\u20134",
+          "External Intelligence MVP (Market + Competitor daily jobs) + Weekly Revenue Intelligence Report + Opportunity Intelligence v1.",
+          "Cheapest, highest leverage; reprioritises offers and finds higher-ACV niches before any outreach spend."
+        ],
+        [
+          "B",
+          "4\u20138",
+          "Internal deepening: budget detection, Buying-Signal Agent wired to Hiring/Funding Intelligence, recomposed scoring.",
+          "Turns market signals into ranked, capacity-aware leads."
+        ],
+        [
+          "C",
+          "8\u201312",
+          "Outreach upgrades: website personalisation, prototype/Loom teasers, social-trigger outreach.",
+          "Now aimed at the offers Opportunity Intelligence selected, with non-saturated angles."
+        ],
+        [
+          "D",
+          "12\u201318",
+          "Sales Intelligence: Call Coach, Proposal Generator, Deal Scoring.",
+          "Converts more meetings; keeps pricing competitive and margin intact."
+        ],
+        [
+          "E",
+          "18\u201322",
+          "Delivery Intelligence + Learning loops (incl. external-prediction grading).",
+          "Makes delivery repeatable and starts compounding every outcome."
+        ]
+      ],
+      "section_path": [
+        "9.  Build Roadmap & Sequencing"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "Assumes the v3.0 lead-gen and outreach pipeline is functional. Ship value at the end of each phase; the intelligence layers compound, so earlier is better.",
+      "section_path": [
+        "9.  Build Roadmap & Sequencing"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "10.  Changelog \u2014 v3.0 to v4.0",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Restructured into four tiers \u2014 External Intelligence, Internal Intelligence, Execution, and Learning.",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Added the External Intelligence layer \u2014 Market, Competitor, Trend, Hiring, and Funding engines running as daily background jobs.",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Added the Weekly Revenue Intelligence Report \u2014 Market, Competitor, Opportunity, and Threat summaries \u2014 the external layer's primary output.",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Added Opportunity Intelligence \u2014 An intersection engine that ranks offer-and-segment opportunities; absorbs the v3.0 Offer-Matching Engine at market level.",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Wired external signals through the stack \u2014 Competitor pricing into Business/Offer/Sales; Hiring and Funding Intelligence into the Buying-Signal Agent.",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Learning Layer now grades external predictions \u2014 Source weights adjust based on whether predictions translated into closes.",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "List Paragraph",
+      "text": "Re-sequenced the roadmap \u2014 Market and Competitor Intelligence are now built before any further outreach investment.",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "All v3.0 content is retained; nothing was removed.",
+      "section_path": [
+        "10.  Changelog \u2014 v3.0 to v4.0"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "style": "Heading 1",
+      "text": "Appendix A \u2014 Core Data Entities",
+      "section_path": [
+        "Appendix A \u2014 Core Data Entities"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Entity",
+          "Key fields",
+          "Primarily feeds"
+        ],
+        [
+          "MarketSignal",
+          "source, topic, direction, magnitude, timestamp",
+          "Opportunity Intelligence, Learning"
+        ],
+        [
+          "Competitor",
+          "services, offers, pricing, guarantees, positioning",
+          "Offer, Sales, Opportunity"
+        ],
+        [
+          "Opportunity",
+          "offer \u00d7 segment, demand, competition, margin, capacity fit, rank",
+          "Offer Intelligence, Weekly Report"
+        ],
+        [
+          "Agency",
+          "services, capabilities, pricing, capacity, goals",
+          "Business, Offer, Sales, \u00a78"
+        ],
+        [
+          "Lead / Contact",
+          "firmographics, gaps, signals, budget tier, matched offer",
+          "Lead, Outreach, Sales"
+        ],
+        [
+          "Deal",
+          "stage, value, close probability, outcome, objections",
+          "Sales, Delivery, Learning"
+        ],
+        [
+          "IntelReport",
+          "market/competitor/opportunity/threat summaries, week",
+          "Team, Learning"
+        ],
+        [
+          "Outcome",
+          "won/lost, reason, velocity, vertical, predicted-vs-actual",
+          "Learning \u2192 all"
+        ]
+      ],
+      "section_path": [
+        "Appendix A \u2014 Core Data Entities"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "level": null,
+      "style": "",
+      "text": "End of specification \u2014 v4.0.",
+      "section_path": [
+        "Appendix A \u2014 Core Data Entities"
+      ]
+    }
+  ]
+}
